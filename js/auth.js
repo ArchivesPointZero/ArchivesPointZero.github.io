@@ -22,12 +22,12 @@ function setUser(user) {
   // on met juste à jour l'objet, sans recharger ni effacer ce que la personne est en train de saisir.
   if (!changed && user && currentUser) { currentUser = user; return; }
   currentUser = user;
-  if (!user) currentProfile = null;
+  if (!user) { currentProfile = null; setFavs([]); refreshFavUI(); }
   renderAccount();
   if (user) setTimeout(refreshAccount, 0); // différé : on n'appelle pas Supabase dans son propre callback
 }
 async function refreshAccount() {
-  if (currentUser) currentProfile = await loadProfile();
+  if (currentUser) { currentProfile = await loadProfile(); await loadFavorites(); refreshFavUI(); }
   renderAccount();
   renderProfil();
   if (location.hash === "#compte-modifier") renderProfilEdit();
