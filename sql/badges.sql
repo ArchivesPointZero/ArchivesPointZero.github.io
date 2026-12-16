@@ -14,9 +14,13 @@ drop policy if exists "Lire son badge" on public.user_badges;
 create policy "Lire son badge" on public.user_badges for select to authenticated
   using ((select auth.uid()) = user_id);
 
--- Pour vous donner la pastille Créateur : exécutez ceci séparément en remplaçant l'adresse e-mail
--- (ne la laissez pas dans ce fichier si vous le publiez sur GitHub) :
+-- Pour donner une pastille à un compte, on utilise son identifiant UUID
+-- (Supabase > Authentication > Users > colonne "User UID").
+-- Exécutez ceci séparément, en remplaçant l'UUID :
 --
--- insert into public.user_badges (user_id, badge)
--- select id, 'createur' from auth.users where email = 'VOTRE_ADRESSE@exemple.com'
--- on conflict (user_id) do update set badge = 'createur';
+insert into public.user_badges (user_id, badge)
+values ('a8e31b22-891e-4f0c-9b4f-bfc4597c8560', 'createur')
+on conflict (user_id) do update set badge = excluded.badge;
+--
+-- Pour retirer une pastille :
+-- delete from public.user_badges where user_id = 'COLLEZ-ICI-LUUID-DU-COMPTE';
