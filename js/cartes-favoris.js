@@ -7,7 +7,7 @@ FAV_KINDS.carte = "Cartes";
 const carteKey = (c, s, m) => `${c.n} · ${s.btn || s.nom} · ${m.v}`;
 
 function findCarte(key) {
-  for (const [md, L] of [["br", CH], ["og", CH_OG]])
+  for (const [md, L] of Object.entries(MODES))
     for (let c = 0; c < L.length; c++)
       for (let s = 0; s < L[c].s.length; s++) {
         const maps = mapsOf(L[c].s[s]);
