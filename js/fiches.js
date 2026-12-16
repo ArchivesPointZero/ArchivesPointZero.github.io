@@ -57,6 +57,7 @@ function openProfile(kind,index,from){
     <div class="profile-actions">
       <button type="button" class="back-btn primary" id="backToCatalog">${from?"← Retour à "+TEAMS[from.index].n:"← Retour à la liste"}</button>
       <span class="mono">${character?"Fiche personnage":"Fiche équipe"}</span>
+      ${favBtn(character?"personnage":"equipe",item.n)}
     </div>
     <div class="profile-sheet">
       <div class="profile-head">
@@ -105,7 +106,10 @@ $("#chars").addEventListener("click",e=>{
   const b=e.target.closest("[data-person]");
   if(b)openProfile("character",Number(b.dataset.person));
 });
-$("#teams").innerHTML=TEAMS.map((t,i)=>`<button type="button" class="char selectable" data-team="${i}">${badge(t)}<h3>${t.n}</h3><span class="mono">Équipe Fortnite</span><p>Ouvrir la fiche →</p></button>`).join("");
+function renderTeams(){
+  $("#teams").innerHTML=TEAMS.map((t,i)=>`<button type="button" class="char selectable" data-team="${i}">${badge(t)}<h3>${t.n}</h3><span class="mono">Équipe Fortnite</span><p>Ouvrir la fiche →</p>${favMark("equipe",t.n)}</button>`).join("");
+}
+renderTeams();
 $("#teams").addEventListener("click",e=>{
   const b=e.target.closest("[data-team]");
   if(b)openProfile("team",Number(b.dataset.team));
