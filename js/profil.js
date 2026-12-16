@@ -88,6 +88,7 @@ async function renderProfilEdit() {
     $("#avatarRemove").hidden = true;
   });
   $("#profForm").addEventListener("submit", saveProfil);
+  renderSecurity(el);
 }
 
 /* Recadre en carré 256×256 et convertit en JPEG léger */
@@ -149,3 +150,77 @@ window.addEventListener("hashchange", () => {
   if (location.hash === "#compte") renderProfil();
   if (location.hash === "#compte-modifier") renderProfilEdit();
 });
+
+
+/* --- Sécurité : changer d'e-mail et de mot de passe --- */
+function renderSecurity(el) {
+  el.insertAdjacentHTML("beforeend", `
+    <span class="mono kicker" style="margin-top:44px">Sécurité du compte</span>
+
+    <form id="mailForm" class="prof-form">
+      <h3 class="prof-sub">Changer d'adresse e-mail</h3>
+      <p class="quiz-hint">Adresse actuelle : <strong>${esc(currentUser.email)}</strong></p>
+      <label for="newMail">Nouvelle adresse e-mail</label>
+      <input id="newMail" type="email" autocomplete="email" required>
+      <label for="mailPass">Mot de passe actuel</label>
+      <input id="mailPass" type="password" autocomplete="current-password" required>
+      <div class="btns" style="margin-top:16px"><button class="btn primary" id="mailSave" type="submit">Changer l'e-mail</button></div>
+      <p class="auth-msg" id="mailMsg" role="status"></p>
+    </form>
+
+    <form id="passForm" class="prof-form">
+      <h3 class="prof-sub">Changer de mot de passe</h3>
+      <label for="oldPass">Mot de passe actuel</label>
+      <input id="oldPass" type="password" autocomplete="current-password" required>
+      <label for="newPass">Nouveau mot de passe</label>
+      <input id="newPass" type="password" minlength="6" autocomplete="new-password" required>
+      <label for="newPass2">Confirmer le nouveau mot de passe</label>
+      <input id="newPass2" type="password" minlength="6" autocomplete="new-password" required>
+      <p class="quiz-hint">6 caractères minimum, 8 ou plus recommandé.</p>
+      <div class="btns" style="margin-top:16px"><button class="btn primary" id="passSave" type="submit">Changer le mot de passe</button></div>
+      <p class="auth-msg" id="passMsg" role="status"></p>
+    </form>`);
+  $("#mailForm").addEventListener("submit", changeEmail);
+  $("#passForm").addEventListener("submit", changePassword);
+}
+
+/* Vérifie le mot de passe actuel avec un client temporaire (aucune session n'est modifiée ni enregistrée) */
+async function checkPassword(pw) {
+  const tmp = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, { auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false } });
+  const { error } = await tmp.auth.signInWithPassword({ email: currentUser.email, password: pw });
+  return !error;
+}
+
+async function changeEmail(e) {
+  e.preventDefault();
+  const msg = $("#mailMsg"), btn = $("#mailSave");
+  const email = $("#newMail").value.trim(), pw = $("#mailPass").value;
+  const fail = t => { msg.className = "auth-msg err"; msg.textContent = t; btn.disabled = false; };
+  if (email.toLowerCase() === (currentUser.email || "").toLowerCase()) return fail("C'est déjà votre adresse actuelle.");
+  btn.disabled = true; msg.className = "auth-msg"; msg.textContent = "Vérification…";
+  if (!(await checkPassword(pw))) return fail("Mot de passe actuel incorrect.");
+  const { error } = await sb.auth.updateUser({ email }, { emailRedirectTo: location.origin + location.pathname });
+  if (error) return fail(authError(error));
+  btn.disabled = false;
+  $("#mailForm").reset();
+  msg.className = "auth-msg ok";
+  msg.textContent = "Demande envoyée. Cliquez sur le lien reçu par e-mail (sur la nouvelle adresse, et peut-être aussi sur l'ancienne) pour valider le changement.";
+}
+
+async function changePassword(e) {
+  e.preventDefault();
+  const msg = $("#passMsg"), btn = $("#passSave");
+  const oldPw = $("#oldPass").value, pw = $("#newPass").value, pw2 = $("#newPass2").value;
+  const fail = t => { msg.className = "auth-msg err"; msg.textContent = t; btn.disabled = false; };
+  if (pw.length < 6) return fail("Mot de passe trop court (6 caractères minimum).");
+  if (pw !== pw2) return fail("Les deux nouveaux mots de passe ne sont pas identiques.");
+  if (pw === oldPw) return fail("Le nouveau mot de passe doit être différent de l'ancien.");
+  btn.disabled = true; msg.className = "auth-msg"; msg.textContent = "Vérification…";
+  if (!(await checkPassword(oldPw))) return fail("Mot de passe actuel incorrect.");
+  const { error } = await sb.auth.updateUser({ password: pw });
+  if (error) return fail(authError(error));
+  btn.disabled = false;
+  $("#passForm").reset();
+  msg.className = "auth-msg ok";
+  msg.textContent = "Mot de passe modifié ✔";
+}
