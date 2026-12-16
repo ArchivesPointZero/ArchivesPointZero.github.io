@@ -18,10 +18,13 @@ function initAuth() {
 
 function setUser(user) {
   const changed = (user?.id || null) !== (currentUser?.id || null);
+  // Même utilisateur déjà chargé (rafraîchissement du jeton, retour sur l'onglet, e-mail modifié…) :
+  // on met juste à jour l'objet, sans recharger ni effacer ce que la personne est en train de saisir.
+  if (!changed && user && currentUser) { currentUser = user; return; }
   currentUser = user;
   if (!user) currentProfile = null;
   renderAccount();
-  if (changed || user) setTimeout(refreshAccount, 0); // différé : on n'appelle pas Supabase dans son propre callback
+  if (user) setTimeout(refreshAccount, 0); // différé : on n'appelle pas Supabase dans son propre callback
 }
 async function refreshAccount() {
   if (currentUser) currentProfile = await loadProfile();
@@ -106,7 +109,8 @@ async function submitAuth(e) {
 function authError(err) {
   const m = (err.message || "").toLowerCase();
   if (m.includes("invalid login")) return "E-mail ou mot de passe incorrect.";
-  if (m.includes("already registered")) return "Cet e-mail a déjà un compte. Connectez-vous.";
+  if (m.includes("already registered") || m.includes("already been registered")) return "Cette adresse e-mail est déjà utilisée par un compte.";
+  if (m.includes("different from the old")) return "Le nouveau mot de passe doit être différent de l'ancien.";
   if (m.includes("password")) return "Mot de passe trop court (6 caractères minimum).";
   if (m.includes("email not confirmed")) return "Confirmez d'abord votre e-mail (lien reçu par courrier).";
   if (m.includes("rate limit")) return "Trop de tentatives, réessayez dans quelques minutes.";
