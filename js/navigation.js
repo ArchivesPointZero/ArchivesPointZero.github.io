@@ -10,7 +10,7 @@ function show(){
 window.addEventListener("hashchange",show);
 
 /* compte à rebours jusqu'à la fin de la saison 1 */
-const seasonEnd = new Date("2027-03-04T22:00:00+01:00").getTime();
+const seasonEnd = new Date("2027-03-03T22:00:00+01:00").getTime();
 function updateSeasonTimer(){
   const el=$("#seasonTimer");
   if(!el)return;
