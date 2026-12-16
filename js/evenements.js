@@ -9,6 +9,7 @@ function renderEventCatalog(){
         <h3>${e.n}</h3>
         <p>${e.t}</p>
         <span class="mono">Ouvrir la fiche →</span>
+        ${favMark("evenement",e.n)}
       </button>
     </li>`).join("");
 }
@@ -32,6 +33,7 @@ function openEventProfile(index){
           <span><b>Chapitre :</b> ${e.c}</span>
           <span><b>Saison :</b> ${e.s}</span>
         </div>
+        <div style="margin-top:14px">${favBtn("evenement",e.n)}</div>
       </div>
       <button type="button" class="back-btn primary event-back" id="backToEvents">← Retour aux événements</button>
     </div>
