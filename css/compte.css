@@ -57,15 +57,17 @@ button.btn{cursor:pointer}
 }
 
 /* tout sur une ligne : liens du menu un peu plus serrés, pseudo tronqué avec "…" s'il est long */
-#nav a{padding:7px 10px}
+#nav a{padding:7px 9px}
 .bar{gap:12px}
-.acc-user{max-width:200px}
+.acc-user{max-width:260px}
 .acc-name{max-width:150px}
 
 /* pastilles */
 .badge{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;font-family:var(--f-mono);font-size:.72rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;vertical-align:middle}
 .badge-createur{background:var(--grad);color:var(--on-accent);box-shadow:0 0 12px rgba(255,111,208,.45)}
+.badge-beta{background:linear-gradient(135deg,#4ee38f,#16a34a);color:#042814;box-shadow:0 0 12px rgba(52,211,120,.5)}
 .prof-head h3 .badge{margin-left:12px}
+.prof-head h3 .badge + .badge{margin-left:8px}
 .prof-head .mono{display:block}
 .badge.mini{padding:0;width:20px;height:20px;justify-content:center;font-size:.75rem;flex-shrink:0}
 
