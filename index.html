@@ -6,13 +6,14 @@
     <title>
       Archives du Point Zéro
     </title>
-    <link rel="icon" href="Images/Logo/logo.png?v=2" type="image/png">
+    <link rel="icon" href="Images/Logo/logo.png" type="image/png">
     <meta name="claude:viewport-fit-sides" content="cover">
     <meta name="claude:search" content="Site de fans en français qui rassemble le lore de Fortnite. On y navigue par chapitre et par saison, on consulte les personnages, les événements en direct, un glossaire et un quiz. Bleu nuit, turquoise et rose, avec une frise chronologique. Comparable à un wiki ou une encyclopédie de lore.">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/fiches.css">
     <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/compte.css">
     <!-- <link rel="stylesheet" href="css/neige.css"> -->
   </head>
   <body>
@@ -46,6 +47,7 @@
             Quiz
           </a>
         </nav>
+        <div id="account"></div>
       </div>
     </header>
     <div class="wrap">
@@ -275,6 +277,17 @@
 
           </div>
         </section>
+        <section class="view" id="v-compte" hidden>
+          <span class="mono kicker">
+            Mon compte
+          </span>
+          <h2 class="title">
+            Mon profil
+          </h2>
+          <div id="profil">
+
+          </div>
+        </section>
       </main>
       <footer>
         Archives du Point Zéro · projet de fans · Fortnite est une marque d'Epic Games. Informations vérifiées au 11 décembre 2026 ; certaines sources divergent sur des détails récents. La base et le visuel du site ont été réalisé par l'Intelligence Artificielle.
@@ -283,6 +296,25 @@
     <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image agrandie">
       <img id="lightboxImg" alt="">
     </div>
+    <dialog id="authDialog" aria-labelledby="authTitle">
+      <button type="button" id="authClose" aria-label="Fermer">×</button>
+      <h3 id="authTitle">Connexion</h3>
+      <form id="authForm">
+        <div id="pseudoRow" hidden>
+          <label for="authPseudo">Pseudo</label>
+          <input id="authPseudo" maxlength="20" autocomplete="nickname" placeholder="3 à 20 caractères">
+        </div>
+        <label for="authMail">Adresse e-mail</label>
+        <input id="authMail" type="email" autocomplete="email" required>
+        <label for="authPass">Mot de passe</label>
+        <input id="authPass" type="password" minlength="6" autocomplete="current-password" required>
+        <button class="btn primary" id="authSubmit" type="submit">Se connecter</button>
+        <p class="auth-msg" id="authMsg" role="status"></p>
+      </form>
+      <button type="button" id="authSwitch">Pas encore de compte ? S'inscrire</button>
+    </dialog>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+    <script src="js/config.js"></script>
     <script src="js/data/chapitres.js">
 
     </script>
@@ -328,6 +360,8 @@
     <script src="js/quiz.js">
 
     </script>
+    <script src="js/profil.js"></script>
+    <script src="js/auth.js"></script>
     <script src="js/main.js">
 
     </script>
