@@ -43,6 +43,9 @@ async function renderProfil() {
     ${games ? `<ul class="hist">${scores.slice(0, 10).map(s => `<li><span>${fmt(s.created_at)}</span><strong>${s.score} / ${s.total}</strong></li>`).join("")}</ul>`
             : `<p class="quiz-hint">Aucune partie enregistrée. <a href="#quiz">Faire le quiz</a></p>`}
 
+    <span class="mono kicker" style="margin-top:32px">Mes favoris</span>
+    ${favSection()}
+
 `;
   if (profilFlash) { $("#profil").insertAdjacentHTML("afterbegin", `<p class="auth-msg ok">${profilFlash}</p>`); profilFlash = ""; }
 }
