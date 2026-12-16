@@ -14,7 +14,7 @@ const CH =
         nom:"Premier Pas",
         th:"Les débuts",
         d:"25 oct. 2017 – 13 déc. 2017",
-        t:"Pas encore d'histoire : la carte et la Bataille Royale posent les bases du jeu.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -49,7 +49,7 @@ const CH =
         nom:"Fort Knight",
         th:"Médiéval",
         d:"14 déc. 2017 – 21 fév. 2018",
-        t:"Pas encore d'histoire : la carte et la Bataille Royale posent les bases du jeu.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -89,7 +89,7 @@ const CH =
         nom:"Frappe de Météores",
         th:"Espace",
         d:"22 fév. – 30 avr. 2018",
-        t:"Une comète apparaît dans le ciel et annonce la suite.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -134,7 +134,7 @@ const CH =
         nom:"SuperProduction",
         th:"Film de super-héro",
         d:"1er mai – 12 juil. 2018",
-        t:"Une météorite détruit Dusty Depot, puis une fusée est lancée depuis l'île et ouvre des failles dans le ciel.",
+        t:"Non remplit",
         e:"Lancement de la fusée (30 juin 2018)",
         maps:
         [
@@ -175,7 +175,7 @@ const CH =
         nom:"Choc des Mondes",
         th:"Mondes qui s'entrechoquent",
         d:"12 juil. – 27 sept. 2018",
-        t:"Des failles s'ouvrent sur l'île et déplacent des lieux entiers.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -210,7 +210,7 @@ const CH =
         nom:"Au Coeur des Ombres",
         th:"Fortnitemares",
         d:"27 sept. – 6 déc. 2018",
-        t:"Un cube violet apparaît près de Loot Lake et transforme peu à peu l'île.",
+        t:"Non remplit",
         e:"L'événement du Cube (fin 2018)",
         maps:
         [
@@ -251,7 +251,7 @@ const CH =
         nom:"Il faudra bien vous couvrir",
         th:"Hiver",
         d:"6 déc. 2018 – 28 fév. 2019",
-        t:"Le Cube a laissé des fissures ; l'île se couvre de glace.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -296,7 +296,7 @@ const CH =
         nom:"X ouvre la voie",
         th:"Pirates contre ninjas",
         d:"28 fév. – 9 mai 2019",
-        t:"Un volcan se forme et entre en éruption, ce qui change la carte.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -336,7 +336,7 @@ const CH =
         nom:"Le Futur est à vous",
         th:"Futuriste",
         d:"9 mai – 1er août 2019",
-        t:"L'île se dote de villes high-tech et de nouvelles zones.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -376,7 +376,7 @@ const CH =
         nom:"Hors du Temps",
         th:"Mecha contre monstre",
         d:"1er août – 13 oct. 2019",
-        t:"Le Visiteur et un monstre s'affrontent. Les fusées préparées depuis la saison 4 vont toutes être utilisées.",
+        t:"Non remplit",
         e:"The End (13 oct. 2019) : un trou noir avale l'île.",
         maps:
         [
@@ -426,7 +426,7 @@ const CH =
         nom:"Nouveau Monde",
         th:"Nouvelle île",
         d:"15 oct. 2019 – 20 fév. 2020",
-        t:"Les joueurs découvrent une île née du trou noir, avec de l'eau, de la pêche et de nouveaux lieux.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -461,7 +461,7 @@ const CH =
         nom:"Top Secret",
         th:"Espionnage",
         d:"20 fév. – 17 juin 2020",
-        t:"L'Agence et l'Ombre s'opposent. Midas, le maître du Midas Touch, fait son entrée.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -491,7 +491,7 @@ const CH =
         nom:"Faites des Vagues",
         th:"Île inondée",
         d:"17 juin – 27 août 2020",
-        t:"Le niveau de l'eau monte. Un dispositif mystérieux bouleverse la carte à la fin de la saison.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -546,7 +546,7 @@ const CH =
         nom:"Le Noeud du Conflit",
         th:"Marvel",
         d:"27 août – 1er déc. 2020",
-        t:"Des héros Marvel atterrissent sur l'île et affrontent Galactus.",
+        t:"Non remplit",
         e:"Devourer of Worlds (28 nov. 2020) : Galactus attaque l'île.",
         maps:
         [
@@ -577,7 +577,7 @@ const CH =
         nom:"Point Zéro",
         th:"Chasseurs",
         d:"2 déc. 2020 – 15 mars 2021",
-        t:"Le Point Zéro apparaît au centre de l'île. Les chasseurs et un mystérieux Mandalorien rôdent.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -627,7 +627,7 @@ const CH =
         nom:"Instinct Primitif",
         th:"Préhistoire",
         d:"16 mars – 8 juin 2021",
-        t:"La nature reprend ses droits : armes primitives, créatures et vie sauvage.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -667,7 +667,7 @@ const CH =
         nom:"Invasion",
         th:"Aliens",
         d:"8 juin – 12 sept. 2021",
-        t:"Des extraterrestres débarquent, et l'Ordre Imaginé commence à occuper l'île.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -712,7 +712,7 @@ const CH =
         nom:"Incubation",
         th:"Cubes",
         d:"13 sept. – 4 déc. 2021",
-        t:"La Reine Cube corrompt l'île et construit un grand château de cubes.",
+        t:"Non remplit",
         e:"Collision (4 déc. 2021) : l'île se retourne.",
         maps:
         [
@@ -754,7 +754,7 @@ const CH =
     id:"c3",
     n:"Chapitre 3",
     dates:"déc. 2021 – déc. 2022",
-    res:"L'île retournée, la Résistance des Sept contre l'Ordre Imaginé, puis l'arrivée du Chrome.",
+    res:"L'île retournée, la Résistance des Sept contre l'Institut Onirique, puis l'arrivée du Chrome.",
     s:
     [
       {
@@ -762,7 +762,7 @@ const CH =
         nom:"Retournement",
         th:"Île retournée",
         d:"5 déc. 2021 – 19 mars 2022",
-        t:"L'île est de l'autre côté de la planète. Les joueurs la redécouvrent, des tourelles à la forêt de l'envers.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -802,7 +802,7 @@ const CH =
         nom:"Résistance",
         th:"Les Sept contre l'Ordre Imaginé",
         d:"20 mars – 4 juin 2022",
-        t:"Les Sept et leurs alliés défendent l'île contre l'Ordre Imaginé, qui s'y installe en force.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -837,7 +837,7 @@ const CH =
         nom:"Relax",
         th:"Ambiance estivale",
         d:"5 juin – 17 sept. 2022",
-        t:"L'Ordre Imaginé progresse et le conflit s'intensifie, tandis que l'île prend des couleurs de vacances.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -856,12 +856,33 @@ const CH =
           },
           
           {
-            v:"21.30",img:"Images/Map/CH3/S3/CH3S3V21.30.webp"},{v:"21.40",img:"Images/Map/CH3/S3/CH3S3V21.40.webp"},{v:"21.50",img:"Images/Map/CH3/S3/CH3S3V21.50.webp"},{v:"21.51",img:"Images/Map/CH3/S3/CH3S3V21.51.webp"}]},
-      {btn:"Saison 4",
+            v:"21.30",
+            img:"Images/Map/CH3/S3/CH3S3V21.30.webp"
+          },
+          
+          {
+            v:"21.40",
+            img:"Images/Map/CH3/S3/CH3S3V21.40.webp"
+          },
+          
+          {
+            v:"21.50",
+            img:"Images/Map/CH3/S3/CH3S3V21.50.webp"
+          },
+          
+          {
+            v:"21.51",
+            img:"Images/Map/CH3/S3/CH3S3V21.51.webp"
+          }
+        ]
+      },
+      
+      {
+        btn:"Saison 4",
         nom:"Paradis",
         th:"Chrome",
         d:"18 sept. – 3 déc. 2022",
-        t:"Le Héraut répand le Chrome sur l'île et transforme tout ce qu'il touche.",
+        t:"Non remplit",
         e:"The Fracture (3 déc. 2022) : l'île est détruite, et le Point Zéro en reconstruit une.",
         maps:
         [
@@ -907,7 +928,7 @@ const CH =
         nom:"Un Nouveau Départ",
         th:"Nouvelle île, failles",
         d:"4 déc. 2022 – 10 mars 2023",
-        t:"Une île neuve sort de la destruction de la précédente, avec des portes de failles entre les réalités.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -946,7 +967,7 @@ const CH =
         nom:"MEGA",
         th:"Cyber et anime",
         d:"10 mars – 9 juin 2023",
-        t:"Des guerriers de villes futuristes s'affrontent, tandis que des tournois de combat prennent place.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -986,7 +1007,7 @@ const CH =
         nom:"Enfer Vert",
         th:"Nature",
         d:"9 juin – 25 août 2023",
-        t:"La nature envahit l'île et des créatures sauvages apparaissent.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -1021,7 +1042,7 @@ const CH =
         nom:"Dernière Danse",
         th:"Casino et criminalité",
         d:"25 août – 3 nov. 2023",
-        t:"Des criminels exploitent l'île pendant qu'une intrigue de voyage dans le temps se dessine.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -1051,7 +1072,7 @@ const CH =
         nom:"Saison OG",
         th:"Retour au Chapitre 1",
         d:"3 nov. – 2 déc. 2023",
-        t:"L'île d'origine revient telle qu'à ses débuts.",
+        t:"Non remplit",
         e:"Big Bang (2 déc. 2023) : Jones remonte le temps et déclenche le Big Bang, qui crée de nouveaux univers (LEGO, Festival, Rocket Racing).",
         maps:
         [
@@ -1091,7 +1112,7 @@ const CH =
         nom:"Subversion",
         th:"La Société contre les Européens",
         d:"3 déc. 2023 – 8 mars 2024",
-        t:"Hope apparaît pour la première fois. Elle et Jones affrontent la Société dans une île sous tension.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -1126,7 +1147,7 @@ const CH =
         nom:"Mythes et Mortels",
         th:"Mythologie grecque",
         d:"8 mars – 24 mai 2024",
-        t:"Dieux et mortels se côtoient sur une île mythique.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -1166,7 +1187,7 @@ const CH =
         nom:"Débridé",
         th:"Post-apocalypse",
         d:"24 mai – 16 août 2024",
-        t:"Des véhicules customisés et une île abîmée par la guerre.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -1201,7 +1222,7 @@ const CH =
         nom:"Jugement Fatal",
         th:"Doom",
         d:"16 août – 2 nov. 2024",
-        t:"Le Docteur Doom s'installe sur l'île. Jones et Hope doivent l'arrêter.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -1241,7 +1262,7 @@ const CH =
         nom:"Chapitre 2 Remix",
         th:"Retour musical",
         d:"2 nov. - 30 nov. 2024",
-        t:"Un retour sur l'île du Chapitre 2 avec des artistes comme Snoop Dogg, Eminem, Ice Spice et Juice WRLD.",
+        t:"Non remplit",
         e:"Remix : The Finale (30 nov. 2024) : Jones, Hope et le Looper rejoignent la réalité d'Oninoshima.",
         maps:
         [
@@ -1281,7 +1302,7 @@ const CH =
         nom:"Chasseurs de Démons",
         th:"Samouraïs et démons",
         d:"1er déc. 2024 – 21 fév. 2025",
-        t:"Jones et Hope arrivent à Oninoshima, où des démons envahissent l'île.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -1311,7 +1332,7 @@ const CH =
         nom:"Sans Foi Ni Loi",
         th:"Crime et braquages",
         d:"21 fév. – 2 mai 2025",
-        t:"Une île de criminels, de braquages et de fortunes volées.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -1351,7 +1372,7 @@ const CH =
         nom:"Bataille Galactique",
         th:"Mini-saison Star Wars",
         d:"2 mai – 7 juin 2025",
-        t:"Une courte saison consacrée à Star Wars.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -1371,7 +1392,7 @@ const CH =
         nom:"Super",
         th:"Super-héros",
         d:"7 juin – 7 août 2025",
-        t:"Les pouvoirs des super-héros débarquent. L'histoire prépare un affrontement avec la Présence Sombre.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -1401,7 +1422,7 @@ const CH =
         nom:"Alerte aux Insectes",
         th:"Invasion d'insectes",
         d:"7 août – 1er nov. 2025",
-        t:"Une invasion d'insectes géants, des collaborations avec Halo et Power Rangers, et l'histoire principale qui avance vers la finale.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -1436,7 +1457,7 @@ const CH =
         nom:"Les Simpson",
         th:"Mini-saison",
         d:"1er nov. – 29 nov. 2025",
-        t:"Une mini-saison en forme de crossover, avant la finale du chapitre.",
+        t:"Non remplit",
         e:"Zero Hour (29 nov. 2025) : les héros affrontent la Présence Sombre et relancent le Point Zéro.",
         maps:
         [
@@ -1471,7 +1492,7 @@ const CH =
         nom:"Déferlante d'Adrénaline",
         th:"Côte Ouest et Hollywood",
         d:"29 nov. 2025 – 19 mars 2026",
-        t:"Les Sept et la Dernière Réalité reviennent après trois chapitres d'absence. Le Dark Voyager prend le contrôle de InnoLoop Labs et du Point Zéro, et l'Ordre construit une balise pour appeler les survivants des Sept.",
+        t:"Non remplit",
         e:"Un événement de fusée marque la saison.",
         maps:
         [
@@ -1522,7 +1543,7 @@ const CH =
         nom:"Rivalités",
         th:"Rivalités",
         d:"19 mars – 5 juin 2026",
-        t:"La Fondation répond à l'appel et forme les nouveaux Sept. Elle affronte le Roi des Glaces dans une guerre civile.",
+        t:"Non remplit",
         e:"Shattered : le Roi des Glaces gèle la Fondation, puis le Voyageur le tue. Le Point Zéro est reforgé, l'île est remodelée et le Visiteur trahit Jones.",
         maps:
         [
@@ -1553,7 +1574,7 @@ const CH =
         nom:"Collecte Effrénée",
         th:"Sprites et crime organisé",
         d:"6 juin – 20 août 2026",
-        t:"Le Point Zéro devient instable. Les Sprites, des créatures liées à sa matière, sont découverts et finiront par soigner Jones.",
+        t:"Non remplit",
         e:"Unstable (15 août 2026) : Geno pirate le Point Zéro via une porte dérobée du Stabilisateur et s'en empare.",
         maps:
         [
@@ -1584,7 +1605,7 @@ const CH =
         nom:"Système Hacké",
         th:"Jeux vidéo",
         d:"20 août – 1er nov. 2026",
-        t:"Geno a piraté l'île, et d'autres jeux s'y invitent : Sonic, Mega Man, Tetris et d'autres. Jones, Hope, Slone et AMIE construisent l'Anvil pour traquer un éclat du Point Zéro.",
+        t:"Non remplit",
         maps:
         [
           {
@@ -1619,7 +1640,7 @@ const CH =
         nom:"Chasse aux trésors",
         th:"Mini-saison pirate (One Piece)",
         d:"1er nov. – 5 déc. 2026",
-        t:"Une chasse au trésor sur Crossbones Isle, avec un nouveau capitaine chaque semaine. Le mystère de Captain X court en toile de fond.",
+        t:"Non remplit",
         e:"Out of Time (5 déc. 2026) : Captain X est révélé, Geno est vaincu, et l'île est engloutie.",
         maps:
         [
@@ -1649,7 +1670,7 @@ const CH =
         nom:"Infinité",
         th:"Barrier Bay",
         d:"5 déc. 2026 – 3 mars 2027",
-        t:"Les Sprites ont soigné le Point Zéro, ce qui ouvre une faille vers Barrier Bay. Jones y arrive seul, avec le casque abîmé de Hope. Nouveauté de jeu : le Run, qui permet à un vainqueur de garder son équipement pour une nouvelle partie. La saison s'accompagne d'une collaboration avec Avengers : Doomsday.",
+        t:"Non remplit",
         maps:
         [
           {
