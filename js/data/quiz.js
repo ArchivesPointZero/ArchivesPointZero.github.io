@@ -3,10 +3,10 @@
 const QZ=
 [
     {
-        q:"Quel événement termine le Chapitre 1 ?",
+        q:"Quel événement termine le Chapitre 1 ?", // Question 01
         o:
         [
-            "The Fracture",
+            "Fracture",
             "The End",
             "Collision",
             "Big Bang"
@@ -16,7 +16,7 @@ const QZ=
     },
 
     {
-        q:"Dans quel chapitre Hope apparaît-elle pour la première fois ?",
+        q:"Dans quel chapitre Hope apparaît-elle pour la première fois ?", // Question 02
         o:
         [
             "Chapitre 4",
@@ -29,12 +29,12 @@ const QZ=
     },
 
     {
-        q:"Qui se cachait derrière le faux Visiteur du Chapitre 7 ?",
+        q:"Qui se cachait derrière le faux Visiteur du Chapitre 7 ?", // Question 03
         o:
         [
-            "Le Dark Voyager",
-            "L'Ordre",
-            "Geno",
+            "Le Voyageur Noir",
+            "La Fondation",
+            "Géno",
             "Midas"
         ],
         a:2,
@@ -42,63 +42,63 @@ const QZ=
     },
 
     {
-        q:"Comment s'appelle la saison 4 du Chapitre 7 ?",
+        q:"Comment s'appelle la saison 4 du Chapitre 7 ?", // Question 04
         o:
         [
-            "Override",
-            "Runners",
-            "Showdown",
-            "Pacific Break"
+            "Système Hacké",
+            "Collecte Effrénée",
+            "Rivalités",
+            "Déferlante d'Adrénaline"
         ],
         a:0,
         e:"Override (20 août – 1er nov. 2026), la saison des jeux vidéo."
     },
 
     {
-        q:"Quel événement a mis fin au Chapitre 3 ?",
+        q:"Quel événement a mis fin au Chapitre 3 ?", // Question 05
         o:
         [
-            "Zero Hour",
+            "Heure Zéro",
             "Collision",
             "Big Bang",
-            "The Fracture"
+            "Fracture"
         ],
         a:3,
-        e:"The Fracture détruit l'île le 3 décembre 2022."
+        e:"Fracture détruit l'île le 3 décembre 2022."
     },
 
     {
-        q:"Qui était Captain X ?",
+        q:"Qui était Captain X ?", // Question 06
         o:
         [
-            "Geno",
+            "Géno",
             "Drake",
             "La Fondation",
-            "Peely"
+            "Banane"
         ],
         a:1,
-        e:"Le mystère a été levé durant Out of Time le 5 décembre 2026."
+        e:"Le mystère a été levé durant Requiem le 5 décembre 2026."
     },
 
     {
-        q:"Sur quelle carte commence Fortnite Infinite saison 1 ?",
+        q:"Sur quelle carte commence Fortnite Chapitre 8 saison 1 ?", // Question 07
         o:
         [
             "Oninoshima",
             "Crossbones Isle",
-            "Barrier Bay",
+            "La Baie Enclavée",
             "Golden Coast"
         ],
         a:2,
-        e:"Jones arrive à Barrier Bay après l'ouverture de la faille d'Infini."
+        e:"Jones arrive à la Baie Enclavée après l'ouverture de la faille d'Infini."
     },
 
     {
-        q:"Quel événement du Chapitre 4 a créé de nouveaux univers comme LEGO et Rocket Racing ?",
+        q:"Quel événement du Chapitre 4 a créé de nouveaux univers comme LEGO et Rocket Racing ?", // Question 08
         o:
         [
             "Big Bang",
-            "Zero Hour",
+            "Heure Zéro",
             "Remix",
             "Fracture"
         ],
@@ -107,7 +107,7 @@ const QZ=
     },
 
     {
-        q:"Que détruit la météorite pendant la saison 4 du Chapitre 1 ?",
+        q:"Que détruit la météorite pendant la saison 4 du Chapitre 1 ?", // Question 09
         o:
         [
             "Tilted Towers",
@@ -120,7 +120,7 @@ const QZ=
     },
 
     {
-        q:"Quel objet mystérieux apparaît près de Loot Lake au Chapitre 1 ?",
+        q:"Quel objet mystérieux apparaît près de Loot Lake au Chapitre 1 ?", // Question 10
         o:
         [
             "Un cube violet",
@@ -133,20 +133,20 @@ const QZ=
     },
 
     {
-        q:"Qui répand le Chrome sur l'île au Chapitre 3 ?",
+        q:"Qui répand le Chrome sur l'île au Chapitre 3 ?", // Question 11
         o:
         [
             "La Fondation",
             "Le Héraut",
             "Midas",
-            "Geno"
+            "Géno"
         ],
         a:1,
         e:"Le Héraut répand le Chrome pendant la saison Paradise du Chapitre 3."
     },
 
     {
-        q:"Quelle équipe affronte l'Ordre Imaginé au Chapitre 3 ?",
+        q:"Quelle équipe affronte l'Institut Onirique au Chapitre 3 ?", // Question 12
         o:
         [
             "La Société",
@@ -155,113 +155,113 @@ const QZ=
             "L'Agence"
         ],
         a:1,
-        e:"Les Sept et leurs alliés défendent l'île contre l'Ordre Imaginé."
+        e:"Les Sept et leurs alliés défendent l'île contre l'Institut Onirique."
     },
 
     {
-        q:"Quel duo s'oppose à la Société au début du Chapitre 5 ?",
+        q:"Quel duo s'oppose à la Société au début du Chapitre 5 ?", // Question 13
         o:
         [
             "Hope et Jones",
             "Midas et Jules",
             "La Fondation et le Visiteur",
-            "Geno et Drake"
+            "Géno et Drake"
         ],
         a:0,
         e:"Hope et Jones affrontent la Société dans l'histoire du début du Chapitre 5."
     },
 
     {
-        q:"Que désigne le terme « Looper » dans le lore ?",
+        q:"Que désigne le terme « Boucleur » dans le lore ?", // Question 14
         o:
         [
             "Un membre des Sept",
             "Un joueur prisonnier de la Boucle",
             "Un gardien du Point Zéro",
-            "Un voyageur temporel de l'Ordre"
+            "Un voyageur temporel des Subversifs"
         ],
         a:1,
-        e:"Le terme Looper désigne les joueurs bloqués dans la Boucle."
+        e:"Le terme Boucleur désigne les joueurs bloqués dans la Boucle."
     },
 
     {
-        q:"Quel événement lance le lore avec une fusée tirée depuis Dusty Depot ?",
+        q:"Quel événement lance le lore avec une fusée tirée depuis Dusty Depot ?", // Question 15
         o:
         [
             "The End",
             "Collision",
             "Lancement de la fusée",
-            "Zero Hour"
+            "Heure Zéro"
         ],
         a:2,
         e:"Le lancement de la fusée a lieu le 30 juin 2018 et ouvre des failles dans le ciel."
     },
 
     {
-        q:"Quel événement avale l'île d'origine dans un trou noir ?",
+        q:"Quel événement avale l'île d'origine dans un trou noir ?", // Question 16
         o:
         [
-            "The Fracture",
+            "Fracture",
             "The End",
             "Big Bang",
-            "Shattered"
+            "Requiem"
         ],
         a:1,
         e:"The End engloutit l'île d'origine et clôt le Chapitre 1."
     },
 
     {
-        q:"Quel événement voit Galactus attaquer l'île ?",
+        q:"Quel événement voit Galactus attaquer l'île ?", // Question 17
         o:
         [
             "Collision",
-            "Devourer of Worlds",
-            "The Fracture",
-            "Zero Hour"
+            "Le Dévoreur de Monde",
+            "Fracture",
+            "Heure Zéro"
         ],
         a:1,
-        e:"Devourer of Worlds met en scène l'attaque de Galactus et la défense de l'île avec les héros Marvel."
+        e:"Le Dévoreur de Monde met en scène l'attaque de Galactus et la défense de l'île avec les héros Marvel."
     },
 
     {
-        q:"Quel événement provoque le retournement de l'île du Chapitre 2 ?",
+        q:"Quel événement provoque le retournement de l'île du Chapitre 2 ?", // Question 18
         o:
         [
             "Collision",
             "The End",
             "Big Bang",
-            "Out of Time"
+            "Requiem"
         ],
         a:0,
         e:"Pendant Collision, la Reine Cube et les Sept s'affrontent et l'île se retourne."
     },
 
     {
-        q:"Quel événement détruit l'île du Chapitre 3 ?",
+        q:"Quel événement détruit l'île du Chapitre 3 ?", // Question 19
         o:
         [
-            "Zero Hour",
-            "Shattered",
-            "The Fracture",
-            "Remix : The Finale"
+            "Heure Zéro",
+            "Requiem",
+            "Fracture",
+            "Remix : Le Final"
         ],
         a:2,
-        e:"The Fracture détruit l'île le 3 décembre 2022 et ouvre la voie au Chapitre 4."
+        e:"Fracture détruit l'île le 3 décembre 2022 et ouvre la voie au Chapitre 4."
     },
 
     {
-        q:"Quel événement est associé à la naissance de nouveaux univers comme LEGO Fortnite ?",
+        q:"Quel événement est associé à la naissance de nouveaux univers comme LEGO Fortnite ?", // Question 20
         o:
         [
             "The End",
             "Big Bang",
             "Collision",
-            "Unstable"
+            "Heure Zéro"
         ],
         a:1,
         e:"Le Big Bang déclenche l'apparition de nouveaux univers, dont LEGO, Festival et Rocket Racing."
     },
-
+/*
     {
         q:"Quel événement du Chapitre 5 conduit Jones, Hope et le Looper vers Oninoshima ?",
         o:
@@ -651,4 +651,5 @@ const QZ=
         a:2,
         e:"The Fracture clôt le Chapitre 3 et ouvre le Chapitre 4."
     }
+    */
 ];
