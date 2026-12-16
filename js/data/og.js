@@ -21,7 +21,7 @@ const CH_OG =
         [
           {
             v:"V33.00",
-            img:"mages/Map/CHOG/S1/CHOGS1V33.00.webp"
+            img:"Images/Map/CHOG/S1/CHOGS1V33.00.webp"
           } // ex. img:"Images/Map/CHOG/S1/CHOGS1V1.webp"
         ]
       },
