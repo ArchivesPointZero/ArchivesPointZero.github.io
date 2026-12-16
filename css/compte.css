@@ -65,7 +65,7 @@ button.btn{cursor:pointer}
 /* pastilles */
 .badge{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;font-family:var(--f-mono);font-size:.72rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;vertical-align:middle}
 .badge-createur{background:var(--grad);color:var(--on-accent);box-shadow:0 0 12px rgba(255,111,208,.45)}
-.prof-head .badge{display:flex;width:max-content;margin:6px 0 8px}
+.prof-head h3 .badge{margin-left:12px}
 .prof-head .mono{display:block}
 .badge.mini{padding:0;width:20px;height:20px;justify-content:center;font-size:.75rem;flex-shrink:0}
 
