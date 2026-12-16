@@ -41,10 +41,18 @@ function avatarHTML(cls = "") {
     ? `<img class="avatar ${cls}" src="${esc(url)}" alt="">`
     : `<span class="avatar ${cls}" aria-hidden="true">${esc(displayName().charAt(0).toUpperCase())}</span>`;
 }
+/* pastilles (attribuées uniquement depuis Supabase, voir sql/badges.sql) */
+const BADGES = { createur: { label: "Créateur", icon: "★" } };
+function badgeHTML(full) {
+  const b = BADGES[currentProfile?.badge];
+  if (!b) return "";
+  return full ? `<span class="badge badge-${currentProfile.badge}">${b.icon} ${b.label}</span>`
+              : `<span class="badge badge-${currentProfile.badge} mini" title="${b.label}" aria-label="${b.label}">${b.icon}</span>`;
+}
 function renderAccount() {
   const box = $("#account");
   if (currentUser) {
-    box.innerHTML = `<a class="acc-user" href="#compte" title="Mon profil">${avatarHTML()}<span class="acc-name">${esc(displayName())}</span></a>
+    box.innerHTML = `<a class="acc-user" href="#compte" title="Mon profil">${avatarHTML()}<span class="acc-name">${esc(displayName())}</span>${badgeHTML(false)}</a>
       <button class="btn small" id="logoutBtn">Déconnexion</button>`;
     $("#logoutBtn").onclick = async () => { await sb.auth.signOut(); if (location.hash.startsWith("#compte")) location.hash = "#accueil"; };
   } else {
@@ -109,7 +117,8 @@ function authError(err) {
 /* --- profil --- */
 async function loadProfile() {
   const { data } = await sb.from("profiles").select("pseudo,bio,avatar_url,created_at").eq("user_id", currentUser.id).maybeSingle();
-  return data || null;
+  const { data: bd } = await sb.from("user_badges").select("badge").eq("user_id", currentUser.id).maybeSingle();
+  return data ? { ...data, badge: bd?.badge || null } : null;
 }
 
 /* --- scores du quiz --- */
