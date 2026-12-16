@@ -234,3 +234,13 @@ nav a[aria-current="page"],.btn.primary,.now .pill,.tag.gold,.seasons button[ari
 .now{border:2px solid transparent;background:linear-gradient(var(--surface),var(--surface)) padding-box,var(--grad) border-box}
 .stat{border-top:0;background:var(--grad) top/100% 2px no-repeat}
 .card:hover{box-shadow:0 0 24px var(--ring)}
+
+/* choix du mode sur la page Histoire */
+.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.mode-card{display:grid;gap:8px;align-content:center;min-height:180px;padding:28px 22px;text-align:center;border:2px solid transparent;border-radius:18px;
+  background:linear-gradient(var(--surface),var(--surface)) padding-box,var(--grad) border-box;transition:transform .15s,box-shadow .15s}
+.mode-card:hover{transform:translateY(-3px);box-shadow:0 0 28px var(--ring)}
+.mode-card b{font-family:var(--f-display);font-size:clamp(1.2rem,3vw,1.8rem)}
+.mode-card span{color:var(--muted);font-size:.93rem}
+.mode-back{margin-bottom:20px}
+@media(max-width:600px){.modes{grid-template-columns:1fr}.mode-card{min-height:130px}}
