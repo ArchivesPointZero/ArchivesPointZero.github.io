@@ -6,7 +6,7 @@ const CH =
     id:"c1",
     n:"Chapitre 1",
     dates:"2017 – oct. 2019",
-    res:"L'île d'origine, une météorite, un Cube mystérieux et des fusées. Tout se termine dans un trou noir.",
+    res:"Non remplit",
     s:
     [
       {
@@ -135,7 +135,7 @@ const CH =
         th:"Film de super-héro",
         d:"1er mai – 12 juil. 2018",
         t:"Non remplit",
-        e:"Lancement de la fusée (30 juin 2018)",
+        e:"Non remplit",
         maps:
         [
           {
@@ -211,7 +211,7 @@ const CH =
         th:"Fortnitemares",
         d:"27 sept. – 6 déc. 2018",
         t:"Non remplit",
-        e:"L'événement du Cube (fin 2018)",
+        e:"Non remplit",
         maps:
         [
           {
@@ -377,7 +377,7 @@ const CH =
         th:"Mecha contre monstre",
         d:"1er août – 13 oct. 2019",
         t:"Non remplit",
-        e:"The End (13 oct. 2019) : un trou noir avale l'île.",
+        e:"Non remplit",
         maps:
         [
           {
@@ -418,7 +418,7 @@ const CH =
     id:"c2",
     n:"Chapitre 2",
     dates:"oct. 2019 – déc. 2021",
-    res:"Une nouvelle île naît du trou noir. Agents secrets, super-héros, aliens et la Reine Cube.",
+    res:"Non remplit",
     s:
     [
       {
@@ -547,7 +547,7 @@ const CH =
         th:"Marvel",
         d:"27 août – 1er déc. 2020",
         t:"Non remplit",
-        e:"Devourer of Worlds (28 nov. 2020) : Galactus attaque l'île.",
+        e:"Non remplit",
         maps:
         [
           {
@@ -713,7 +713,7 @@ const CH =
         th:"Cubes",
         d:"13 sept. – 4 déc. 2021",
         t:"Non remplit",
-        e:"Collision (4 déc. 2021) : l'île se retourne.",
+        e:"Non remplit",
         maps:
         [
           {
@@ -754,7 +754,7 @@ const CH =
     id:"c3",
     n:"Chapitre 3",
     dates:"déc. 2021 – déc. 2022",
-    res:"L'île retournée, la Résistance des Sept contre l'Institut Onirique, puis l'arrivée du Chrome.",
+    res:"Non remplit",
     s:
     [
       {
@@ -883,7 +883,7 @@ const CH =
         th:"Chrome",
         d:"18 sept. – 3 déc. 2022",
         t:"Non remplit",
-        e:"The Fracture (3 déc. 2022) : l'île est détruite, et le Point Zéro en reconstruit une.",
+        e:"Non remplit",
         maps:
         [
           {
@@ -920,7 +920,7 @@ const CH =
     id:"c4",
     n:"Chapitre 4",
     dates:"déc. 2022 – déc. 2023",
-    res:"Un nouvel archipel, des failles entre réalités, un voyage dans le temps et le retour de l'île d'origine.",
+    res:"Non remplit",
     s:
     [
       {
@@ -1073,7 +1073,7 @@ const CH =
         th:"Retour au Chapitre 1",
         d:"3 nov. – 2 déc. 2023",
         t:"Non remplit",
-        e:"Big Bang (2 déc. 2023) : Jones remonte le temps et déclenche le Big Bang, qui crée de nouveaux univers (LEGO, Festival, Rocket Racing).",
+        e:"Non remplit",
         maps:
         [
           {
@@ -1104,7 +1104,7 @@ const CH =
     id:"c5",
     n:"Chapitre 5",
     dates:"déc. 2023 – nov. 2024",
-    res:"Jones rencontre Hope. La Société, le Doom et un détour par le Chapitre 2.",
+    res:"Non remplit",
     s:
     [
       {
@@ -1263,7 +1263,7 @@ const CH =
         th:"Retour musical",
         d:"2 nov. - 30 nov. 2024",
         t:"Non remplit",
-        e:"Remix : The Finale (30 nov. 2024) : Jones, Hope et le Looper rejoignent la réalité d'Oninoshima.",
+        e:"Non remplit",
         maps:
         [
           {
@@ -1294,7 +1294,7 @@ const CH =
     id:"c6",
     n:"Chapitre 6",
     dates:"déc. 2024 – nov. 2025",
-    res:"L'île d'Oninoshima, des démons, des super-héros et la menace de la Présence Sombre.",
+    res:"Non remplit",
     s:
     [
       {
@@ -1458,7 +1458,7 @@ const CH =
         th:"Mini-saison",
         d:"1er nov. – 29 nov. 2025",
         t:"Non remplit",
-        e:"Zero Hour (29 nov. 2025) : les héros affrontent la Présence Sombre et relancent le Point Zéro.",
+        e:"Non remplit",
         maps:
         [
           {
@@ -1484,7 +1484,7 @@ const CH =
     id:"c7",
     n:"Chapitre 7",
     dates:"29 nov. 2025 – 5 déc. 2026",
-    res:"La Côte Dorée, les éclats du Point Zéro et un faux Visiteur qui n'est autre que Geno. Le chapitre se clôt en pirates.",
+    res:"Non remplit",
     s:
     [
       {
@@ -1493,7 +1493,7 @@ const CH =
         th:"Côte Ouest et Hollywood",
         d:"29 nov. 2025 – 19 mars 2026",
         t:"Non remplit",
-        e:"Un événement de fusée marque la saison.",
+        e:"Non remplit",
         maps:
         [
           {
@@ -1544,7 +1544,7 @@ const CH =
         th:"Rivalités",
         d:"19 mars – 5 juin 2026",
         t:"Non remplit",
-        e:"Shattered : le Roi des Glaces gèle la Fondation, puis le Voyageur le tue. Le Point Zéro est reforgé, l'île est remodelée et le Visiteur trahit Jones.",
+        e:"Non remplit",
         maps:
         [
           {
@@ -1575,7 +1575,7 @@ const CH =
         th:"Sprites et crime organisé",
         d:"6 juin – 20 août 2026",
         t:"Non remplit",
-        e:"Unstable (15 août 2026) : Geno pirate le Point Zéro via une porte dérobée du Stabilisateur et s'en empare.",
+        e:"Non remplit",
         maps:
         [
           {
@@ -1641,7 +1641,7 @@ const CH =
         th:"Mini-saison pirate (One Piece)",
         d:"1er nov. – 5 déc. 2026",
         t:"Non remplit",
-        e:"Out of Time (5 déc. 2026) : Captain X est révélé, Geno est vaincu, et l'île est engloutie.",
+        e:"Non remplit",
         maps:
         [
           {
@@ -1662,7 +1662,7 @@ const CH =
     id:"c8",
     n:"Chapitre 8",
     dates:"depuis le 5 déc. 2026",
-    res:"Epic abandonne la numérotation par chapitre. Certains médias parlent déjà de « Chapitre 8 ».",
+    res:"Non remplit",
     s:
     [
       {
