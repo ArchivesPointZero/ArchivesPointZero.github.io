@@ -4,7 +4,7 @@
 let qi=0,score=0,answered=false,quizRun=[];
 const QUIZ_LENGTH=10;
 
-function renderQuizIntro(){
+async function renderQuizIntro(){
   const el=$("#quiz");
   el.innerHTML=`<span class="mono">Archives du Point Zéro · Épreuve de connaissances</span>
     <h3>Prêt à tester votre mémoire du lore ?</h3>
@@ -12,6 +12,22 @@ function renderQuizIntro(){
     <p class="mono">${QZ.length} questions disponibles · 10 par partie</p>
     <div class="btns" style="margin-top:18px"><button class="btn primary" id="startQuiz">Commencer</button></div>`;
   $("#startQuiz").onclick=startQuiz;
+  showQuizStats();
+}
+/* Meilleur score (compte connecté) ou invitation à se connecter */
+async function showQuizStats(){
+  const intro=$("#startQuiz");if(!intro)return;
+  const box=document.createElement("p");
+  if(typeof currentUser!=="undefined"&&currentUser){
+    const st=await getQuizStats();
+    if(!$("#startQuiz"))return;
+    box.className="quiz-best";
+    box.textContent=st?`Votre meilleur score : ${st.best.score} / ${st.best.total} · ${st.games} partie${st.games>1?"s":""} jouée${st.games>1?"s":""}`:"Aucune partie enregistrée pour l'instant : vos scores seront sauvegardés.";
+  }else if(typeof sb!=="undefined"&&sb){
+    box.className="quiz-hint";
+    box.textContent="Connectez-vous pour sauvegarder vos scores.";
+  }else return;
+  intro.parentElement.after(box);
 }
 function startQuiz(){
   quizRun=[...QZ].sort(()=>Math.random()-.5).slice(0,QUIZ_LENGTH);
@@ -36,6 +52,11 @@ function renderQuiz(){
         <button class="btn primary" id="again">Rejouer avec 10 nouvelles questions</button>
         <button class="btn" id="quizHome">Retour à l'accueil du quiz</button>
       </div>`;
+    if(typeof saveQuizScore==="function"&&typeof currentUser!=="undefined"&&currentUser){
+      saveQuizScore(score,quizRun.length).then(ok=>{
+        if(ok)el.querySelector(".lead").insertAdjacentHTML("afterend",'<p class="quiz-best">Score enregistré sur votre compte.</p>');
+      });
+    }
     $("#again").onclick=startQuiz;
     $("#quizHome").onclick=renderQuizIntro;
     return;
