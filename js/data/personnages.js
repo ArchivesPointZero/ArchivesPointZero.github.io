@@ -4,121 +4,121 @@ const PERSOS=[
     {
         n:"Jones (Jonesy)",
         c:"heros",
-        r:"Héros principal"
+        r:"Non remplit"
     },
 
     {
         n:"Hope",
         c:"heros",
-        r:"Alliée de Jones"
+        r:"Non remplit"
     },
 
     {
         n:"La Fondation",
         c:"heros",
-        r:"Membre des Sept"
+        r:"Non remplit"
     },
 
     {
         n:"L'Ordre",
         c:"heros",
-        r:"Membre des Sept"
+        r:"Non remplit"
     },
     
     {
         n:"Le Scientifique",
         c:"heros",
-        r:"Ingénieur des Sept"
+        r:"Non remplit"
     },
 
     {
         n:"Le Paradigme",
         c:"heros",
-        r:"Membre des Sept"
+        r:"Non remplit"
     },
 
     {
         n:"L'Origine",
         c:"heros",
-        r:"Membre des Sept"
+        r:"Non remplit"
     },
 
     {
         n:"Le Visiteur",
-        c:"allie",
-        r:"Navigateur des Sept"
+        c:"heros",
+        r:"Non remplit"
     },
 
     {
         n:"L'Institution",
-        c:"allie",
-        r:"Navigateur des Sept"
+        c:"heros",
+        r:"Non remplit"
     },
 
     {
         n:"L'Onirisme",
-        c:"allie",
-        r:"Navigateur des Sept"
+        c:"heros",
+        r:"Non remplit"
     },
 
     {
         n:"Docteur Slone",
         c:"allie",
-        r:"Ex-agente de l'Ordre Imaginé"
+        r:"Non remplit"
     },
 
     {
         n:"Peely",
         c:"allie",
-        r:"Résistance"
+        r:"Non remplit"
     },
 
     {
         n:"Les Sprites",
         c:"allie",
-        r:"Créatures du Point Zéro"
+        r:"Non remplit"
     },
 
     {
         n:"Geno",
         c:"ennemi",
-        r:"Antagoniste majeur"
+        r:"Non remplit"
     },
 
     {
         n:"Le Dark Voyager",
         c:"ennemi",
-        r:"Chasseur d'éclats"
+        r:"Non remplit"
     },
 
     {
         n:"Le Roi des Glaces",
         c:"ennemi",
-        r:"Tyran du Chapitre 7"
+        r:"Non remplit"
     },
 
     {
         n:"La Reine Cube",
         c:"ennemi",
-        r:"Dirigeante de la Dernière Réalité"
+        r:"Non remplit"
     },
 
     {
         n:"Le Héraut",
         c:"ennemi",
-        r:"Maître du Chrome"
+        r:"Non remplit"
     },
 
     {
         n:"Midas",
         c:"ennemi",
-        r:"Chef du crime international"
+        r:"Non remplit"
     },
 
     {
         n:"Captain X",
         c:"neutre",
-        r:"Mystère de Treasure Hunters"
+        r:"Non remplit"
     }
 ];
 
