@@ -5,7 +5,8 @@
    Cartes : maps:[{v:"Nom de la version",img:"chemin/image.webp"}, ...]  (une entrée par version, dans l'ordre de l'évolution).
    Une version dont img est vide affiche un emplacement « à ajouter ». L'ancienne forme img:"..." reste acceptée. */
 let curM=0,lastKey="",mapOpen=false;
-/* Mode affiché : "br" utilise CH (data/chapitres.js), "og" utilise CH_OG (data/og.js) */
+/* Modes de la page Histoire, chacun avec son fichier de données dans js/data/ */
+const MODES={br:CH,og:CH_OG,reload:CH_RELOAD,blitz:CH_BLITZ,autres:CH_AUTRES};
 let LISTE=CH,mode="br";
 /* Lien saison → fiche événement : trouvé automatiquement par le nom de l'événement dans s.e.
    Pour forcer ou corriger, ajoutez ev:"Nom exact de l'événement" à la saison. */
@@ -61,7 +62,7 @@ if(lb&&lbImg){
 
 /* choix Battle Royale / OG */
 function openHistoire(m){
-  if(m!==mode){mode=m;LISTE=m==="og"?CH_OG:CH;curC=m==="og"?0:CH.length-1;curS=0}
+  if(m!==mode){mode=m;LISTE=MODES[m];curC=m==="br"?CH.length-1:0;curS=0}
   $("#modeChoice").hidden=true;$("#modeContent").hidden=false;
   renderStory();
 }
