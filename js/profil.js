@@ -1,7 +1,8 @@
-// Page "Mon profil" : scores, historique, pseudo, bio, photo
+// Page "Mon profil" (consultation) et page "Modifier mon profil" (pseudo, bio, photo)
 
 let newAvatarBlob = null;   // photo choisie, pas encore enregistrée
 let removeAvatar = false;   // true si l'utilisateur veut retirer sa photo
+let profilFlash = "";       // message affiché une fois sur la page profil après une modification
 
 async function renderProfil() {
   const el = $("#profil");
@@ -13,7 +14,6 @@ async function renderProfil() {
     const b = $("#profLogin"); if (b) b.onclick = openAuth;
     return;
   }
-  newAvatarBlob = null; removeAvatar = false;
   const scores = await fetchScores();
   if (!currentUser) return; // déconnecté pendant le chargement
   const p = currentProfile || {};
@@ -30,6 +30,7 @@ async function renderProfil() {
         <h3>${esc(displayName())}</h3>
         <span class="mono">${esc(currentUser.email)}${since ? " · membre depuis " + since : ""}</span>
         <p class="prof-bio">${p.bio ? esc(p.bio) : "<em>Pas encore de bio.</em>"}</p>
+        <a class="btn primary small" href="#compte-modifier" style="margin-top:14px">Modifier mon profil</a>
       </div>
     </div>
 
@@ -42,7 +43,23 @@ async function renderProfil() {
     ${games ? `<ul class="hist">${scores.slice(0, 10).map(s => `<li><span>${fmt(s.created_at)}</span><strong>${s.score} / ${s.total}</strong></li>`).join("")}</ul>`
             : `<p class="quiz-hint">Aucune partie enregistrée. <a href="#quiz">Faire le quiz</a></p>`}
 
-    <span class="mono kicker" style="margin-top:32px">Modifier mon profil</span>
+`;
+  if (profilFlash) { $("#profil").insertAdjacentHTML("afterbegin", `<p class="auth-msg ok">${profilFlash}</p>`); profilFlash = ""; }
+}
+
+/* --- page "Modifier mon profil" --- */
+async function renderProfilEdit() {
+  const el = $("#profilEdit");
+  if (!el) return;
+  if (!currentUser) {
+    el.innerHTML = `<div class="quiz"><h3>Connectez-vous pour modifier votre profil</h3>
+      <div class="btns" style="margin-top:18px"><button class="btn primary" id="editLogin">Connexion</button></div></div>`;
+    const b = $("#editLogin"); if (b) b.onclick = openAuth;
+    return;
+  }
+  newAvatarBlob = null; removeAvatar = false;
+  const p = currentProfile || {};
+  el.innerHTML = `
     <form id="profForm" class="prof-form">
       <div class="prof-photo">
         <div id="avatarPreview">${avatarHTML("big")}</div>
@@ -57,7 +74,7 @@ async function renderProfil() {
       <input id="profPseudo" value="${esc(p.pseudo || "")}" maxlength="20" required autocomplete="nickname">
       <label for="profBio">Bio <span class="mono" id="bioCount"></span></label>
       <textarea id="profBio" rows="4" maxlength="300" placeholder="Parlez de vous, de votre chapitre préféré…">${esc(p.bio || "")}</textarea>
-      <div class="btns" style="margin-top:16px"><button class="btn primary" id="profSave" type="submit">Enregistrer</button></div>
+      <div class="btns" style="margin-top:16px"><button class="btn primary" id="profSave" type="submit">Enregistrer</button><a class="btn" href="#compte">Annuler</a></div>
       <p class="auth-msg" id="profMsg" role="status"></p>
     </form>`;
 
@@ -124,8 +141,11 @@ async function saveProfil(e) {
 
   currentProfile = await loadProfile();
   renderAccount();
-  await renderProfil();
-  const m = $("#profMsg"); if (m) { m.className = "auth-msg ok"; m.textContent = "Profil enregistré ✔"; }
+  profilFlash = "Profil enregistré ✔";
+  location.hash = "#compte"; // ramène à la page profil (le message s'y affiche)
 }
 
-window.addEventListener("hashchange", () => { if (location.hash === "#compte") renderProfil(); });
+window.addEventListener("hashchange", () => {
+  if (location.hash === "#compte") renderProfil();
+  if (location.hash === "#compte-modifier") renderProfilEdit();
+});
