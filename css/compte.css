@@ -1,0 +1,63 @@
+/* Comptes : bouton dans l'en-tête et fenêtre de connexion */
+
+#account{display:flex;align-items:center;gap:10px;flex-shrink:0}
+#account[hidden]{display:none}
+.btn.small{padding:7px 14px;font-size:.85rem}
+button.btn{cursor:pointer}
+@media(max-width:700px){.acc-name{display:none}}
+
+#authDialog{border:1px solid var(--line);border-radius:16px;padding:26px;background:var(--surface);color:var(--fg);width:min(380px,calc(100vw - 32px))}
+#authDialog::backdrop{background:rgba(11,23,64,.55)}
+#authDialog h3{font-size:1.2rem;margin-bottom:16px}
+#authDialog label{display:block;font-size:.85rem;font-weight:700;margin:12px 0 6px}
+#authDialog input{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:inherit}
+#authDialog input:focus{outline:2px solid var(--violet);border-color:transparent}
+#authSubmit{width:100%;margin-top:18px}
+#authSwitch{display:block;margin:14px auto 0;background:none;border:0;color:var(--accent-text);text-decoration:underline;font-size:.88rem}
+#authClose{position:absolute;top:10px;right:12px;background:none;border:0;font-size:1.4rem;line-height:1;color:var(--muted)}
+.auth-msg{min-height:1.3em;margin-top:12px;font-size:.88rem;color:var(--muted)}
+.auth-msg.err{color:#c0264b}
+.auth-msg.ok{color:var(--accent-text)}
+.quiz-best{margin:14px 0 0;padding:10px 14px;border-left:3px solid var(--accent);background:var(--surface2);border-radius:0 10px 10px 0;font-size:.92rem}
+.quiz-hint{color:var(--muted);font-size:.88rem;margin-top:12px}
+
+/* pseudo + photo dans la barre du haut */
+.acc-user{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:.9rem;max-width:180px}
+.acc-user:hover .acc-name{color:var(--accent-text)}
+.acc-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.avatar{width:30px;height:30px;border-radius:50%;object-fit:cover;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;
+  background:var(--grad);color:var(--on-accent);font-family:var(--f-display);font-weight:700;font-size:.85rem;border:2px solid var(--accent)}
+.avatar.big{width:96px;height:96px;font-size:2.2rem}
+
+/* page profil */
+#authDialog [hidden]{display:none}
+.prof-head{display:flex;gap:20px;align-items:center;margin:24px 0 32px;flex-wrap:wrap}
+.prof-head h3{font-size:1.5rem;margin-bottom:4px}
+.prof-bio{margin-top:10px;max-width:60ch;white-space:pre-wrap;overflow-wrap:anywhere}
+.pstats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:520px}
+.pstat{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:16px}
+.pstat strong{display:block;font-family:var(--f-display);font-size:1.6rem}
+.pstat span{color:var(--muted);font-size:.88rem}
+.hist{list-style:none;margin:16px 0 0;padding:0;max-width:420px;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
+.hist li{display:flex;justify-content:space-between;padding:10px 16px;border-bottom:1px solid var(--line);font-size:.92rem}
+.hist li:last-child{border-bottom:0}
+.prof-form{max-width:520px}
+.prof-form label{display:block;font-size:.85rem;font-weight:700;margin:16px 0 6px}
+.prof-form input:not([type=file]),.prof-form textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--fg);font:inherit}
+.prof-form textarea{resize:vertical}
+.prof-form input:focus,.prof-form textarea:focus{outline:2px solid var(--violet);border-color:transparent}
+.prof-form label.btn{display:inline-block;margin:0;cursor:pointer}
+.prof-photo{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+
+/* barre du haut : sur écran moyen, le menu passe sur une 2e ligne pour que rien ne soit coupé */
+#account{margin-left:auto}
+@media(max-width:1120px){
+  .bar{flex-wrap:wrap;row-gap:6px}
+  #nav{order:3;flex:1 0 100%}
+}
+
+/* tout sur une ligne : liens du menu un peu plus serrés, pseudo tronqué avec "…" s'il est long */
+#nav a{padding:7px 10px}
+.bar{gap:12px}
+.acc-user{max-width:200px}
+.acc-name{max-width:150px}
