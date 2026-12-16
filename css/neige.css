@@ -1,0 +1,41 @@
+/* Neige qui tombe par-dessus toute la page (CSS seul, aucun script).
+   À ajouter avec : <link rel="stylesheet" href="neige.css"> après les autres feuilles de style.
+   Pour l'enlever : retirer cette ligne. */
+
+html{--snow:rgba(80,145,230,.85)}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]){--snow:rgba(255,255,255,.92)}}
+html[data-theme="dark"]{--snow:rgba(255,255,255,.92)}
+
+html::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:9999;            /* au-dessus de tout */
+  pointer-events:none;     /* ne bloque aucun clic */
+  background-image:
+    radial-gradient(circle at 20px 30px,var(--snow) 0 2px,transparent 3px),
+    radial-gradient(circle at 90px 120px,var(--snow) 0 3px,transparent 4.5px),
+    radial-gradient(circle at 150px 60px,var(--snow) 0 1.5px,transparent 2.5px),
+    radial-gradient(circle at 60px 200px,var(--snow) 0 2.5px,transparent 3.5px),
+    radial-gradient(circle at 220px 140px,var(--snow) 0 2px,transparent 3px),
+    radial-gradient(circle at 40px 90px,var(--snow) 0 4px,transparent 6px),
+    radial-gradient(circle at 170px 230px,var(--snow) 0 1.5px,transparent 2.5px),
+    radial-gradient(circle at 300px 80px,var(--snow) 0 2.5px,transparent 4px),
+    radial-gradient(circle at 110px 330px,var(--snow) 0 3.5px,transparent 5px);
+  background-size:
+    170px 170px, 230px 230px, 130px 130px, 290px 290px, 310px 310px,
+    410px 410px, 190px 190px, 370px 370px, 450px 450px;
+  animation:neige 16s linear infinite;
+}
+
+/* chaque couche descend de la hauteur de sa tuile : boucle sans coupure, vitesses différentes */
+@keyframes neige{
+  from{background-position:0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0}
+  to{background-position:
+    170px 170px, -230px 230px, 0 130px, 290px 290px, 0 310px,
+    -410px 410px, 190px 190px, 0 370px, -450px 450px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  html::after{animation:none;opacity:.35}
+}
