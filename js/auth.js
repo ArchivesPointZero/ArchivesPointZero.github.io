@@ -1,0 +1,130 @@
+// Comptes utilisateurs (Supabase) : connexion, inscription, déconnexion, profil, scores du quiz
+
+let sb = null;             // client Supabase (null si la bibliothèque n'a pas pu se charger)
+let currentUser = null;    // utilisateur connecté, ou null
+let currentProfile = null; // profil { pseudo, bio, avatar_url, created_at }, ou null
+const PSEUDO_RE = /^[A-Za-z0-9_.-]{3,20}$/;
+
+function initAuth() {
+  const box = $("#account");
+  if (!window.supabase) { box.hidden = true; renderProfil(); return; } // hors ligne : le site reste utilisable
+  sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+  sb.auth.getSession().then(({ data }) => setUser(data.session?.user || null));
+  sb.auth.onAuthStateChange((_event, session) => setUser(session?.user || null));
+  $("#authForm").addEventListener("submit", submitAuth);
+  $("#authSwitch").addEventListener("click", () => setMode(authMode === "login" ? "signup" : "login"));
+  $("#authClose").addEventListener("click", () => $("#authDialog").close());
+}
+
+function setUser(user) {
+  const changed = (user?.id || null) !== (currentUser?.id || null);
+  currentUser = user;
+  if (!user) currentProfile = null;
+  renderAccount();
+  if (changed || user) setTimeout(refreshAccount, 0); // différé : on n'appelle pas Supabase dans son propre callback
+}
+async function refreshAccount() {
+  if (currentUser) currentProfile = await loadProfile();
+  renderAccount();
+  renderProfil();
+  if ($("#startQuiz")) renderQuizIntro(); // rafraîchit "meilleur score"
+}
+
+/* --- barre du haut --- */
+function displayName() {
+  return currentProfile?.pseudo || (currentUser?.email || "").split("@")[0];
+}
+function avatarHTML(cls = "") {
+  const url = currentProfile?.avatar_url;
+  return url
+    ? `<img class="avatar ${cls}" src="${esc(url)}" alt="">`
+    : `<span class="avatar ${cls}" aria-hidden="true">${esc(displayName().charAt(0).toUpperCase())}</span>`;
+}
+function renderAccount() {
+  const box = $("#account");
+  if (currentUser) {
+    box.innerHTML = `<a class="acc-user" href="#compte" title="Mon profil">${avatarHTML()}<span class="acc-name">${esc(displayName())}</span></a>
+      <button class="btn small" id="logoutBtn">Déconnexion</button>`;
+    $("#logoutBtn").onclick = async () => { await sb.auth.signOut(); if (location.hash === "#compte") location.hash = "#accueil"; };
+  } else {
+    box.innerHTML = `<button class="btn small primary" id="loginBtn">Connexion</button>`;
+    $("#loginBtn").onclick = openAuth;
+  }
+}
+
+/* --- fenêtre de connexion / inscription --- */
+let authMode = "login";
+function setMode(mode) {
+  authMode = mode;
+  const login = mode === "login";
+  $("#authTitle").textContent = login ? "Connexion" : "Créer un compte";
+  $("#authSubmit").textContent = login ? "Se connecter" : "S'inscrire";
+  $("#authSwitch").textContent = login ? "Pas encore de compte ? S'inscrire" : "Déjà un compte ? Se connecter";
+  $("#authPass").autocomplete = login ? "current-password" : "new-password";
+  $("#pseudoRow").hidden = login;
+  $("#authPseudo").required = !login;
+  $("#authMsg").textContent = "";
+}
+function openAuth() { setMode("login"); $("#authDialog").showModal(); }
+
+async function submitAuth(e) {
+  e.preventDefault();
+  const email = $("#authMail").value.trim(), password = $("#authPass").value;
+  const pseudo = $("#authPseudo").value.trim();
+  const msg = $("#authMsg"), btn = $("#authSubmit");
+  const fail = t => { msg.className = "auth-msg err"; msg.textContent = t; btn.disabled = false; };
+  msg.className = "auth-msg"; msg.textContent = "Un instant…"; btn.disabled = true;
+
+  let res;
+  if (authMode === "login") {
+    res = await sb.auth.signInWithPassword({ email, password });
+  } else {
+    if (!PSEUDO_RE.test(pseudo)) return fail("Pseudo : 3 à 20 caractères (lettres, chiffres, _ - .), sans espace ni accent.");
+    const { data: libre } = await sb.rpc("pseudo_disponible", { p: pseudo });
+    if (libre === false) return fail("Ce pseudo est déjà pris, choisissez-en un autre.");
+    res = await sb.auth.signUp({ email, password, options: { data: { pseudo }, emailRedirectTo: location.origin + location.pathname } });
+  }
+  btn.disabled = false;
+  if (res.error) return fail(authError(res.error));
+  if (authMode === "signup" && !res.data.session) {
+    msg.className = "auth-msg ok";
+    msg.textContent = "Compte créé ! Cliquez sur le lien envoyé par e-mail pour le confirmer, puis connectez-vous.";
+    return;
+  }
+  $("#authForm").reset();
+  $("#authDialog").close();
+}
+function authError(err) {
+  const m = (err.message || "").toLowerCase();
+  if (m.includes("invalid login")) return "E-mail ou mot de passe incorrect.";
+  if (m.includes("already registered")) return "Cet e-mail a déjà un compte. Connectez-vous.";
+  if (m.includes("password")) return "Mot de passe trop court (6 caractères minimum).";
+  if (m.includes("email not confirmed")) return "Confirmez d'abord votre e-mail (lien reçu par courrier).";
+  if (m.includes("rate limit")) return "Trop de tentatives, réessayez dans quelques minutes.";
+  if (m.includes("database error")) return "Ce pseudo n'est pas utilisable, essayez-en un autre.";
+  return "Une erreur est survenue : " + err.message;
+}
+
+/* --- profil --- */
+async function loadProfile() {
+  const { data } = await sb.from("profiles").select("pseudo,bio,avatar_url,created_at").eq("user_id", currentUser.id).maybeSingle();
+  return data || null;
+}
+
+/* --- scores du quiz --- */
+async function saveQuizScore(score, total) {
+  if (!sb || !currentUser) return false;
+  const { error } = await sb.from("quiz_scores").insert({ score, total });
+  return !error;
+}
+async function fetchScores() {
+  if (!sb || !currentUser) return [];
+  const { data, error } = await sb.from("quiz_scores").select("score,total,created_at").order("created_at", { ascending: false }).limit(200);
+  return error ? [] : data;
+}
+async function getQuizStats() {
+  const data = await fetchScores();
+  if (!data.length) return null;
+  const best = data.reduce((a, b) => (b.score / b.total > a.score / a.total ? b : a));
+  return { best, games: data.length };
+}
