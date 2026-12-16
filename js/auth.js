@@ -45,12 +45,15 @@ function avatarHTML(cls = "") {
     : `<span class="avatar ${cls}" aria-hidden="true">${esc(displayName().charAt(0).toUpperCase())}</span>`;
 }
 /* pastilles (attribuées uniquement depuis Supabase, voir sql/badges.sql) */
-const BADGES = { createur: { label: "Créateur", icon: "★" } };
+const BADGES = { createur: { label: "Créateur", icon: "★" }, beta: { label: "Bêta", icon: "◆" } };
+const BADGE_ORDER = ["createur", "beta"]; // ordre d'affichage
 function badgeHTML(full) {
-  const b = BADGES[currentProfile?.badge];
-  if (!b) return "";
-  return full ? `<span class="badge badge-${currentProfile.badge}">${b.icon} ${b.label}</span>`
-              : `<span class="badge badge-${currentProfile.badge} mini" title="${b.label}" aria-label="${b.label}">${b.icon}</span>`;
+  // un compte peut avoir plusieurs pastilles (jamais deux fois la même)
+  return (currentProfile?.badges || []).filter(k => BADGES[k]).map(k => {
+    const b = BADGES[k];
+    return full ? `<span class="badge badge-${k}">${b.icon} ${b.label}</span>`
+                : `<span class="badge badge-${k} mini" title="${b.label}" aria-label="${b.label}">${b.icon}</span>`;
+  }).join("");
 }
 function renderAccount() {
   const box = $("#account");
@@ -121,8 +124,9 @@ function authError(err) {
 /* --- profil --- */
 async function loadProfile() {
   const { data } = await sb.from("profiles").select("pseudo,bio,avatar_url,created_at").eq("user_id", currentUser.id).maybeSingle();
-  const { data: bd } = await sb.from("user_badges").select("badge").eq("user_id", currentUser.id).maybeSingle();
-  return data ? { ...data, badge: bd?.badge || null } : null;
+  const { data: bd } = await sb.from("user_badges").select("badge").eq("user_id", currentUser.id);
+  const badges = BADGE_ORDER.filter(k => (bd || []).some(r => r.badge === k));
+  return data ? { ...data, badges } : null;
 }
 
 /* --- scores du quiz --- */
