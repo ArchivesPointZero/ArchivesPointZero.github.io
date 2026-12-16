@@ -33,10 +33,10 @@ commit;
 -- Pour donner des pastilles à un compte (UUID : Authentication > Users > "User UID").
 -- À exécuter séparément, en remplaçant l'UUID ; "do nothing" évite tout doublon :
 --
--- insert into public.user_badges (user_id, badge) values
---   ('COLLEZ-ICI-LUUID-DU-COMPTE', 'createur'),
---   ('COLLEZ-ICI-LUUID-DU-COMPTE', 'beta')
--- on conflict do nothing;
+insert into public.user_badges (user_id, badge) values
+  ('a8e31b22-891e-4f0c-9b4f-bfc4597c8560', 'createur'),
+  ('a8e31b22-891e-4f0c-9b4f-bfc4597c8560', 'beta')
+on conflict do nothing;
 --
 -- Pour retirer une pastille :
 -- delete from public.user_badges where user_id = 'COLLEZ-ICI-LUUID-DU-COMPTE' and badge = 'beta';
