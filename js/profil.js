@@ -28,6 +28,7 @@ async function renderProfil() {
       ${avatarHTML("big")}
       <div>
         <h3>${esc(displayName())}</h3>
+        ${badgeHTML(true)}
         <span class="mono">${esc(currentUser.email)}${since ? " · membre depuis " + since : ""}</span>
         <p class="prof-bio">${p.bio ? esc(p.bio) : "<em>Pas encore de bio.</em>"}</p>
         <a class="btn primary small" href="#compte-modifier" style="margin-top:14px">Modifier mon profil</a>
