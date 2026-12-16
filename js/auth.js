@@ -7,7 +7,7 @@ const PSEUDO_RE = /^[A-Za-z0-9_.-]{3,20}$/;
 
 function initAuth() {
   const box = $("#account");
-  if (!window.supabase) { box.hidden = true; renderProfil(); return; } // hors ligne : le site reste utilisable
+  if (!window.supabase) { box.hidden = true; renderProfil(); renderProfilEdit(); return; } // hors ligne : le site reste utilisable
   sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
   sb.auth.getSession().then(({ data }) => setUser(data.session?.user || null));
   sb.auth.onAuthStateChange((_event, session) => setUser(session?.user || null));
@@ -27,6 +27,7 @@ async function refreshAccount() {
   if (currentUser) currentProfile = await loadProfile();
   renderAccount();
   renderProfil();
+  if (location.hash === "#compte-modifier") renderProfilEdit();
   if ($("#startQuiz")) renderQuizIntro(); // rafraîchit "meilleur score"
 }
 
@@ -45,7 +46,7 @@ function renderAccount() {
   if (currentUser) {
     box.innerHTML = `<a class="acc-user" href="#compte" title="Mon profil">${avatarHTML()}<span class="acc-name">${esc(displayName())}</span></a>
       <button class="btn small" id="logoutBtn">Déconnexion</button>`;
-    $("#logoutBtn").onclick = async () => { await sb.auth.signOut(); if (location.hash === "#compte") location.hash = "#accueil"; };
+    $("#logoutBtn").onclick = async () => { await sb.auth.signOut(); if (location.hash.startsWith("#compte")) location.hash = "#accueil"; };
   } else {
     box.innerHTML = `<button class="btn small primary" id="loginBtn">Connexion</button>`;
     $("#loginBtn").onclick = openAuth;
