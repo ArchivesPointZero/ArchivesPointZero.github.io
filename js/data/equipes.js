@@ -207,13 +207,13 @@ const TEAMS=[
   {
     n:"Les Nouveaux Septs",
     img:"Images/Equipes/LesNouveauxSepts.webp",
-    resume:"Phrase d'introduction affichée sous le nom.",
-    faction:"Camp ou organisation.",
-    membres:"La Fondation, le Visiteur, le Scientifique…",
-    origines:"Comment l'équipe est née.",
-    histoire:"Ce qu'elle a fait au fil du lore.",
-    creation:"Date de création ou d'apparition.",
-    fin:"Date de disparition, ou « Toujours active »."
+    resume:"Non remplit",
+    faction:"Organisation",
+    membres:"Non remplit",
+    origines:"Non remplit",
+    histoire:"Non remplit",
+    creation:"Non remplit",
+    fin:"Non remplit"
   },
 
   {
@@ -223,17 +223,5 @@ const TEAMS=[
   {
     n:"L'Ultime Réalité"
   },
-
-  {
-    n:"La Résistance"
-  },
-
-  {
-    n:"La Société"
-  },
-
-  {
-    n:"Autres équipes"
-  }
 ];
 const blank="À compléter dans le code.";
