@@ -1,4 +1,9 @@
 // Données : chapitres et saisons (CH)
+// Pour chaque saison :
+//   cover    : image paysage affichée dans la liste des saisons
+//   carte    : nom de la carte (ex. "Barrier Bay")
+//   histoire : un paragraphe par ligne entre guillemets, séparés par des virgules.
+//              On peut aussi mettre {titre:"Un titre"} ou {img:"chemin.webp", legende:"Une légende"}
 
 const CH = 
 [
@@ -14,7 +19,12 @@ const CH =
         nom:"Premier Pas",
         th:"Les débuts",
         d:"25 oct. 2017 – 13 déc. 2017",
-        t:"Non remplit",
+        cover:"Images/Cover/CH1/S1.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -49,7 +59,12 @@ const CH =
         nom:"Fort Knight",
         th:"Médiéval",
         d:"14 déc. 2017 – 21 fév. 2018",
-        t:"Non remplit",
+        cover:"Images/Cover/CH1/S2.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -89,7 +104,12 @@ const CH =
         nom:"Frappe de Météores",
         th:"Espace",
         d:"22 fév. – 30 avr. 2018",
-        t:"Non remplit",
+        cover:"Images/Cover/CH1/S3.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -134,7 +154,12 @@ const CH =
         nom:"SuperProduction",
         th:"Film de super-héro",
         d:"1er mai – 12 juil. 2018",
-        t:"Non remplit",
+        cover:"Images/Cover/CH1/S4.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         e:"Non remplit",
         maps:
         [
@@ -175,7 +200,12 @@ const CH =
         nom:"Choc des Mondes",
         th:"Mondes qui s'entrechoquent",
         d:"12 juil. – 27 sept. 2018",
-        t:"Non remplit",
+        cover:"Images/Cover/CH1/S5.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -210,7 +240,12 @@ const CH =
         nom:"Au Coeur des Ombres",
         th:"Fortnitemares",
         d:"27 sept. – 6 déc. 2018",
-        t:"Non remplit",
+        cover:"Images/Cover/CH1/S6.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         e:"Non remplit",
         maps:
         [
@@ -251,7 +286,12 @@ const CH =
         nom:"Il faudra bien vous couvrir",
         th:"Hiver",
         d:"6 déc. 2018 – 28 fév. 2019",
-        t:"Non remplit",
+        cover:"Images/Cover/CH1/S7.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -296,7 +336,12 @@ const CH =
         nom:"X ouvre la voie",
         th:"Pirates contre ninjas",
         d:"28 fév. – 9 mai 2019",
-        t:"Non remplit",
+        cover:"Images/Cover/CH1/S8.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -336,7 +381,12 @@ const CH =
         nom:"Le Futur est à vous",
         th:"Futuriste",
         d:"9 mai – 1er août 2019",
-        t:"Non remplit",
+        cover:"Images/Cover/CH1/S9.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -376,7 +426,12 @@ const CH =
         nom:"Hors du Temps",
         th:"Mecha contre monstre",
         d:"1er août – 13 oct. 2019",
-        t:"Non remplit",
+        cover:"Images/Cover/CH1/SX.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         e:"Non remplit",
         maps:
         [
@@ -426,7 +481,12 @@ const CH =
         nom:"Nouveau Monde",
         th:"Nouvelle île",
         d:"15 oct. 2019 – 20 fév. 2020",
-        t:"Non remplit",
+        cover:"Images/Cover/CH2/S1.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -461,7 +521,12 @@ const CH =
         nom:"Top Secret",
         th:"Espionnage",
         d:"20 fév. – 17 juin 2020",
-        t:"Non remplit",
+        cover:"Images/Cover/CH2/S2.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -491,7 +556,12 @@ const CH =
         nom:"Faites des Vagues",
         th:"Île inondée",
         d:"17 juin – 27 août 2020",
-        t:"Non remplit",
+        cover:"Images/Cover/CH2/S3.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -546,7 +616,12 @@ const CH =
         nom:"Le Noeud du Conflit",
         th:"Marvel",
         d:"27 août – 1er déc. 2020",
-        t:"Non remplit",
+        cover:"Images/Cover/CH2/S4.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         e:"Non remplit",
         maps:
         [
@@ -577,7 +652,12 @@ const CH =
         nom:"Point Zéro",
         th:"Chasseurs",
         d:"2 déc. 2020 – 15 mars 2021",
-        t:"Non remplit",
+        cover:"Images/Cover/CH2/S5.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -627,7 +707,12 @@ const CH =
         nom:"Instinct Primitif",
         th:"Préhistoire",
         d:"16 mars – 8 juin 2021",
-        t:"Non remplit",
+        cover:"Images/Cover/CH2/S6.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -667,7 +752,12 @@ const CH =
         nom:"Invasion",
         th:"Aliens",
         d:"8 juin – 12 sept. 2021",
-        t:"Non remplit",
+        cover:"Images/Cover/CH2/S7.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -712,7 +802,12 @@ const CH =
         nom:"Incubation",
         th:"Cubes",
         d:"13 sept. – 4 déc. 2021",
-        t:"Non remplit",
+        cover:"Images/Cover/CH2/S8.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         e:"Non remplit",
         maps:
         [
@@ -762,7 +857,12 @@ const CH =
         nom:"Retournement",
         th:"Île retournée",
         d:"5 déc. 2021 – 19 mars 2022",
-        t:"Non remplit",
+        cover:"Images/Cover/CH3/S1.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -802,7 +902,12 @@ const CH =
         nom:"Résistance",
         th:"Les Sept contre l'Ordre Imaginé",
         d:"20 mars – 4 juin 2022",
-        t:"Non remplit",
+        cover:"Images/Cover/CH3/S2.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -837,7 +942,12 @@ const CH =
         nom:"Relax",
         th:"Ambiance estivale",
         d:"5 juin – 17 sept. 2022",
-        t:"Non remplit",
+        cover:"Images/Cover/CH3/S3.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -882,7 +992,12 @@ const CH =
         nom:"Paradis",
         th:"Chrome",
         d:"18 sept. – 3 déc. 2022",
-        t:"Non remplit",
+        cover:"Images/Cover/CH3/S4.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         e:"Non remplit",
         maps:
         [
@@ -928,7 +1043,12 @@ const CH =
         nom:"Un Nouveau Départ",
         th:"Nouvelle île, failles",
         d:"4 déc. 2022 – 10 mars 2023",
-        t:"Non remplit",
+        cover:"Images/Cover/CH4/S1.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -967,7 +1087,12 @@ const CH =
         nom:"MEGA",
         th:"Cyber et anime",
         d:"10 mars – 9 juin 2023",
-        t:"Non remplit",
+        cover:"Images/Cover/CH4/S2.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -1007,7 +1132,12 @@ const CH =
         nom:"Enfer Vert",
         th:"Nature",
         d:"9 juin – 25 août 2023",
-        t:"Non remplit",
+        cover:"Images/Cover/CH4/S3.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -1042,7 +1172,12 @@ const CH =
         nom:"Dernière Danse",
         th:"Casino et criminalité",
         d:"25 août – 3 nov. 2023",
-        t:"Non remplit",
+        cover:"Images/Cover/CH4/S4.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -1072,7 +1207,12 @@ const CH =
         nom:"Saison OG",
         th:"Retour au Chapitre 1",
         d:"3 nov. – 2 déc. 2023",
-        t:"Non remplit",
+        cover:"Images/Cover/CH4/SOG.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         e:"Non remplit",
         maps:
         [
@@ -1112,7 +1252,12 @@ const CH =
         nom:"Subversion",
         th:"La Société contre les Européens",
         d:"3 déc. 2023 – 8 mars 2024",
-        t:"Non remplit",
+        cover:"Images/Cover/CH5/S1.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -1147,7 +1292,12 @@ const CH =
         nom:"Mythes et Mortels",
         th:"Mythologie grecque",
         d:"8 mars – 24 mai 2024",
-        t:"Non remplit",
+        cover:"Images/Cover/CH5/S2.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -1187,7 +1337,12 @@ const CH =
         nom:"Débridé",
         th:"Post-apocalypse",
         d:"24 mai – 16 août 2024",
-        t:"Non remplit",
+        cover:"Images/Cover/CH5/S3.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -1222,7 +1377,12 @@ const CH =
         nom:"Jugement Fatal",
         th:"Doom",
         d:"16 août – 2 nov. 2024",
-        t:"Non remplit",
+        cover:"Images/Cover/CH5/S4.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -1262,7 +1422,12 @@ const CH =
         nom:"Chapitre 2 Remix",
         th:"Retour musical",
         d:"2 nov. - 30 nov. 2024",
-        t:"Non remplit",
+        cover:"Images/Cover/CH5/SR.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         e:"Non remplit",
         maps:
         [
@@ -1302,7 +1467,12 @@ const CH =
         nom:"Chasseurs de Démons",
         th:"Samouraïs et démons",
         d:"1er déc. 2024 – 21 fév. 2025",
-        t:"Non remplit",
+        cover:"Images/Cover/CH6/S1.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -1332,7 +1502,12 @@ const CH =
         nom:"Sans Foi Ni Loi",
         th:"Crime et braquages",
         d:"21 fév. – 2 mai 2025",
-        t:"Non remplit",
+        cover:"Images/Cover/CH6/S2.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -1372,7 +1547,12 @@ const CH =
         nom:"Bataille Galactique",
         th:"Mini-saison Star Wars",
         d:"2 mai – 7 juin 2025",
-        t:"Non remplit",
+        cover:"Images/Cover/CH6/SMS1.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -1392,7 +1572,12 @@ const CH =
         nom:"Super",
         th:"Super-héros",
         d:"7 juin – 7 août 2025",
-        t:"Non remplit",
+        cover:"Images/Cover/CH6/S3.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -1422,7 +1607,12 @@ const CH =
         nom:"Alerte aux Insectes",
         th:"Invasion d'insectes",
         d:"7 août – 1er nov. 2025",
-        t:"Non remplit",
+        cover:"Images/Cover/CH6/S4.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -1457,7 +1647,12 @@ const CH =
         nom:"Les Simpson",
         th:"Mini-saison",
         d:"1er nov. – 29 nov. 2025",
-        t:"Non remplit",
+        cover:"Images/Cover/CH6/SMS2.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         e:"Non remplit",
         maps:
         [
@@ -1492,7 +1687,12 @@ const CH =
         nom:"Déferlante d'Adrénaline",
         th:"Côte Ouest et Hollywood",
         d:"29 nov. 2025 – 19 mars 2026",
-        t:"Non remplit",
+        cover:"Images/Cover/CH7/S1.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         e:"Non remplit",
         maps:
         [
@@ -1543,7 +1743,12 @@ const CH =
         nom:"Rivalités",
         th:"Rivalités",
         d:"19 mars – 5 juin 2026",
-        t:"Non remplit",
+        cover:"Images/Cover/CH7/S2.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         e:"Non remplit",
         maps:
         [
@@ -1574,7 +1779,12 @@ const CH =
         nom:"Collecte Effrénée",
         th:"Sprites et crime organisé",
         d:"6 juin – 20 août 2026",
-        t:"Non remplit",
+        cover:"Images/Cover/CH7/S3.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         e:"Non remplit",
         maps:
         [
@@ -1605,7 +1815,12 @@ const CH =
         nom:"Système Hacké",
         th:"Jeux vidéo",
         d:"20 août – 1er nov. 2026",
-        t:"Non remplit",
+        cover:"Images/Cover/CH7/S4.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
@@ -1640,7 +1855,12 @@ const CH =
         nom:"Chasse aux trésors",
         th:"Mini-saison pirate (One Piece)",
         d:"1er nov. – 5 déc. 2026",
-        t:"Non remplit",
+        cover:"Images/Cover/CH7/SOP.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         e:"Non remplit",
         maps:
         [
@@ -1670,17 +1890,17 @@ const CH =
         nom:"Infinité",
         th:"Barrier Bay",
         d:"5 déc. 2026 – 3 mars 2027",
-        t:"Non remplit",
+        cover:"Images/Cover/CH8/S1.webp",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
         maps:
         [
           {
             v:"44.00",
             img:"Images/Map/CH8/S1/CH8S1V44.00.webp"
-          },
-
-          {
-            v:"44.10",
-            img:"Images/Map/CH8/S1/CH8S1V44.10.jpg"
           }
         ]
       }
