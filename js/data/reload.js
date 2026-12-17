@@ -12,14 +12,122 @@ const CH_RELOAD =
     s:
     [
       {
-        btn:"Saison 1",
-        nom:"Saison 1",
+        btn:"Venture",
+        nom:"Venture",
         th:"À remplir",
         d:"À remplir",
         t:"Non remplit",
         maps:
         [
-          { v:"Version 1", img:"" }   // ex. img:"Images/Map/Reload/S1/image.webp"
+          {
+            v:"Version 1",
+            img:"Images/Map/Reload/Venture.webp"
+          }
+        ]
+      },
+
+      {
+        btn:"Oasis",
+        nom:"Oasis",
+        th:"À remplir",
+        d:"À remplir",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Reload/Oasis.webp"
+          }
+        ]
+      },
+
+      {
+        btn:"Slurp Rush",
+        nom:"Slurp Rush",
+        th:"À remplir",
+        d:"À remplir",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Reload/Slurp_Rush.webp"
+          }
+        ]
+      },
+
+      {
+        btn:"Squid Grounds",
+        nom:"Squid Grounds",
+        th:"À remplir",
+        d:"À remplir",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Reload/Squid_Grounds.webp"
+          }
+        ]
+      },
+
+      {
+        btn:"Nitemare Island",
+        nom:"Nitemare Island",
+        th:"À remplir",
+        d:"À remplir",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Reload/Nitemare_Island.webp"
+          }
+        ]
+      },
+
+      {
+        btn:"Surf City",
+        nom:"Surf City",
+        th:"À remplir",
+        d:"À remplir",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Reload/Surf_City.webp"
+          }
+        ]
+      },
+
+      {
+        btn:"Elite Stronghold",
+        nom:"Elite Stronghold",
+        th:"À remplir",
+        d:"À remplir",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Reload/Elite_Stonghold.webp"
+          }
+        ]
+      },
+
+      {
+        btn:"Springfield Island",
+        nom:"Springfield Island",
+        th:"À remplir",
+        d:"À remplir",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Reload/Springfield_Island.webp"
+          }
         ]
       }
     ]
