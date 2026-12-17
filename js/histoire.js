@@ -134,11 +134,11 @@ $("#modeBack").addEventListener("click",showModeChoice);
 document.addEventListener("click",e=>{if(e.target.closest('a[href="#histoire"]'))showModeChoice()});
 /* Images des boutons de mode (page Histoire). Si une image est absente, le bouton garde son style de base. */
 const MODE_IMGS={
-  br:"Images/Modes/BattleRoyale.webp",
-  og:"Images/Modes/OG.webp",
-  reload:"Images/Modes/Reload.webp",
-  blitz:"Images/Modes/Blitz.webp",
-  autres:"Images/Modes/Autres.webp"
+  br:"Images/Modes/Battle_Royale.jpg",
+  og:"Images/Modes/OG.jpg",
+  reload:"Images/Modes/Reload.jpg",
+  blitz:"Images/Modes/Blitz.jpg",
+  autres:"Images/Modes/Autres.jpeg"
 };
 document.querySelectorAll(".mode-card").forEach(b=>{
   const src=MODE_IMGS[b.dataset.mode];if(!src)return;
