@@ -16,6 +16,7 @@ const CH_RELOAD =
         nom:"Venture",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/Reload_Venture.jpg",
         t:"Non remplit",
         maps:
         [
@@ -31,6 +32,7 @@ const CH_RELOAD =
         nom:"Oasis",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/Reload_Oasis.jpg",
         t:"Non remplit",
         maps:
         [
@@ -46,6 +48,7 @@ const CH_RELOAD =
         nom:"Slurp Rush",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/Reload_Slurp_Rush.jpg",
         t:"Non remplit",
         maps:
         [
@@ -57,10 +60,43 @@ const CH_RELOAD =
       },
 
       {
+        btn:"Mini-Venture",
+        nom:"Mini-Venture",
+        th:"À remplir",
+        d:"À remplir",
+        cover:"Images/Map/CoverArt/Reload_MiniVenture.jpg",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Biltz/Venture.webp"
+          }
+        ]
+      },
+
+      {
+        btn:"Stranger Things",
+        nom:"Stranger Things",
+        th:"À remplir",
+        d:"À remplir",
+        cover:"Images/Map/CoverArt/Reload_Stranger_Things.jpg",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Biltz/Stranger_Things.webp"
+          }
+        ]
+      },
+
+      {
         btn:"Squid Grounds",
         nom:"Squid Grounds",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/Reload_Squid_Grounds.jpg",
         t:"Non remplit",
         maps:
         [
@@ -76,6 +112,7 @@ const CH_RELOAD =
         nom:"Nitemare Island",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/Reload_Nitemare_Island.jpg",
         t:"Non remplit",
         maps:
         [
@@ -91,6 +128,7 @@ const CH_RELOAD =
         nom:"Surf City",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/Reload_Surf_City.jpg",
         t:"Non remplit",
         maps:
         [
@@ -106,6 +144,7 @@ const CH_RELOAD =
         nom:"Elite Stronghold",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/Reload_Elite_Stronghold.jpg",
         t:"Non remplit",
         maps:
         [
@@ -121,6 +160,7 @@ const CH_RELOAD =
         nom:"Springfield Island",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/Reload_Springfield_Island.jpg",
         t:"Non remplit",
         maps:
         [
@@ -136,6 +176,7 @@ const CH_RELOAD =
         nom:"DoomsDay",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/Reload_DoomsDay.jpg",
         t:"Non remplit",
         maps:
         [
