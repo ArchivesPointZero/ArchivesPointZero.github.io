@@ -16,6 +16,7 @@ const CH_OG =
         nom:"Saison 1",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/CHOGS1.jpg",
         t:"Non remplit",
         maps:
         [
@@ -31,6 +32,7 @@ const CH_OG =
         nom:"Saison 2",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/CHOGS2.jpg",
         t:"Non remplit",
         maps:
         [
@@ -46,6 +48,7 @@ const CH_OG =
         nom:"Saison 3",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/CHOGS3.jpg",
         t:"Non remplit",
         maps:
         [
@@ -61,6 +64,7 @@ const CH_OG =
         nom:"Saison 4",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/CHOGS4.jpg",
         t:"Non remplit",
         maps:
         [
@@ -91,6 +95,7 @@ const CH_OG =
         nom:"Saison 5",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/CHOGS5.jpg",
         t:"Non remplit",
         maps:
         [
@@ -116,6 +121,7 @@ const CH_OG =
         nom:"Saison 6",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/CHOGS6.jpg",
         t:"Non remplit",
         maps:
         [
@@ -141,6 +147,7 @@ const CH_OG =
         nom:"Saison 7",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/CHOGS7.jpg",
         t:"Non remplit",
         maps:
         [
@@ -216,6 +223,7 @@ const CH_OG =
         nom:"Saison 8",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/CHOGS8.jpg",
         t:"Non remplit",
         maps:
         [
@@ -246,6 +254,7 @@ const CH_OG =
         nom:"Saison 9",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/CHOGS9.jpg",
         t:"Non remplit",
         maps:
         [
@@ -276,6 +285,7 @@ const CH_OG =
         nom:"Saison X",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/CHOGSX.jpg",
         t:"Non remplit",
         maps:
         [
