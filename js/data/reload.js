@@ -176,7 +176,7 @@ const CH_RELOAD =
         nom:"DoomsDay",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/CoverArt/Reload_DoomsDay.jpg",
+        cover:"Images/Map/CoverArt/Reload_DoomsDay.png",
         t:"Non remplit",
         maps:
         [
