@@ -31,7 +31,7 @@ openFav = function (kind, key) {
   const p = findCarte(key);
   if (!p) return;
   openHistoire(p.md);
-  brPage = p.md === "br";
+  brPage = true;
   curC = p.c; curS = p.s; curM = p.m;
   lastKey = mode + "-" + curC + "-" + curS; // empêche renderStory de revenir à la 1re version
   mapOpen = false;
