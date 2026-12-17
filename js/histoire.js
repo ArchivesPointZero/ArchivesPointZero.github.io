@@ -143,6 +143,6 @@ const MODE_IMGS={
 document.querySelectorAll(".mode-card").forEach(b=>{
   const src=MODE_IMGS[b.dataset.mode];if(!src)return;
   const im=new Image();
-  im.onload=()=>{b.style.setProperty("--mode-img",`url("${src}")`);b.classList.add("has-img")};
+  im.onload=()=>{b.style.setProperty("--mode-img",`url("${im.src}")`);b.classList.add("has-img")};
   im.src=src;
 });
