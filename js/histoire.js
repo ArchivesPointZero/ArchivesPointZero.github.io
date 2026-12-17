@@ -4,6 +4,11 @@
 /* Une saison accepte : nom, th, d, t, e.
    Cartes : maps:[{v:"Nom de la version",img:"chemin/image.webp"}, ...]  (une entrée par version, dans l'ordre de l'évolution).
    Une version dont img est vide affiche un emplacement « à ajouter ». L'ancienne forme img:"..." reste acceptée. */
+/* Badge « News » : new:true = reste tant que tu ne l'enlèves pas ; new:"2026-12-17" = disparaît seul après NEW_DAYS jours */
+const NEW_DAYS=14;
+const isNew=x=>{if(!x||!x.new)return false;if(x.new===true)return true;const t=new Date(x.new).getTime();return !isNaN(t)&&(Date.now()-t)/864e5<NEW_DAYS};
+const newTag=x=>isNew(x)?`<span class="new-tag">News</span>`:"";
+const seasonNew=s=>isNew(s)||mapsOf(s).some(isNew);
 let curM=0,lastKey="",mapOpen=false;
 /* Modes de la page Histoire, chacun avec son fichier de données dans js/data/ */
 const MODES={br:CH,og:CH_OG,reload:CH_RELOAD,blitz:CH_BLITZ,autres:CH_AUTRES};
@@ -25,7 +30,7 @@ function renderBR(){
     $("#brGallery").innerHTML=LISTE.map((c,ci)=>`<section class="br-chap" data-chap="${ci}">
       <div class="br-chap-head"><h3>${c.n}</h3><span class="mono">${c.dates}</span></div>
       <div class="br-grid">${c.s.map((s,si)=>`<button type="button" class="br-card" data-c="${ci}" data-s="${si}">
-        <span class="br-cover">${coverOf(s,ci,si)?`<img src="${coverOf(s,ci,si)}" alt="" loading="lazy">`:""}<span class="br-empty">Cover à ajouter</span></span>
+        <span class="br-cover">${seasonNew(s)?`<span class="new-tag">News</span>`:""}${coverOf(s,ci,si)?`<img src="${coverOf(s,ci,si)}" alt="" loading="lazy">`:""}<span class="br-empty">Cover à ajouter</span></span>
         <b>${s.btn||s.nom}</b><span>${s.nom}</span></button>`).join("")}</div>
     </section>`).join("");
     return;
@@ -34,13 +39,13 @@ function renderBR(){
   if(key!==lastKey){curM=0;lastKey=key;mapOpen=false}
   if(curM>=maps.length)curM=0;
   const m=maps[curM];
-  const fig=m?`<figure class="season-figure">${m.img?`<img src="${m.img}" alt="${m.alt||("Carte : "+s.nom+", "+m.v)}" decoding="async">`:`<div class="map-empty"><b>Image à ajouter</b><span>Version « ${m.v} »</span></div>`}${maps.length>1?`<div class="map-pick"><button type="button" class="map-btn" id="mapBtn" aria-haspopup="listbox" aria-expanded="${mapOpen}"><span>Version : <b>${m.v}</b></span><i aria-hidden="true">▾</i></button>${mapOpen?`<ul class="map-menu" role="listbox" aria-label="Versions de la carte">${maps.map((x,i)=>`<li><button type="button" role="option" data-map="${i}" aria-selected="${i===curM}">${x.v}</button></li>`).join("")}</ul>`:""}</div>`:""}</figure>`:"";
+  const fig=m?`<figure class="season-figure">${m.img?`<img src="${m.img}" alt="${m.alt||("Carte : "+s.nom+", "+m.v)}" decoding="async">`:`<div class="map-empty"><b>Image à ajouter</b><span>Version « ${m.v} »</span></div>`}${maps.length>1?`<div class="map-pick"><button type="button" class="map-btn" id="mapBtn" aria-haspopup="listbox" aria-expanded="${mapOpen}"><span>Version : <b>${m.v}</b> ${newTag(m)}</span><i aria-hidden="true">▾</i></button>${mapOpen?`<ul class="map-menu" role="listbox" aria-label="Versions de la carte">${maps.map((x,i)=>`<li><button type="button" role="option" data-map="${i}" aria-selected="${i===curM}">${x.v} ${newTag(x)}</button></li>`).join("")}</ul>`:""}</div>`:""}</figure>`:"";
   $("#detail").innerHTML=`<span class="mono kicker">${c.n} · ${s.btn||s.nom}</span><h4>${s.nom}</h4>
   <div class="br-top${fig?"":" no-map"}">${fig}<dl class="br-info">
     <div><dt>Saison</dt><dd>${s.nom}</dd></div>
     <div><dt>Thème</dt><dd>${s.th||"À remplir"}</dd></div>
     <div><dt>Carte</dt><dd>${s.carte||"À remplir"}</dd></div>
-    ${m?`<div><dt>Version</dt><dd>${m.v}</dd></div>`:""}
+    ${m?`<div><dt>Version</dt><dd>${m.v} ${newTag(m)}</dd></div>`:""}
     <div><dt>Dates</dt><dd>${s.d}</dd></div>
   </dl></div>
   <section class="br-story story-body"><h5 class="br-story-head">Histoire</h5>${story(s.histoire||s.t)}
