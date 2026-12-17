@@ -132,3 +132,17 @@ function showModeChoice(){$("#modeContent").hidden=true;$("#modeChoice").hidden=
 $("#modeChoice").addEventListener("click",e=>{const b=e.target.closest("[data-mode]");if(b)openHistoire(b.dataset.mode)});
 $("#modeBack").addEventListener("click",showModeChoice);
 document.addEventListener("click",e=>{if(e.target.closest('a[href="#histoire"]'))showModeChoice()});
+/* Images des boutons de mode (page Histoire). Si une image est absente, le bouton garde son style de base. */
+const MODE_IMGS={
+  br:"Images/Modes/BattleRoyale.webp",
+  og:"Images/Modes/OG.webp",
+  reload:"Images/Modes/Reload.webp",
+  blitz:"Images/Modes/Blitz.webp",
+  autres:"Images/Modes/Autres.webp"
+};
+document.querySelectorAll(".mode-card").forEach(b=>{
+  const src=MODE_IMGS[b.dataset.mode];if(!src)return;
+  const im=new Image();
+  im.onload=()=>{b.style.setProperty("--mode-img",`url("${src}")`);b.classList.add("has-img")};
+  im.src=src;
+});
