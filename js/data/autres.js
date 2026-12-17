@@ -12,14 +12,17 @@ const CH_AUTRES =
     s:
     [
       {
-        btn:"Saison 1",
-        nom:"Saison 1",
+        btn:"Papaya",
+        nom:"Papaya",
         th:"À remplir",
         d:"À remplir",
         t:"Non remplit",
         maps:
         [
-          { v:"Version 1", img:"" }   // ex. img:"Images/Map/Autres/S1/image.webp"
+          {
+            v:"Version 1",
+            img:"Images/Map/Autres/Papaya.webp"
+          }   // ex. img:"Images/Map/Autres/S1/image.webp"
         ]
       }
     ]
