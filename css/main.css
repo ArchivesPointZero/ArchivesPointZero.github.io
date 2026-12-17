@@ -278,3 +278,10 @@ nav a[aria-current="page"],.btn.primary,.now .pill,.tag.gold,.seasons button[ari
 .br-story-head{font-family:var(--f-display);font-size:1.15rem;margin:0 0 14px}
 .br-story .story-title+p{margin-top:0}
 @media(max-width:780px){.br-top{grid-template-columns:1fr}}
+/* badge « News » */
+.new-tag{display:inline-block;vertical-align:middle;padding:2px 8px;border-radius:999px;background:var(--pink);color:#fff;font-family:var(--f-mono);font-size:.62rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;line-height:1.5;box-shadow:0 0 10px rgba(255,111,208,.55);white-space:nowrap}
+.char>.new-tag,.gl-card>.new-tag,.br-cover>.new-tag{position:absolute;top:10px;right:12px;z-index:2}
+.br-cover>.new-tag{left:10px;right:auto}
+.char>.new-tag:has(~ .fav-mark),.gl-card>.new-tag:has(~ .fav-mark){right:36px}
+.map-menu .new-tag,.map-btn .new-tag{margin-left:6px;font-size:.58rem}
+.map-menu button[aria-selected="true"] .new-tag{background:#fff;color:var(--pink);box-shadow:none}
