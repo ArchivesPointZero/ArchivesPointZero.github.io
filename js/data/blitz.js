@@ -16,6 +16,7 @@ const CH_BLITZ =
         nom:"Venture",
         th:"À remplir",
         d:"À remplir",
+        cover:"Blitz_MiniVenture.jpg",
         t:"Non remplit",
         maps:
         [
@@ -31,6 +32,7 @@ const CH_BLITZ =
         nom:"Asteria Awakened",
         th:"À remplir",
         d:"À remplir",
+        cover:"Blitz_Asteria_Awakened.jpg",
         t:"Non remplit",
         maps:
         [
@@ -46,6 +48,7 @@ const CH_BLITZ =
         nom:"Stark Island",
         th:"À remplir",
         d:"À remplir",
+        cover:"Blitz_Stark_Island.jpg",
         t:"Non remplit",
         maps:
         [
@@ -61,6 +64,7 @@ const CH_BLITZ =
         nom:"Stranger Things",
         th:"À remplir",
         d:"À remplir",
+        cover:"Blitz_Stranger_Things.jpg",
         t:"Non remplit",
         maps:
         [
@@ -76,6 +80,7 @@ const CH_BLITZ =
         nom:"Starfall Island",
         th:"À remplir",
         d:"À remplir",
+        cover:"Blitz_Starfall_Island.jpg",
         t:"Non remplit",
         maps:
         [
