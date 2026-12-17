@@ -19,7 +19,7 @@ const CH =
         nom:"Premier Pas",
         th:"Les débuts",
         d:"25 oct. 2017 – 13 déc. 2017",
-        cover:"Images/Cover/CH1/S1.webp",
+        cover:"Images/CoverArt/CH1S1.webp",
         carte:"",
         histoire:
         [
@@ -59,7 +59,7 @@ const CH =
         nom:"Fort Knight",
         th:"Médiéval",
         d:"14 déc. 2017 – 21 fév. 2018",
-        cover:"Images/Cover/CH1/S2.webp",
+        cover:"Images/CoverArt/CH1S2.webp",
         carte:"",
         histoire:
         [
@@ -104,7 +104,7 @@ const CH =
         nom:"Frappe de Météores",
         th:"Espace",
         d:"22 fév. – 30 avr. 2018",
-        cover:"Images/Cover/CH1/S3.webp",
+        cover:"Images/CoverArt/CH1S3.webp",
         carte:"",
         histoire:
         [
@@ -154,7 +154,7 @@ const CH =
         nom:"SuperProduction",
         th:"Film de super-héro",
         d:"1er mai – 12 juil. 2018",
-        cover:"Images/Cover/CH1/S4.webp",
+        cover:"Images/CoverArt/CH1S4.webp",
         carte:"",
         histoire:
         [
@@ -200,7 +200,7 @@ const CH =
         nom:"Choc des Mondes",
         th:"Mondes qui s'entrechoquent",
         d:"12 juil. – 27 sept. 2018",
-        cover:"Images/Cover/CH1/S5.webp",
+        cover:"Images/CoverArt/CH1S5.jpg",
         carte:"",
         histoire:
         [
@@ -240,7 +240,7 @@ const CH =
         nom:"Au Coeur des Ombres",
         th:"Fortnitemares",
         d:"27 sept. – 6 déc. 2018",
-        cover:"Images/Cover/CH1/S6.webp",
+        cover:"Images/CoverArt/CH1S6.jpg",
         carte:"",
         histoire:
         [
@@ -286,7 +286,7 @@ const CH =
         nom:"Il faudra bien vous couvrir",
         th:"Hiver",
         d:"6 déc. 2018 – 28 fév. 2019",
-        cover:"Images/Cover/CH1/S7.webp",
+        cover:"Images/CoverArt/CH1S7.webp",
         carte:"",
         histoire:
         [
@@ -336,7 +336,7 @@ const CH =
         nom:"X ouvre la voie",
         th:"Pirates contre ninjas",
         d:"28 fév. – 9 mai 2019",
-        cover:"Images/Cover/CH1/S8.webp",
+        cover:"Images/CoverArt/CH1S8.jpg",
         carte:"",
         histoire:
         [
@@ -381,7 +381,7 @@ const CH =
         nom:"Le Futur est à vous",
         th:"Futuriste",
         d:"9 mai – 1er août 2019",
-        cover:"Images/Cover/CH1/S9.webp",
+        cover:"Images/CoverArt/CH1S9.jpg",
         carte:"",
         histoire:
         [
@@ -426,7 +426,7 @@ const CH =
         nom:"Hors du Temps",
         th:"Mecha contre monstre",
         d:"1er août – 13 oct. 2019",
-        cover:"Images/Cover/CH1/SX.webp",
+        cover:"Images/CoverArt/CH1SX.webp",
         carte:"",
         histoire:
         [
@@ -481,7 +481,7 @@ const CH =
         nom:"Nouveau Monde",
         th:"Nouvelle île",
         d:"15 oct. 2019 – 20 fév. 2020",
-        cover:"Images/Cover/CH2/S1.webp",
+        cover:"Images/CoverArt/CH2S1.jpg",
         carte:"",
         histoire:
         [
@@ -521,7 +521,7 @@ const CH =
         nom:"Top Secret",
         th:"Espionnage",
         d:"20 fév. – 17 juin 2020",
-        cover:"Images/Cover/CH2/S2.webp",
+        cover:"Images/CoverArt/CH2S2.jpg",
         carte:"",
         histoire:
         [
@@ -556,7 +556,7 @@ const CH =
         nom:"Faites des Vagues",
         th:"Île inondée",
         d:"17 juin – 27 août 2020",
-        cover:"Images/Cover/CH2/S3.webp",
+        cover:"Images/CoverArt/CH2S3.webp",
         carte:"",
         histoire:
         [
@@ -616,7 +616,7 @@ const CH =
         nom:"Le Noeud du Conflit",
         th:"Marvel",
         d:"27 août – 1er déc. 2020",
-        cover:"Images/Cover/CH2/S4.webp",
+        cover:"Images/CoverArt/CH2S4.jpg",
         carte:"",
         histoire:
         [
@@ -652,7 +652,7 @@ const CH =
         nom:"Point Zéro",
         th:"Chasseurs",
         d:"2 déc. 2020 – 15 mars 2021",
-        cover:"Images/Cover/CH2/S5.webp",
+        cover:"Images/CoverArt/CH2S5.webp",
         carte:"",
         histoire:
         [
@@ -707,7 +707,7 @@ const CH =
         nom:"Instinct Primitif",
         th:"Préhistoire",
         d:"16 mars – 8 juin 2021",
-        cover:"Images/Cover/CH2/S6.webp",
+        cover:"Images/CoverArt/CH2S6.jpg",
         carte:"",
         histoire:
         [
@@ -752,7 +752,7 @@ const CH =
         nom:"Invasion",
         th:"Aliens",
         d:"8 juin – 12 sept. 2021",
-        cover:"Images/Cover/CH2/S7.webp",
+        cover:"Images/CoverArt/CH2S7.jpeg",
         carte:"",
         histoire:
         [
@@ -802,7 +802,7 @@ const CH =
         nom:"Incubation",
         th:"Cubes",
         d:"13 sept. – 4 déc. 2021",
-        cover:"Images/Cover/CH2/S8.webp",
+        cover:"Images/CoverArt/CH2S8.jpg",
         carte:"",
         histoire:
         [
@@ -857,7 +857,7 @@ const CH =
         nom:"Retournement",
         th:"Île retournée",
         d:"5 déc. 2021 – 19 mars 2022",
-        cover:"Images/Cover/CH3/S1.webp",
+        cover:"Images/CoverArt/CH3S1.jpg",
         carte:"",
         histoire:
         [
@@ -902,7 +902,7 @@ const CH =
         nom:"Résistance",
         th:"Les Sept contre l'Ordre Imaginé",
         d:"20 mars – 4 juin 2022",
-        cover:"Images/Cover/CH3/S2.webp",
+        cover:"Images/CoverArt/CH3S2.jpg",
         carte:"",
         histoire:
         [
@@ -942,7 +942,7 @@ const CH =
         nom:"Relax",
         th:"Ambiance estivale",
         d:"5 juin – 17 sept. 2022",
-        cover:"Images/Cover/CH3/S3.webp",
+        cover:"Images/CoverArt/CH3S3.webp",
         carte:"",
         histoire:
         [
@@ -992,7 +992,7 @@ const CH =
         nom:"Paradis",
         th:"Chrome",
         d:"18 sept. – 3 déc. 2022",
-        cover:"Images/Cover/CH3/S4.webp",
+        cover:"Images/CoverArt/CH3S4.png",
         carte:"",
         histoire:
         [
@@ -1043,7 +1043,7 @@ const CH =
         nom:"Un Nouveau Départ",
         th:"Nouvelle île, failles",
         d:"4 déc. 2022 – 10 mars 2023",
-        cover:"Images/Cover/CH4/S1.webp",
+        cover:"Images/CoverArt/CH4S1.png",
         carte:"",
         histoire:
         [
@@ -1087,7 +1087,7 @@ const CH =
         nom:"MEGA",
         th:"Cyber et anime",
         d:"10 mars – 9 juin 2023",
-        cover:"Images/Cover/CH4/S2.webp",
+        cover:"Images/CoverArt/CH4S2.png",
         carte:"",
         histoire:
         [
@@ -1132,7 +1132,7 @@ const CH =
         nom:"Enfer Vert",
         th:"Nature",
         d:"9 juin – 25 août 2023",
-        cover:"Images/Cover/CH4/S3.webp",
+        cover:"Images/CoverArt/CH4S3.jpg",
         carte:"",
         histoire:
         [
@@ -1172,7 +1172,7 @@ const CH =
         nom:"Dernière Danse",
         th:"Casino et criminalité",
         d:"25 août – 3 nov. 2023",
-        cover:"Images/Cover/CH4/S4.webp",
+        cover:"Images/CoverArt/CH4S4.png",
         carte:"",
         histoire:
         [
@@ -1207,7 +1207,7 @@ const CH =
         nom:"Saison OG",
         th:"Retour au Chapitre 1",
         d:"3 nov. – 2 déc. 2023",
-        cover:"Images/Cover/CH4/SOG.webp",
+        cover:"Images/CoverArt/CH4SOG.webp",
         carte:"",
         histoire:
         [
@@ -1252,7 +1252,7 @@ const CH =
         nom:"Subversion",
         th:"La Société contre les Européens",
         d:"3 déc. 2023 – 8 mars 2024",
-        cover:"Images/Cover/CH5/S1.webp",
+        cover:"Images/CoverArt/CH5S1.jpg",
         carte:"",
         histoire:
         [
@@ -1292,7 +1292,7 @@ const CH =
         nom:"Mythes et Mortels",
         th:"Mythologie grecque",
         d:"8 mars – 24 mai 2024",
-        cover:"Images/Cover/CH5/S2.webp",
+        cover:"Images/CoverArt/CH5S2.jpg",
         carte:"",
         histoire:
         [
@@ -1337,7 +1337,7 @@ const CH =
         nom:"Débridé",
         th:"Post-apocalypse",
         d:"24 mai – 16 août 2024",
-        cover:"Images/Cover/CH5/S3.webp",
+        cover:"Images/CoverArt/CH5S3.jpg",
         carte:"",
         histoire:
         [
@@ -1377,7 +1377,7 @@ const CH =
         nom:"Jugement Fatal",
         th:"Doom",
         d:"16 août – 2 nov. 2024",
-        cover:"Images/Cover/CH5/S4.webp",
+        cover:"Images/CoverArt/CH5S4.jpg",
         carte:"",
         histoire:
         [
@@ -1422,7 +1422,7 @@ const CH =
         nom:"Chapitre 2 Remix",
         th:"Retour musical",
         d:"2 nov. - 30 nov. 2024",
-        cover:"Images/Cover/CH5/SR.webp",
+        cover:"Images/CoverArt/CH5SR.jpg",
         carte:"",
         histoire:
         [
@@ -1467,7 +1467,7 @@ const CH =
         nom:"Chasseurs de Démons",
         th:"Samouraïs et démons",
         d:"1er déc. 2024 – 21 fév. 2025",
-        cover:"Images/Cover/CH6/S1.webp",
+        cover:"Images/CoverArt/CH6S1.jpg",
         carte:"",
         histoire:
         [
@@ -1502,7 +1502,7 @@ const CH =
         nom:"Sans Foi Ni Loi",
         th:"Crime et braquages",
         d:"21 fév. – 2 mai 2025",
-        cover:"Images/Cover/CH6/S2.webp",
+        cover:"Images/CoverArt/CH6S2.jpg",
         carte:"",
         histoire:
         [
@@ -1547,7 +1547,7 @@ const CH =
         nom:"Bataille Galactique",
         th:"Mini-saison Star Wars",
         d:"2 mai – 7 juin 2025",
-        cover:"Images/Cover/CH6/SMS1.webp",
+        cover:"Images/CoverArt/CH6SMS1.jpg",
         carte:"",
         histoire:
         [
@@ -1572,7 +1572,7 @@ const CH =
         nom:"Super",
         th:"Super-héros",
         d:"7 juin – 7 août 2025",
-        cover:"Images/Cover/CH6/S3.webp",
+        cover:"Images/CoverArt/CH6S3.jpg",
         carte:"",
         histoire:
         [
@@ -1607,7 +1607,7 @@ const CH =
         nom:"Alerte aux Insectes",
         th:"Invasion d'insectes",
         d:"7 août – 1er nov. 2025",
-        cover:"Images/Cover/CH6/S4.webp",
+        cover:"Images/CoverArt/CH6S4.jpg",
         carte:"",
         histoire:
         [
@@ -1647,7 +1647,7 @@ const CH =
         nom:"Les Simpson",
         th:"Mini-saison",
         d:"1er nov. – 29 nov. 2025",
-        cover:"Images/Cover/CH6/SMS2.webp",
+        cover:"Images/CoverArt/CH6SMS2.jpg",
         carte:"",
         histoire:
         [
@@ -1687,7 +1687,7 @@ const CH =
         nom:"Déferlante d'Adrénaline",
         th:"Côte Ouest et Hollywood",
         d:"29 nov. 2025 – 19 mars 2026",
-        cover:"Images/Cover/CH7/S1.webp",
+        cover:"Images/CoverArt/CH7S1.jpg",
         carte:"",
         histoire:
         [
@@ -1743,7 +1743,7 @@ const CH =
         nom:"Rivalités",
         th:"Rivalités",
         d:"19 mars – 5 juin 2026",
-        cover:"Images/Cover/CH7/S2.webp",
+        cover:"Images/CoverArt/CH7S2.jpg",
         carte:"",
         histoire:
         [
@@ -1779,7 +1779,7 @@ const CH =
         nom:"Collecte Effrénée",
         th:"Sprites et crime organisé",
         d:"6 juin – 20 août 2026",
-        cover:"Images/Cover/CH7/S3.webp",
+        cover:"Images/CoverArt/CH7S3.jpg",
         carte:"",
         histoire:
         [
@@ -1815,7 +1815,7 @@ const CH =
         nom:"Système Hacké",
         th:"Jeux vidéo",
         d:"20 août – 1er nov. 2026",
-        cover:"Images/Cover/CH7/S4.webp",
+        cover:"Images/CoverArt/CH7S4.jpg",
         carte:"",
         histoire:
         [
@@ -1855,7 +1855,7 @@ const CH =
         nom:"Chasse aux trésors",
         th:"Mini-saison pirate (One Piece)",
         d:"1er nov. – 5 déc. 2026",
-        cover:"Images/Cover/CH7/SOP.webp",
+        cover:"Images/CoverArt/CH7SOP.jpg",
         carte:"",
         histoire:
         [
@@ -1890,7 +1890,7 @@ const CH =
         nom:"Infinité",
         th:"Barrier Bay",
         d:"5 déc. 2026 – 3 mars 2027",
-        cover:"Images/Cover/CH8/S1.webp",
+        cover:"Images/CoverArt/CH8S1.jpg",
         carte:"",
         histoire:
         [
