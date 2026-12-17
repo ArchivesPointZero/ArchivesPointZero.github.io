@@ -12,14 +12,77 @@ const CH_BLITZ =
     s:
     [
       {
-        btn:"Saison 1",
-        nom:"Saison 1",
+        btn:"Venture",
+        nom:"Venture",
         th:"À remplir",
         d:"À remplir",
         t:"Non remplit",
         maps:
         [
-          { v:"Version 1", img:"" }   // ex. img:"Images/Map/Blitz/S1/image.webp"
+          {
+            v:"Version 1",
+            img:"Images/Map/Blitz/Venture.webp"
+          }
+        ]
+      },
+
+      {
+        btn:"Asteria Awakened",
+        nom:"Asteria Awakened",
+        th:"À remplir",
+        d:"À remplir",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Blitz/Asteria_Awakened.webp"
+          }
+        ]
+      },
+
+      {
+        btn:"Stark Island",
+        nom:"Stark Island",
+        th:"À remplir",
+        d:"À remplir",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Blitz/Stark_Island.webp"
+          }
+        ]
+      },
+
+      {
+        btn:"Stranger Things",
+        nom:"Stranger Things",
+        th:"À remplir",
+        d:"À remplir",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Blitz/Stranger_Things.webp"
+          }
+        ]
+      },
+
+      {
+        btn:"Starfall Island",
+        nom:"Starfall Island",
+        th:"À remplir",
+        d:"À remplir",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Blitz/Starfall_Island.webp"
+          }
         ]
       }
     ]
