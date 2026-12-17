@@ -12,10 +12,11 @@ const CH_AUTRES =
     s:
     [
       {
-        btn:"Fête Royale",
+        btn:"Party Royale",
         nom:"Papaya",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/Party_Royale.jpg",
         t:"Non remplit",
         maps:
         [
