@@ -1676,6 +1676,11 @@ const CH =
           {
             v:"44.00",
             img:"Images/Map/CH8/S1/CH8S1V44.00.webp"
+          },
+
+          {
+            v:"44.10",
+            img:"Images/Map/CH8/S1/CH8S1V44.10.jpg"
           }
         ]
       }
