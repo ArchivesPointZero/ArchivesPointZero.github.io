@@ -80,7 +80,7 @@ const CH_RELOAD =
         nom:"Stranger Things",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/CoverArt/Reload_Stranger_Things.jpg",
+        cover:"Images/Map/CoverArt/Reload_Stranger_Things.webp",
         t:"Non remplit",
         maps:
         [
