@@ -129,6 +129,21 @@ const CH_RELOAD =
             img:"Images/Map/Reload/Springfield_Island.webp"
           }
         ]
+      },
+
+      {
+        btn:"DoomsDay",
+        nom:"DoomsDay",
+        th:"À remplir",
+        d:"À remplir",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Reload/DoomsDay.jpg"
+          }
+        ]
       }
     ]
   }
