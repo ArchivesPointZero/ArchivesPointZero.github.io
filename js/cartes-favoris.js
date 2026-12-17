@@ -12,7 +12,7 @@ function findCarte(key) {
       for (let s = 0; s < L[c].s.length; s++) {
         const maps = mapsOf(L[c].s[s]);
         for (let m = 0; m < maps.length; m++)
-          if (maps[m].img && carteKey(L[c], L[c].s[s], maps[m]) === key) return { md, c, s, m };
+          if (carteKey(L[c], L[c].s[s], maps[m]) === key) return { md, c, s, m };
       }
   return null;
 }
@@ -31,6 +31,7 @@ openFav = function (kind, key) {
   const p = findCarte(key);
   if (!p) return;
   openHistoire(p.md);
+  brPage = p.md === "br";
   curC = p.c; curS = p.s; curM = p.m;
   lastKey = mode + "-" + curC + "-" + curS; // empêche renderStory de revenir à la 1re version
   mapOpen = false;
@@ -45,7 +46,7 @@ renderStory = function () {
   renderStorySansFavoris();
   const c = LISTE[curC], s = c.s[curS], m = mapsOf(s)[curM];
   const fig = $("#detail .season-figure");
-  if (!fig || !m || !m.img) return;
+  if (!fig || !m) return;
   fig.insertAdjacentHTML("beforeend",
     `<div style="margin-top:10px;text-align:center">${favBtn("carte", carteKey(c, s, m))}</div>`);
 };
