@@ -111,7 +111,7 @@ const CH_RELOAD =
         [
           {
             v:"Version 1",
-            img:"Images/Map/Reload/Elite_Stonghold.webp"
+            img:"Images/Map/Reload/Elite_Stronghold.webp"
           }
         ]
       },
