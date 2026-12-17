@@ -12,7 +12,7 @@ const CH_AUTRES =
     s:
     [
       {
-        btn:"Papaya",
+        btn:"Fête Royale",
         nom:"Papaya",
         th:"À remplir",
         d:"À remplir",
@@ -22,7 +22,7 @@ const CH_AUTRES =
           {
             v:"Version 1",
             img:"Images/Map/Autres/Papaya.webp"
-          }   // ex. img:"Images/Map/Autres/S1/image.webp"
+          }
         ]
       }
     ]
