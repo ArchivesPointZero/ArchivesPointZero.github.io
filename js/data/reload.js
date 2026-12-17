@@ -177,6 +177,7 @@ const CH_RELOAD =
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/CoverArt/Reload_DoomsDay.png",
+        new:"2026-12-17",
         t:"Non remplit",
         maps:
         [
