@@ -62,7 +62,7 @@ function openProfile(kind,index,from){
     <div class="profile-sheet">
       <div class="profile-head">
         <div class="profile-image">${item.img?`<img src="${item.img}" alt="${item.n}">`:`EMPLACEMENT IMAGE<br>${character?"DU PERSONNAGE":"OU LOGO"}`}</div>
-        <div><span class="mono kicker">${character?"Personnage":"Équipe"}</span><h3>${item.n}</h3><p class="profile-placeholder">${item.resume||blank}</p></div>
+        <div><span class="mono kicker">${character?"Personnage":"Équipe"}</span><h3>${item.n} ${newTag(item)}</h3><p class="profile-placeholder">${item.resume||blank}</p></div>
       </div>
       <div class="profile-fields">
         ${character?`
@@ -107,7 +107,7 @@ $("#chars").addEventListener("click",e=>{
   if(b)openProfile("character",Number(b.dataset.person));
 });
 function renderTeams(){
-  $("#teams").innerHTML=TEAMS.map((t,i)=>`<button type="button" class="char selectable" data-team="${i}">${badge(t)}<h3>${t.n}</h3><span class="mono">Équipe Fortnite</span><p>Ouvrir la fiche →</p>${favMark("equipe",t.n)}</button>`).join("");
+  $("#teams").innerHTML=TEAMS.map((t,i)=>`<button type="button" class="char selectable" data-team="${i}">${badge(t)}<h3>${t.n}</h3><span class="mono">Équipe Fortnite</span><p>Ouvrir la fiche →</p>${newTag(t)}${favMark("equipe",t.n)}</button>`).join("");
 }
 renderTeams();
 $("#teams").addEventListener("click",e=>{
