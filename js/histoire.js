@@ -12,21 +12,25 @@ let LISTE=CH,mode="br";
    Pour forcer ou corriger, ajoutez ev:"Nom exact de l'événement" à la saison. */
 const evIdx=s=>{const k=s.ev||s.e||"";return EVTS.findIndex(x=>k.includes(x.n))};
 const mapsOf=s=>s.maps||(s.img?[{v:s.imgCap||"Carte",img:s.img,alt:s.imgAlt}]:[]);
-/* Battle Royale : liste des saisons en cover art, puis une page par saison */
+/* Tous les modes : liste des saisons en cover art, puis une page par saison */
 let brPage=false;
+/* Cover d'une saison : le champ cover s'il existe, sinon Images/Cover/<mode>/S1.webp, S2.webp…
+   (avec un sous-dossier C1, C2… si le mode a plusieurs chapitres) */
+const COVER_DIRS={og:"OG",reload:"Reload",blitz:"Blitz",autres:"Autres"};
+const coverOf=(s,ci,si)=>s.cover||(COVER_DIRS[mode]?`Images/Cover/${COVER_DIRS[mode]}/${LISTE.length>1?"C"+(ci+1)+"/":""}S${si+1}.webp`:"");
 $("#modeContent .story").insertAdjacentHTML("beforebegin",`<div id="brGallery" hidden></div><button type="button" class="btn br-back" id="brBack" hidden>← Retour aux saisons</button>`);
 function renderBR(){
   if(!brPage){
     $("#detail").innerHTML="";
-    $("#brGallery").innerHTML=CH.map((c,ci)=>`<section class="br-chap" data-chap="${ci}">
+    $("#brGallery").innerHTML=LISTE.map((c,ci)=>`<section class="br-chap" data-chap="${ci}">
       <div class="br-chap-head"><h3>${c.n}</h3><span class="mono">${c.dates}</span></div>
       <div class="br-grid">${c.s.map((s,si)=>`<button type="button" class="br-card" data-c="${ci}" data-s="${si}">
-        <span class="br-cover">${s.cover?`<img src="${s.cover}" alt="" loading="lazy">`:""}<span class="br-empty">Cover à ajouter</span></span>
+        <span class="br-cover">${coverOf(s,ci,si)?`<img src="${coverOf(s,ci,si)}" alt="" loading="lazy">`:""}<span class="br-empty">Cover à ajouter</span></span>
         <b>${s.btn||s.nom}</b><span>${s.nom}</span></button>`).join("")}</div>
     </section>`).join("");
     return;
   }
-  const c=CH[curC],s=c.s[curS],maps=mapsOf(s),key=mode+"-"+curC+"-"+curS;
+  const c=LISTE[curC],s=c.s[curS],maps=mapsOf(s),key=mode+"-"+curC+"-"+curS;
   if(key!==lastKey){curM=0;lastKey=key;mapOpen=false}
   if(curM>=maps.length)curM=0;
   const m=maps[curM];
@@ -41,7 +45,7 @@ function renderBR(){
   </dl></div>
   <section class="br-story story-body"><h5 class="br-story-head">Histoire</h5>${story(s.histoire||s.t)}
   ${s.e?`<div class="evt"><b>Événement</b>${s.e}${evIdx(s)>=0?`<button type="button" class="evt-link" data-goto-event="${evIdx(s)}">Voir la fiche de l'événement →</button>`:""}</div>`:""}</section>
-  <div class="pn"><button id="prev" ${curS===0&&curC===0?"disabled":""}>← Saison précédente</button><button id="next" ${curS===c.s.length-1&&curC===CH.length-1?"disabled":""}>Saison suivante →</button></div>`;
+  <div class="pn"><button id="prev" ${curS===0&&curC===0?"disabled":""}>← Saison précédente</button><button id="next" ${curS===c.s.length-1&&curC===LISTE.length-1?"disabled":""}>Saison suivante →</button></div>`;
 }
 function scrollToChap(i){
   setTimeout(()=>{const el=$(`#brGallery [data-chap="${i}"]`);if(el)window.scrollTo(0,el.getBoundingClientRect().top+window.scrollY-$("header.top").offsetHeight-12)},60);
@@ -58,7 +62,7 @@ $("#detail").addEventListener("click",e=>{
   const img=z.querySelector("img");lbImg.src=img.currentSrc||img.src;lbImg.alt=img.alt||"";lb.hidden=false;document.body.style.overflow="hidden";
 });
 function renderStory(){
-  const br=mode==="br";
+  const br=true; // tous les modes utilisent les cover art
   $("#modeContent").classList.toggle("is-br",br);
   $("#brGallery").hidden=!br||brPage;
   $("#brBack").hidden=!br||!brPage;
