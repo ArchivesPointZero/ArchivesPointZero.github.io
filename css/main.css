@@ -285,3 +285,11 @@ nav a[aria-current="page"],.btn.primary,.now .pill,.tag.gold,.seasons button[ari
 .char>.new-tag:has(~ .fav-mark),.gl-card>.new-tag:has(~ .fav-mark){right:36px}
 .map-menu .new-tag,.map-btn .new-tag{margin-left:6px;font-size:.58rem}
 .map-menu button[aria-selected="true"] .new-tag{background:#fff;color:var(--pink);box-shadow:none}
+
+/* boutons de mode avec image */
+.mode-card.has-img{min-height:190px;align-content:end;text-align:left;color:#fff;
+  background:linear-gradient(180deg,rgba(4,10,30,.05) 30%,rgba(4,10,30,.85)) padding-box,var(--mode-img) center/cover no-repeat padding-box,var(--grad) border-box}
+.mode-card.has-img:first-child{min-height:240px}
+.mode-card.has-img b{text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.mode-card.has-img span{color:rgba(255,255,255,.85);text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.mode-card.has-img:hover{transform:translateY(-3px) scale(1.01)}
