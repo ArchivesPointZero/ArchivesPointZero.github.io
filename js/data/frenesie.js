@@ -26,6 +26,70 @@ const CH_FRENESIE =
         [
           { v:"Version 1", img:"" }
         ]
+      },
+
+      {
+        btn:"Saison 1",
+        nom:"Saison 1",
+        th:"À remplir",
+        d:"À remplir",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
+        maps:
+        [
+          { v:"Version 1", img:"" }
+        ]
+      },
+
+      {
+        btn:"Saison 1",
+        nom:"Saison 1",
+        th:"À remplir",
+        d:"À remplir",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
+        maps:
+        [
+          { v:"Version 1", img:"" }
+        ]
+      },
+
+      {
+        btn:"Saison 1",
+        nom:"Saison 1",
+        th:"À remplir",
+        d:"À remplir",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
+        maps:
+        [
+          { v:"Version 1", img:"" }
+        ]
+      },
+
+      {
+        btn:"Saison 1",
+        nom:"Saison 1",
+        th:"À remplir",
+        d:"À remplir",
+        carte:"",
+        histoire:
+        [
+          "Non remplit"
+        ],
+        maps:
+        [
+          { v:"Version 1", img:"" }
+        ]
       }
     ]
   }
