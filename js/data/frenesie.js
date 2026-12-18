@@ -13,8 +13,8 @@ const CH_FRENESIE =
     s:
     [
       {
-        btn:"Saison 1",
-        nom:"Saison 1",
+        btn:"Mégapole 10",
+        nom:"Mégapole 10",
         th:"À remplir",
         d:"À remplir",
         carte:"",
@@ -24,13 +24,16 @@ const CH_FRENESIE =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
       {
-        btn:"Saison 1",
-        nom:"Saison 1",
+        btn:"Hammer Fall",
+        nom:"Hammer Fall",
         th:"À remplir",
         d:"À remplir",
         carte:"",
@@ -40,13 +43,16 @@ const CH_FRENESIE =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
       {
-        btn:"Saison 1",
-        nom:"Saison 1",
+        btn:"Storm Chaser Cove",
+        nom:"Storm Chaser Cove",
         th:"À remplir",
         d:"À remplir",
         carte:"",
@@ -56,13 +62,16 @@ const CH_FRENESIE =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
       {
-        btn:"Saison 1",
-        nom:"Saison 1",
+        btn:"Cinderwatch",
+        nom:"Cinderwatch",
         th:"À remplir",
         d:"À remplir",
         carte:"",
@@ -72,13 +81,16 @@ const CH_FRENESIE =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
       {
-        btn:"Saison 1",
-        nom:"Saison 1",
+        btn:"K-Zone Commons",
+        nom:"K-Zone Commons",
         th:"À remplir",
         d:"À remplir",
         carte:"",
@@ -88,7 +100,10 @@ const CH_FRENESIE =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       }
     ]
