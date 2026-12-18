@@ -285,28 +285,30 @@ nav a[aria-current="page"],.btn.primary,.now .pill,.tag.gold,.seasons button[ari
 .map-menu .new-tag,.map-btn .new-tag{margin-left:6px;font-size:.58rem}
 .map-menu button[aria-selected="true"] .new-tag{background:#fff;color:var(--pink);box-shadow:none}
 
-/* boutons de mode : tous comme Battle Royale (image en fond, texte en bas à gauche).
+/* boutons de mode : tous comme Battle Royale (pleine largeur, même hauteur, image en fond, texte en bas à gauche).
    L'image d'un bouton vient de --mode-img (posée par le script) ; sans image, un fond dégradé sert de repli. */
-.mode-card{--mode-img:linear-gradient(135deg,#17224c,#2a2f7a 55%,#5a2a82);
-  position:relative;min-height:190px;align-content:end;text-align:left;color:#fff;
+.modes{--H:240px;grid-template-columns:1fr;overflow-anchor:none}
+@media(max-width:600px){.modes{--H:180px}}
+.mode-card{--mode-img:linear-gradient(135deg,#17224c,#2a2f7a 55%,#5a2a82);--pad:28px;
+  position:relative;min-height:var(--H);padding-bottom:var(--pad);align-content:end;text-align:left;color:#fff;
   background:linear-gradient(180deg,rgba(4,10,30,.05) 30%,rgba(4,10,30,.85)) padding-box,var(--mode-img) center/cover no-repeat padding-box,var(--grad) border-box;
-  transition:transform .28s cubic-bezier(.2,.8,.2,1);will-change:transform}
-.mode-card:first-child{min-height:240px}
+  transition:transform .3s cubic-bezier(.2,.8,.2,1),min-height .3s cubic-bezier(.2,.8,.2,1),margin .3s cubic-bezier(.2,.8,.2,1),padding-bottom .3s cubic-bezier(.2,.8,.2,1),box-shadow .3s}
 .mode-card b{text-shadow:0 2px 12px rgba(0,0,0,.6)}
 .mode-card span{color:rgba(255,255,255,.85);text-shadow:0 1px 8px rgba(0,0,0,.6)}
 
-/* au survol : le bouton zoome et son image s'étire vers le haut ET vers le bas (2× la hauteur du bouton) */
-.mode-card::before{content:"";position:absolute;left:0;right:0;top:0;bottom:0;z-index:-1;pointer-events:none;
-  border:2px solid transparent;border-radius:18px;opacity:0;
-  background:linear-gradient(180deg,rgba(4,10,30,0) 0,rgba(4,10,30,.05) 30%,rgba(4,10,30,.85) 76%,rgba(4,10,30,.45)) padding-box,var(--mode-img) center/cover no-repeat padding-box,var(--grad) border-box;
-  box-shadow:0 24px 56px rgba(0,0,0,.4),0 0 36px var(--ring);
-  transition:top .3s cubic-bezier(.2,.8,.2,1),bottom .3s cubic-bezier(.2,.8,.2,1),opacity .15s}
+/* au survol : le bouton grandit (jusqu'à 2× sa hauteur) et zoome ; les autres boutons s'écartent pour lui laisser la place.
+   Les marges négatives font grandir le bouton sans bouger la mise en page ; seuls les voisins glissent (transform).
+   Bouton du milieu : +G/2 vers le haut et +G/2 vers le bas ; premier : tout vers le bas ; dernier : tout vers le haut. */
 @media(hover:hover){
-  .mode-card:hover{transform:scale(1.08);z-index:5}
-  .mode-card:first-child:hover{transform:scale(1.05)}
-  .mode-card:hover::before{top:-50%;bottom:-50%;opacity:1}
+  .mode-card:hover{--up:calc(var(--H)/2);--down:calc(var(--H)/2);
+    min-height:calc(var(--H)*2);margin:calc(var(--up)*-1) 0 calc(var(--down)*-1);padding-bottom:calc(var(--pad) + var(--down));
+    transform:scale(1.03);z-index:5;box-shadow:0 22px 52px rgba(0,0,0,.4),0 0 32px var(--ring)}
+  .mode-card:first-child:hover{--up:0px;--down:var(--H)}
+  .mode-card:last-child:hover{--up:var(--H);--down:0px}
+  .mode-card:hover ~ .mode-card{transform:translateY(calc(var(--H)/2 + 8px))}
+  .mode-card:has(~ .mode-card:hover){transform:translateY(calc(var(--H)/-2 - 8px))}
+  .mode-card:first-child:hover ~ .mode-card{transform:translateY(calc(var(--H) + 8px))}
+  .mode-card:has(~ .mode-card:last-child:hover){transform:translateY(calc(var(--H)*-1 - 8px))}
 }
-.mode-card:focus-visible{transform:scale(1.06);z-index:5}
-.mode-card:focus-visible::before{top:-50%;bottom:-50%;opacity:1}
-.mode-card:active{transform:scale(1.03)}
-@media(prefers-reduced-motion:reduce){.mode-card,.mode-card::before{transition:none}}
+.mode-card:active{transform:scale(1.02)}
+@media(prefers-reduced-motion:reduce){.mode-card{transition:none}}
