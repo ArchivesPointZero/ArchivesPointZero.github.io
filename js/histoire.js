@@ -138,9 +138,9 @@ const MODE_IMGS={
   og:"Images/Modes/OG.jpg",
   reload:"Images/Modes/Reload.jpg",
   blitz:"Images/Modes/Blitz.jpg",
-  frenesie:"Images/Modes/Frenesie.jpg",
-  sauvez:"Images/Modes/SauvezLeMonde.jpg",
-  lego:"Images/Modes/LegoOdyssee.jpg",
+  frenesie:"Images/Modes/Ballistic.jpg",
+  sauvez:"Images/Modes/SauvezMonde.jpg",
+  lego:"Images/Modes/LEGO_Odyssey.jpg",
   festival:"Images/Modes/Festival.jpg",
   autres:"Images/Modes/Autres.jpeg"
 };
