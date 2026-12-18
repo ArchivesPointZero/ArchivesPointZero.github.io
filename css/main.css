@@ -240,7 +240,6 @@ nav a[aria-current="page"],.btn.primary,.now .pill,.tag.gold,.seasons button[ari
 .mode-card:first-child{grid-column:1/-1}
 .mode-card{display:grid;gap:8px;align-content:center;min-height:140px;padding:28px 22px;text-align:center;border:2px solid transparent;border-radius:18px;
   background:linear-gradient(var(--surface),var(--surface)) padding-box,var(--grad) border-box;transition:transform .15s,box-shadow .15s}
-.mode-card:hover{transform:translateY(-3px);box-shadow:0 0 28px var(--ring)}
 .mode-card b{font-family:var(--f-display);font-size:clamp(1.2rem,3vw,1.8rem)}
 .mode-card span{color:var(--muted);font-size:.93rem}
 .mode-back{margin-bottom:20px}
@@ -292,4 +291,14 @@ nav a[aria-current="page"],.btn.primary,.now .pill,.tag.gold,.seasons button[ari
 .mode-card.has-img:first-child{min-height:240px}
 .mode-card.has-img b{text-shadow:0 2px 12px rgba(0,0,0,.6)}
 .mode-card.has-img span{color:rgba(255,255,255,.85);text-shadow:0 1px 8px rgba(0,0,0,.6)}
-.mode-card.has-img:hover{transform:translateY(-3px) scale(1.01)}
+
+/* zoom au survol des boutons de mode (Battle Royale, OG, Reload…) : le bouton entier grandit, image comprise */
+.mode-card{position:relative;transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .28s;will-change:transform}
+@media(hover:hover){
+  .mode-card:hover{transform:scale(1.08);z-index:5;box-shadow:0 20px 48px rgba(0,0,0,.35),0 0 32px var(--ring)}
+  /* le 1er bouton occupe toute la largeur : zoom plus modéré pour ne pas déborder de la page */
+  .mode-card:first-child:hover{transform:scale(1.05)}
+}
+.mode-card:focus-visible{transform:scale(1.06);z-index:5;box-shadow:0 20px 48px rgba(0,0,0,.35),0 0 32px var(--ring)}
+.mode-card:active{transform:scale(1.03)}
+@media(prefers-reduced-motion:reduce){.mode-card{transition:none}}
