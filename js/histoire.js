@@ -104,7 +104,7 @@ function renderStory(){
   $("#rrChoice").hidden=!rrPick;
   if(rrPick)renderRRChoice();
   $("#brBack").hidden=!br||(!brPage&&!rrPick);
-  $("#brBack").textContent=mode==="rocket"&&brPage?"← Racing / Speed Run":"← Retour aux saisons";
+  $("#brBack").textContent=mode==="rocket"&&brPage?"← Retour "+(RR_TYPES[rrType]||"Racing / Speed Run"):"← Retour aux saisons";
   $("#detail").classList.toggle("br-detail",br);
   $("#detail").hidden=br&&!brPage;
   if(br){renderBR();return}
