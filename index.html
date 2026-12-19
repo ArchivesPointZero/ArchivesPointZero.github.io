@@ -347,6 +347,19 @@
       </main>
       <footer>
         Archives du Point Zéro · projet de fans · Fortnite est une marque d'Epic Games. Informations vérifiées au 11 décembre 2026 ; certaines sources divergent sur des détails récents. La base et le visuel du site ont été réalisé par l'Intelligence Artificielle.
+        <p class="legal-links">
+          <a href="mentions-legales.html">
+            Mentions légales
+          </a>
+          · 
+          <a href="confidentialite.html">
+            Politique de confidentialité
+          </a> 
+          · 
+          <a href="conditions.html">
+            Conditions d'utilisation
+          </a>
+        </p>
       </footer>
     </div>
     <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image agrandie">
@@ -364,6 +377,22 @@
         <input id="authMail" type="email" autocomplete="email" required>
         <label for="authPass">Mot de passe</label>
         <input id="authPass" type="password" minlength="6" autocomplete="current-password" required>
+        <div id="consentRow" hidden>
+          <label class="consent" for="authConsent">
+            <input id="authConsent" type="checkbox">
+              <span>
+                J'ai 15 ans ou plus (ou l'accord d'un parent) et j'accepte les
+                <a href="conditions.html" target="_blank" rel="noopener">
+                  conditions d'utilisation
+                </a>
+                et la
+                <a href="confidentialite.html" target="_blank" rel="noopener">
+                  politique de confidentialité
+                </a>
+                .
+              </span>
+            </label>
+          </div>
         <button class="btn primary" id="authSubmit" type="submit">Se connecter</button>
         <p class="auth-msg" id="authMsg" role="status"></p>
       </form>
