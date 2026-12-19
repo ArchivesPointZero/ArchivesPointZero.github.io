@@ -361,3 +361,15 @@ nav a[aria-current="page"],.btn.primary,.now .pill,.tag.gold,.seasons button[ari
 .fiche-gal button:hover,.fiche-gal button:focus-visible{border-color:var(--accent);box-shadow:0 0 22px var(--ring)}
 .fiche-gal button:hover img{transform:scale(1.05)}
 .profile-image img,.story-fig img{cursor:zoom-in}
+
+/* Rocket Racing : choix Racing / Speed Run */
+#rrChoice[hidden]{display:none}
+#rrChoice{margin-top:12px}
+.rr-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.rr-card{display:grid;gap:8px;align-content:end;min-height:220px;padding:28px 24px;text-align:left;color:#fff;border:2px solid transparent;border-radius:18px;
+  background:linear-gradient(180deg,rgba(4,10,30,.05) 30%,rgba(4,10,30,.85)) padding-box,linear-gradient(135deg,#17224c,#2a2f7a 55%,#5a2a82) padding-box,var(--grad) border-box;
+  transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s}
+.rr-card b{font-family:var(--f-display);font-size:clamp(1.3rem,3vw,1.9rem);text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.rr-card span{color:rgba(255,255,255,.85);font-size:.93rem}
+.rr-card:hover,.rr-card:focus-visible{transform:scale(1.03);box-shadow:0 18px 44px rgba(0,0,0,.35),0 0 28px var(--ring)}
+@media(max-width:600px){.rr-modes{grid-template-columns:1fr}.rr-card{min-height:160px}}
