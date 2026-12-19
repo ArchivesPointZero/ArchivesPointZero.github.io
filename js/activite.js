@@ -51,6 +51,7 @@ function openActivite(index) {
       ${paras}
     </section>
     ${a.pts && a.pts.length ? `<section><h4>Ce qui change</h4><ul class="act-pts">${a.pts.map(p => `<li>${esc(p)}</li>`).join("")}</ul></section>` : ""}
+    ${galSection(a.imgs)}
     ${/^https?:\/\//.test(a.l || "") ? `<a class="btn primary act-link" href="${esc(a.l)}" target="_blank" rel="noopener">${esc(a.lt || "En savoir plus")} →</a>` : ""}`;
   $("#backToAct").addEventListener("click", closeActivite);
   window.scrollTo(0, 0);
