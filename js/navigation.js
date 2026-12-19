@@ -1,6 +1,6 @@
 // Navigation entre les vues + compte à rebours de la saison
 
-const VIEWS=["accueil","histoire","personnages","evenements","glossaires","quiz","compte","compte-modifier"];
+const VIEWS=["accueil","histoire","personnages","evenements","activite","glossaires","quiz","compte","compte-modifier"];
 function show(){
   let v=location.hash.slice(1);if(!VIEWS.includes(v))v="accueil";
   VIEWS.forEach(x=>{$("#v-"+x).hidden=x!==v});
