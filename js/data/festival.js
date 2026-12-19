@@ -25,7 +25,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:"Images/Map/"
+          }
         ]
       },
 
@@ -42,7 +45,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
@@ -59,7 +65,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
@@ -76,7 +85,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
@@ -93,7 +105,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
@@ -110,7 +125,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
@@ -127,7 +145,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
@@ -144,7 +165,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
@@ -161,7 +185,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
@@ -178,7 +205,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
@@ -195,7 +225,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
@@ -212,7 +245,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
@@ -229,7 +265,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
@@ -246,7 +285,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
@@ -263,7 +305,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       },
 
@@ -280,7 +325,10 @@ const CH_FESTIVAL =
         ],
         maps:
         [
-          { v:"Version 1", img:"" }
+          {
+            v:"Version 1",
+            img:""
+          }
         ]
       }
     ]
