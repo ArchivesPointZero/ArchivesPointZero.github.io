@@ -7,14 +7,14 @@ const CH_ROCKET =
 [
   {
     id:"rr1",
-    n:"Rocket Racing",
+    n:"Rocket Racing (Racing)",
     dates:"À remplir",
     res:"Non remplit",
     s:
     [
       {
-        btn:"Saison 1",
-        nom:"Saison 1",
+        btn:"Novice Tracks",
+        nom:"Novice Tracks",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/CoverArt/RRS1.jpg",
@@ -23,7 +23,96 @@ const CH_ROCKET =
         [
           {
             v:"À remplir",
-            img:"" // ex. img:"Images/Map/RR/S1/RRS1V1.webp"
+            img:""
+          }
+        ]
+      },
+
+      {
+        btn:"Advanced Tracks",
+        nom:"Advanced Tracks",
+        th:"À remplir",
+        d:"À remplir",
+        cover:"Images/Map/CoverArt/RRS1.jpg",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"À remplir",
+            img:""
+          }
+        ]
+      },
+
+      {
+        btn:"Expert Tracks",
+        nom:"Expert Tracks",
+        th:"À remplir",
+        d:"À remplir",
+        cover:"Images/Map/CoverArt/RRS1.jpg",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"À remplir",
+            img:""
+          }
+        ]
+      }
+    ]
+  },
+
+  {
+    id:"rr2",
+    n:"Rocket Racing (Speed Run)",
+    dates:"À remplir",
+    res:"Non remplit",
+    s:
+    [
+      {
+        btn:"Novice Tracks",
+        nom:"Novice Tracks",
+        th:"À remplir",
+        d:"À remplir",
+        cover:"Images/Map/CoverArt/RRS1.jpg",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"À remplir",
+            img:""
+          }
+        ]
+      },
+
+      {
+        btn:"Advanced Tracks",
+        nom:"Advanced Tracks",
+        th:"À remplir",
+        d:"À remplir",
+        cover:"Images/Map/CoverArt/RRS1.jpg",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"À remplir",
+            img:""
+          }
+        ]
+      },
+
+      {
+        btn:"Expert Tracks",
+        nom:"Expert Tracks",
+        th:"À remplir",
+        d:"À remplir",
+        cover:"Images/Map/CoverArt/RRS1.jpg",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"À remplir",
+            img:""
           }
         ]
       }
