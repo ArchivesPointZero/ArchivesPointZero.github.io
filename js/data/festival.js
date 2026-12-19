@@ -14,7 +14,7 @@ const CH_FESTIVAL =
     [
       {
         btn:"Saison 1",
-        nom:"Saison 1",
+        nom:"The Weeknd",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S1.jpg",
@@ -31,7 +31,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 2",
-        nom:"Saison 2",
+        nom:"Lady Gaga",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S2.jpg",
@@ -48,7 +48,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 3",
-        nom:"Saison 3",
+        nom:"Billie Eilish",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S3.webp",
@@ -65,7 +65,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 4",
-        nom:"Saison 4",
+        nom:"Metallica",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S4.jpg",
@@ -82,7 +82,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 5",
-        nom:"Saison 5",
+        nom:"Karol G",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S5.jpg",
@@ -99,7 +99,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 6",
-        nom:"Saison 6",
+        nom:"Snoop Dogg",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S6.webp",
@@ -116,7 +116,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 7",
-        nom:"Saison 7",
+        nom:"Hatsune Miku",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S7.jpg",
@@ -133,7 +133,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 8",
-        nom:"Saison 8",
+        nom:"Sabrina Carpenter",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S8.jpg",
@@ -150,7 +150,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 9",
-        nom:"Saison 9",
+        nom:"Bruno Mars",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S9.jpg",
@@ -167,7 +167,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 10",
-        nom:"Saison 10",
+        nom:"Gorillaz",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S10.jpg",
@@ -184,7 +184,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 11",
-        nom:"Saison 11",
+        nom:"Saison Mixtape",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S11.jpg",
@@ -201,7 +201,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 12",
-        nom:"Saison 12",
+        nom:"LISA",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S12.jpg",
@@ -218,7 +218,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 13",
-        nom:"Saison 13",
+        nom:"Chappell Roan",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S13.jpg",
@@ -235,7 +235,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 14",
-        nom:"Saison 14",
+        nom:"Laufey",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S14.jpg",
@@ -252,7 +252,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 15",
-        nom:"Saison 15",
+        nom:"Lil Tecca",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S15.jpg",
@@ -269,7 +269,7 @@ const CH_FESTIVAL =
 
       {
         btn:"Saison 16",
-        nom:"Saison 16",
+        nom:"Kasane Teto",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/Festival/S16.jpg",
