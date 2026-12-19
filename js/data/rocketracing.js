@@ -7,7 +7,7 @@ const CH_ROCKET =
 [
   {
     id:"rr1",
-    n:"Rocket Racing",
+    n:"Rocket Racing Saison Zéro",
     dates:"À remplir",
     res:"Non remplit",
     s:
@@ -58,8 +58,15 @@ const CH_ROCKET =
             img:""
           }
         ]
-      },
+      }
+    ],
 
+    id:"rr2",
+    n:"Rocket Racing Saison Zéro",
+    dates:"À remplir",
+    res:"Non remplit",
+    s:
+    [
       {
         btn:"Saison Zéro (Speed Run)",
         nom:"Novice Tracks",
