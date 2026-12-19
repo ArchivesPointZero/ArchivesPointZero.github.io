@@ -71,3 +71,21 @@ $("#actList").addEventListener("click", e => {
 /* quitter la page puis y revenir : on retrouve la liste */
 window.addEventListener("hashchange", () => { if (location.hash !== "#activite") closeActivite(); });
 renderActivite();
+
+/* accueil : les 3 dernières activités, chacune ouvre sa fiche */
+function renderHomeAct() {
+  $("#homeAct").innerHTML = actSorted().slice(0, 3).map(a => `
+    <button type="button" class="card home-act-card" data-home-act="${ACTIVITE.indexOf(a)}">
+      <span class="mono">${actDate(a.d)}</span>
+      <h3>${esc(a.t)}</h3>
+      <div class="tags">${actTag(a)}</div>
+      <p>${esc(a.x)}</p>
+    </button>`).join("");
+}
+$("#homeAct").addEventListener("click", e => {
+  const b = e.target.closest("[data-home-act]");
+  if (!b) return;
+  location.hash = "activite";
+  openActivite(Number(b.dataset.homeAct));
+});
+renderHomeAct();
