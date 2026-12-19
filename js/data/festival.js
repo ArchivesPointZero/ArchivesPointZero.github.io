@@ -17,7 +17,7 @@ const CH_FESTIVAL =
         nom:"The Weeknd",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S1.jpg",
+        cover:"Images/Map/CoverArt/Festival_S01.jpg",
         carte:"",
         histoire:
         [
@@ -27,7 +27,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:"Images/Map/"
+            img:"Images/Map/Festival/S01.jpg"
           }
         ]
       },
@@ -37,7 +37,7 @@ const CH_FESTIVAL =
         nom:"Lady Gaga",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S2.jpg",
+        cover:"Images/Map/CoverArt/Festival_S02.jpg",
         carte:"",
         histoire:
         [
@@ -47,7 +47,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S02.webp"
           }
         ]
       },
@@ -57,7 +57,7 @@ const CH_FESTIVAL =
         nom:"Billie Eilish",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S3.webp",
+        cover:"Images/Map/CoverArt/Festival_S03.webp",
         carte:"",
         histoire:
         [
@@ -67,7 +67,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S03.jpg"
           }
         ]
       },
@@ -77,7 +77,7 @@ const CH_FESTIVAL =
         nom:"Metallica",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S4.jpg",
+        cover:"Images/Map/CoverArt/Festival_S04.jpg",
         carte:"",
         histoire:
         [
@@ -87,7 +87,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S04.webp"
           }
         ]
       },
@@ -97,7 +97,7 @@ const CH_FESTIVAL =
         nom:"Karol G",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S5.jpg",
+        cover:"Images/Map/CoverArt/Festival_S05.jpg",
         carte:"",
         histoire:
         [
@@ -107,7 +107,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S05.jpg"
           }
         ]
       },
@@ -117,7 +117,7 @@ const CH_FESTIVAL =
         nom:"Snoop Dogg",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S6.webp",
+        cover:"Images/Map/CoverArt/Festival_S06.webp",
         carte:"",
         histoire:
         [
@@ -127,7 +127,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S06.jpg"
           }
         ]
       },
@@ -137,7 +137,7 @@ const CH_FESTIVAL =
         nom:"Hatsune Miku",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S7.jpg",
+        cover:"Images/Map/CoverArt/Festival_S07.jpg",
         carte:"",
         histoire:
         [
@@ -147,7 +147,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S07.jpg"
           }
         ]
       },
@@ -157,7 +157,7 @@ const CH_FESTIVAL =
         nom:"Sabrina Carpenter",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S8.jpg",
+        cover:"Images/Map/CoverArt/Festival_S08.jpg",
         carte:"",
         histoire:
         [
@@ -167,7 +167,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S08.jpg"
           }
         ]
       },
@@ -177,7 +177,7 @@ const CH_FESTIVAL =
         nom:"Bruno Mars",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S9.jpg",
+        cover:"Images/Map/CoverArt/Festival_S09.jpg",
         carte:"",
         histoire:
         [
@@ -187,7 +187,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S09.jpg"
           }
         ]
       },
@@ -197,7 +197,7 @@ const CH_FESTIVAL =
         nom:"Gorillaz",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S10.jpg",
+        cover:"Images/Map/CoverArt/Festival_S10.jpg",
         carte:"",
         histoire:
         [
@@ -207,7 +207,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S10.jpeg"
           }
         ]
       },
@@ -217,7 +217,7 @@ const CH_FESTIVAL =
         nom:"Saison Mixtape",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S11.jpg",
+        cover:"Images/Map/CoverArt/Festival_S11.jpg",
         carte:"",
         histoire:
         [
@@ -227,7 +227,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S11.webp"
           }
         ]
       },
@@ -237,7 +237,7 @@ const CH_FESTIVAL =
         nom:"LISA",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S12.jpg",
+        cover:"Images/Map/CoverArt/Festival_S12.jpg",
         carte:"",
         histoire:
         [
@@ -247,7 +247,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S12.jpeg"
           }
         ]
       },
@@ -257,7 +257,7 @@ const CH_FESTIVAL =
         nom:"Chappell Roan",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S13.jpg",
+        cover:"Images/Map/CoverArt/Festival_S13.jpg",
         carte:"",
         histoire:
         [
@@ -267,7 +267,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S13.webp"
           }
         ]
       },
@@ -277,7 +277,7 @@ const CH_FESTIVAL =
         nom:"Laufey",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S14.jpg",
+        cover:"Images/Map/CoverArt/Festival_S14.jpg",
         carte:"",
         histoire:
         [
@@ -287,7 +287,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S14.webp"
           }
         ]
       },
@@ -297,7 +297,7 @@ const CH_FESTIVAL =
         nom:"Lil Tecca",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S15.jpg",
+        cover:"Images/Map/CoverArt/Festival_S15.jpg",
         carte:"",
         histoire:
         [
@@ -307,7 +307,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S15.jpeg"
           }
         ]
       },
@@ -317,7 +317,7 @@ const CH_FESTIVAL =
         nom:"Kasane Teto",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S16.jpg",
+        cover:"Images/Map/CoverArt/Festival_S16.jpg",
         carte:"",
         histoire:
         [
@@ -327,7 +327,7 @@ const CH_FESTIVAL =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Festival/S16.avif"
           }
         ]
       }
