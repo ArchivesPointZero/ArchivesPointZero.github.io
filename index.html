@@ -40,6 +40,9 @@
           <a href="#evenements" data-v="evenements">
             Événements
           </a>
+          <a href="#activite" data-v="activite">
+            Activité
+          </a>
           <a href="#glossaires" data-v="glossaires">
             Glossaires
           </a>
@@ -140,6 +143,14 @@
               </h3>
               <p>
                 Les finales qui ont détruit, retourné ou recréé l'île, dans l'ordre.
+              </p>
+            </a>
+            <a class="card" href="#activite">
+              <h3>
+                Activité
+              </h3>
+              <p>
+                Les mises à jour de Fortnite et les nouveautés du site.
               </p>
             </a>
             <a class="card" href="#glossaires">
@@ -292,6 +303,21 @@
 
           </article>
         </section>
+        <section class="view" id="v-activite" hidden>
+          <span class="mono kicker">
+            Activité
+          </span>
+          <h2 class="title">
+            Les dernières actualités
+          </h2>
+          <p class="lead">
+            Les mises à jour de Fortnite et ce qui change sur le site, de la plus récente à la plus ancienne.
+          </p>
+          <div class="tools">
+            <div class="chips" id="actf" role="group" aria-label="Filtrer les actualités"></div>
+          </div>
+          <ol class="tl" id="actList"></ol>
+        </section>
         <section class="view" id="v-glossaires" hidden>
           <span class="mono kicker">
             Glossaires
@@ -423,6 +449,7 @@
     <script src="js/data/glossaire.js">
 
     </script>
+    <script src="js/data/activite.js"></script>
     <script src="js/data/quiz.js">
 
     </script>
@@ -449,6 +476,7 @@
     <script src="js/evenements.js">
 
     </script>
+    <script src="js/activite.js"></script>
     <script src="js/glossaire.js">
 
     </script>
