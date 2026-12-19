@@ -19,7 +19,7 @@
         const c = L[curC], s = c.s[curS];
         const list = mapsOf(s).filter(m => m.img).map(m => ({
           src: m.img, alt: m.alt || "",
-          label: `${c.n} · ${s.btn || s.nom}`, sub: `Version ${m.v}`
+          label: `${c.n} · ${s.btn || s.nom}${typeof typeLabel === "function" ? typeLabel() : ""}`, sub: `Version ${m.v}`
         }));
         const i = list.findIndex(x => x.src === src);
         if (i >= 0) return { list, start: i };
