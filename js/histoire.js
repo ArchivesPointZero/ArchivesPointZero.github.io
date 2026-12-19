@@ -13,17 +13,28 @@ let curM=0,lastKey="",mapOpen=false;
 /* Modes de la page Histoire, chacun avec son fichier de données dans js/data/ */
 const MODES={br:CH,og:CH_OG,reload:CH_RELOAD,blitz:CH_BLITZ,autres:CH_AUTRES,frenesie:CH_FRENESIE,sauvez:CH_SAUVEZ,lego:CH_LEGO,festival:CH_FESTIVAL,rocket:CH_ROCKET};
 let LISTE=CH,mode="br";
+/* Rocket Racing uniquement : après la saison, on choisit Racing ou Speed Run avant d'arriver sur les maps.
+   Une saison de ce mode porte racing:{maps:[...]} et speedrun:{maps:[...]}. */
+const RR_TYPES={racing:"Racing",speedrun:"Speed Run"};
+let rrType=null,rrChoose=false;
+const typeLabel=()=>mode==="rocket"&&rrType?" · "+RR_TYPES[rrType]:"";
 /* Lien saison → fiche événement : trouvé automatiquement par le nom de l'événement dans s.e.
    Pour forcer ou corriger, ajoutez ev:"Nom exact de l'événement" à la saison. */
 const evIdx=s=>{const k=s.ev||s.e||"";return EVTS.findIndex(x=>k.includes(x.n))};
-const mapsOf=s=>s.maps||(s.img?[{v:s.imgCap||"Carte",img:s.img,alt:s.imgAlt}]:[]);
+const mapsOf=s=>{
+  if(mode==="rocket"&&(s.racing||s.speedrun)){
+    if(rrType&&s[rrType])return s[rrType].maps||[];
+    return [...((s.racing||{}).maps||[]),...((s.speedrun||{}).maps||[])];
+  }
+  return s.maps||(s.img?[{v:s.imgCap||"Carte",img:s.img,alt:s.imgAlt}]:[]);
+};
 /* Tous les modes : liste des saisons en cover art, puis une page par saison */
 let brPage=false;
 /* Cover d'une saison : le champ cover s'il existe, sinon Images/Cover/<mode>/S1.webp, S2.webp…
    (avec un sous-dossier C1, C2… si le mode a plusieurs chapitres) */
 const COVER_DIRS={og:"OG",reload:"Reload",blitz:"Blitz",autres:"Autres",frenesie:"Frenesie",sauvez:"SauvezLeMonde",lego:"LegoOdyssee",festival:"Festival",rocket:"RocketRacing"};
 const coverOf=(s,ci,si)=>s.cover||(COVER_DIRS[mode]?`Images/Cover/${COVER_DIRS[mode]}/${LISTE.length>1?"C"+(ci+1)+"/":""}S${si+1}.webp`:"");
-$("#modeContent .story").insertAdjacentHTML("beforebegin",`<div id="brGallery" hidden></div><button type="button" class="btn br-back" id="brBack" hidden>← Retour aux saisons</button>`);
+$("#modeContent .story").insertAdjacentHTML("beforebegin",`<div id="brGallery" hidden></div><div id="rrChoice" hidden></div><button type="button" class="btn br-back" id="brBack" hidden>← Retour aux saisons</button>`);
 function renderBR(){
   if(!brPage){
     $("#detail").innerHTML="";
@@ -35,14 +46,15 @@ function renderBR(){
     </section>`).join("");
     return;
   }
-  const c=LISTE[curC],s=c.s[curS],maps=mapsOf(s),key=mode+"-"+curC+"-"+curS;
+  const c=LISTE[curC],s=c.s[curS],maps=mapsOf(s),key=mode+"-"+curC+"-"+curS+"-"+(rrType||"");
   if(key!==lastKey){curM=0;lastKey=key;mapOpen=false}
   if(curM>=maps.length)curM=0;
   const m=maps[curM];
   const fig=m?`<figure class="season-figure">${m.img?`<img src="${m.img}" alt="${m.alt||("Carte : "+s.nom+", "+m.v)}" decoding="async">`:`<div class="map-empty"><b>Image à ajouter</b><span>Version « ${m.v} »</span></div>`}${maps.length>1?`<div class="map-pick"><button type="button" class="map-btn" id="mapBtn" aria-haspopup="listbox" aria-expanded="${mapOpen}"><span>Version : <b>${m.v}</b> ${newTag(m)}</span><i aria-hidden="true">▾</i></button>${mapOpen?`<ul class="map-menu" role="listbox" aria-label="Versions de la carte">${maps.map((x,i)=>`<li><button type="button" role="option" data-map="${i}" aria-selected="${i===curM}">${x.v} ${newTag(x)}</button></li>`).join("")}</ul>`:""}</div>`:""}</figure>`:"";
-  $("#detail").innerHTML=`<span class="mono kicker">${c.n} · ${s.btn||s.nom}</span><h4>${s.nom}</h4>
+  $("#detail").innerHTML=`<span class="mono kicker">${c.n} · ${s.btn||s.nom}${typeLabel()}</span><h4>${s.nom}</h4>
   <div class="br-top${fig?"":" no-map"}">${fig}<dl class="br-info">
     <div><dt>Saison</dt><dd>${s.nom}</dd></div>
+    ${mode==="rocket"&&rrType?`<div><dt>Mode</dt><dd>${RR_TYPES[rrType]}</dd></div>`:""}
     <div><dt>Thème</dt><dd>${s.th||"À remplir"}</dd></div>
     <div><dt>Carte</dt><dd>${s.carte||"À remplir"}</dd></div>
     ${m?`<div><dt>Version</dt><dd>${m.v} ${newTag(m)}</dd></div>`:""}
@@ -52,16 +64,34 @@ function renderBR(){
   ${s.e?`<div class="evt"><b>Événement</b>${s.e}${evIdx(s)>=0?`<button type="button" class="evt-link" data-goto-event="${evIdx(s)}">Voir la fiche de l'événement →</button>`:""}</div>`:""}</section>
   <div class="pn"><button id="prev" ${curS===0&&curC===0?"disabled":""}>← Saison précédente</button><button id="next" ${curS===c.s.length-1&&curC===LISTE.length-1?"disabled":""}>Saison suivante →</button></div>`;
 }
+/* Rocket Racing : écran « Racing ou Speed Run » entre la saison et les maps */
+function renderRRChoice(){
+  const c=LISTE[curC],s=c.s[curS];
+  const info={racing:"Les circuits et les maps du mode Racing",speedrun:"Les circuits et les maps du mode Speed Run"};
+  $("#rrChoice").innerHTML=`<span class="mono kicker">${c.n} · ${s.btn||s.nom}</span>
+    <h2 class="title">Racing ou Speed Run ?</h2>
+    <p class="lead">Choisissez le mode de ${s.nom} pour voir ses maps.</p>
+    <div class="rr-modes">${Object.entries(RR_TYPES).map(([k,label])=>`<button type="button" class="rr-card" data-rr="${k}"><b>${label}</b><span>${info[k]}</span></button>`).join("")}</div>`;
+}
+$("#rrChoice").addEventListener("click",e=>{
+  const b=e.target.closest("[data-rr]");if(!b)return;
+  rrType=b.dataset.rr;rrChoose=false;brPage=true;lastKey="";renderStory();window.scrollTo(0,0);
+});
 function scrollToChap(i){
   setTimeout(()=>{const el=$(`#brGallery [data-chap="${i}"]`);if(el)window.scrollTo(0,el.getBoundingClientRect().top+window.scrollY-$("header.top").offsetHeight-12)},60);
 }
 $("#brGallery").addEventListener("click",e=>{
   const b=e.target.closest(".br-card");if(!b)return;
-  curC=+b.dataset.c;curS=+b.dataset.s;brPage=true;lastKey="";renderStory();window.scrollTo(0,0);
+  curC=+b.dataset.c;curS=+b.dataset.s;lastKey="";
+  if(mode==="rocket"){rrChoose=true;rrType=null;brPage=false}else brPage=true;
+  renderStory();window.scrollTo(0,0);
 });
 /* cover introuvable : on laisse voir l'emplacement « à ajouter » */
 $("#brGallery").addEventListener("error",e=>{if(e.target instanceof HTMLImageElement)e.target.remove()},true);
-$("#brBack").addEventListener("click",()=>{brPage=false;renderStory();scrollToChap(curC)});
+$("#brBack").addEventListener("click",()=>{
+  if(mode==="rocket"&&brPage){brPage=false;rrChoose=true;rrType=null;renderStory();window.scrollTo(0,0);return}  /* maps → choix Racing / Speed Run */
+  rrChoose=false;brPage=false;renderStory();scrollToChap(curC);                                                   /* choix / liste → liste des saisons */
+});
 $("#detail").addEventListener("click",e=>{
   const z=e.target.closest(".story-zoom");if(!z)return;
   const img=z.querySelector("img");lbImg.src=img.currentSrc||img.src;lbImg.alt=img.alt||"";lb.hidden=false;document.body.style.overflow="hidden";
@@ -69,8 +99,12 @@ $("#detail").addEventListener("click",e=>{
 function renderStory(){
   const br=true; // tous les modes utilisent les cover art
   $("#modeContent").classList.toggle("is-br",br);
-  $("#brGallery").hidden=!br||brPage;
-  $("#brBack").hidden=!br||!brPage;
+  const rrPick=mode==="rocket"&&rrChoose&&!brPage;
+  $("#brGallery").hidden=!br||brPage||rrPick;
+  $("#rrChoice").hidden=!rrPick;
+  if(rrPick)renderRRChoice();
+  $("#brBack").hidden=!br||(!brPage&&!rrPick);
+  $("#brBack").textContent=mode==="rocket"&&brPage?"← Racing / Speed Run":"← Retour aux saisons";
   $("#detail").classList.toggle("br-detail",br);
   $("#detail").hidden=br&&!brPage;
   if(br){renderBR();return}
@@ -124,6 +158,7 @@ if(lb&&lbImg){
 /* choix Battle Royale / OG */
 function openHistoire(m){
   brPage=false;
+  rrChoose=false;rrType=null;
   if(m!==mode){mode=m;LISTE=MODES[m];curC=m==="br"?CH.length-1:0;curS=0}
   $("#modeChoice").hidden=true;$("#modeContent").hidden=false;
   renderStory();
