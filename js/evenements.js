@@ -43,7 +43,7 @@ function openEventProfile(index){
     </section>
     <section>
       <h4>Image de l'événement</h4>
-      <div class="event-image-slot">EMPLACEMENT IMAGE<br>Remplacez ce bloc dans le code par une balise &lt;img&gt; et son chemin d'image.</div>
+      ${e.imgs&&e.imgs.length?`<div class="fiche-gal">${e.imgs.map(x=>typeof x==="string"?{img:x}:x).map(x=>`<button type="button" aria-label="Agrandir l'image${x.legende?" : "+esc(x.legende):""}"><img src="${esc(x.img)}" alt="${esc(x.alt||x.legende||e.n)}" loading="lazy" decoding="async">${x.legende?`<span>${esc(x.legende)}</span>`:""}</button>`).join("")}</div>`:`<div class="event-image-slot">EMPLACEMENT IMAGE<br>Ajoutez imgs:["chemin.webp"] à cet événement dans js/data/evenements.js.</div>`}
     </section>
     <section class="event-video">
       <h4>Vidéo de l'événement</h4>
