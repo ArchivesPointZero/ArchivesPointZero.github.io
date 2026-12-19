@@ -4,6 +4,9 @@
 
 (() => {
   let items = [], cur = 0, gal = null, lastFocus = null;
+  /* images cliquables d'une fiche : carte d'histoire, image de personnage/équipe, images de l'histoire, galerie, image d'activité */
+  const IMG_SEL = ".season-figure img, .act-img, .profile-image img, .story-fig img, .fiche-gal img";
+  const FICHE_SEL = "#profilePage, #eventProfile, #glossaryProfile, #actProfile, .detail, article";
 
   /* ---- 1. quelles images pour la fiche ouverte ? ---- */
   function collect(img) {
@@ -20,10 +23,18 @@
         if (i >= 0) return { list, start: i };
       }
     } catch (e) { /* on retombe sur la méthode simple ci-dessous */ }
-    /* Autres fiches : toutes les images de la fiche qui contient l'image cliquée */
-    const box = img.closest("article, .detail, .event-profile") || img.parentElement;
-    const imgs = [...box.querySelectorAll(".season-figure img, .act-img")].filter(i => i.getAttribute("src"));
-    const list = imgs.map(i => ({ src: i.getAttribute("src"), alt: i.alt || "", label: i.alt || "Image", sub: "" }));
+    /* Autres fiches (personnage, équipe, événement, glossaire, activité) : toutes les images de la fiche, dans l'ordre de la page */
+    const box = img.closest(FICHE_SEL) || img.parentElement;
+    const title = (box.querySelector("h3, h4") || {}).textContent || "";
+    const seen = new Set(), imgs = [];
+    box.querySelectorAll(IMG_SEL).forEach(i => {
+      const s = i.getAttribute("src");
+      if (s && !seen.has(s)) { seen.add(s); imgs.push(i); }
+    });
+    const list = imgs.map((i, n) => {
+      const cap = (i.closest("figure, button") || {}).querySelector ? ((i.closest("figure, button").querySelector("figcaption, span") || {}).textContent || "") : "";
+      return { src: i.getAttribute("src"), alt: i.alt || "", label: title.trim() || "Image", sub: (cap || i.alt || "").trim() };
+    });
     return { list, start: Math.max(0, imgs.indexOf(img)) };
   }
 
@@ -106,7 +117,9 @@
 
   /* ---- 3. branchement : en phase de capture, pour passer avant l'ancienne visionneuse ---- */
   document.addEventListener("click", e => {
-    const img = e.target.closest && e.target.closest(".season-figure img, .act-img");
+    if (!e.target.closest) return;
+    let img = e.target.closest(IMG_SEL);
+    if (!img) { const b = e.target.closest(".fiche-gal button"); if (b) img = b.querySelector("img"); }
     if (!img || !img.getAttribute("src")) return;
     e.stopPropagation(); e.preventDefault();
     const { list, start } = collect(img);
@@ -122,3 +135,12 @@
     else if (e.key === "End") show(items.length - 1);
   }, true);
 })();
+
+/* Section « Galerie » d'une fiche, à partir d'une liste d'images : ["a.webp", {img:"b.webp", legende:"Texte"}, ...]
+   Utilisation dans une fiche :  ${galSection(item.imgs)}   (ne renvoie rien si la liste est vide) */
+function galSection(imgs, cls = "", titre = "Galerie") {
+  const list = (imgs || []).map(x => typeof x === "string" ? { img: x } : x).filter(x => x && x.img);
+  if (!list.length) return "";
+  return `<section class="${cls}"><h4>${esc(titre)}</h4><div class="fiche-gal">${list.map(x =>
+    `<button type="button" aria-label="Agrandir l'image${x.legende ? " : " + esc(x.legende) : ""}"><img src="${esc(x.img)}" alt="${esc(x.alt || x.legende || "")}" loading="lazy" decoding="async">${x.legende ? `<span>${esc(x.legende)}</span>` : ""}</button>`).join("")}</div></section>`;
+}
