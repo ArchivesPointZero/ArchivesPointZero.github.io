@@ -51,7 +51,7 @@ const CH_FESTIVAL =
         nom:"Saison 3",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S3.jpg",
+        cover:"Images/Map/Festival/S3.webp",
         carte:"",
         histoire:
         [
@@ -102,7 +102,7 @@ const CH_FESTIVAL =
         nom:"Saison 6",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Festival/S6.jpg",
+        cover:"Images/Map/Festival/S6.webp",
         carte:"",
         histoire:
         [
