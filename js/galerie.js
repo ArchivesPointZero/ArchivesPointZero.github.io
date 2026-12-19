@@ -13,8 +13,10 @@
     const src = img.getAttribute("src");
     /* Histoire : toutes les versions de carte de la saison ouverte */
     try {
-      if (img.closest(".season-figure") && typeof mapsOf === "function" && typeof CH !== "undefined") {
-        const c = CH[curC], s = c.s[curS];
+      if (img.closest(".season-figure") && typeof mapsOf === "function" && (typeof LISTE !== "undefined" || typeof CH !== "undefined")) {
+        /* LISTE = chapitres du mode ouvert (Battle Royale, OG, Reload, Blitz, Frénésie…) ; CH = ancien nom */
+        const L = typeof LISTE !== "undefined" ? LISTE : CH;
+        const c = L[curC], s = c.s[curS];
         const list = mapsOf(s).filter(m => m.img).map(m => ({
           src: m.img, alt: m.alt || "",
           label: `${c.n} · ${s.btn || s.nom}`, sub: `Version ${m.v}`
