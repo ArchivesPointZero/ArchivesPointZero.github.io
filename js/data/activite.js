@@ -7,7 +7,8 @@
 //   v   : version ou étiquette, ex. "v44.10"              (facultatif)
 //   f   : description complète de la fiche. Un retour à la ligne = un nouveau paragraphe.  (facultatif)
 //   pts : liste de points « Ce qui change »               (facultatif)
-//   img : chemin d'une image, ex. "Images/Activite/winterfest.jpg"   (facultatif)
+//   img : chemin d'une image principale, ex. "Images/Activite/winterfest.jpg"   (facultatif)
+//   imgs: autres images de la fiche : ["a.webp", {img:"b.webp", legende:"Texte"}]  (facultatif)
 //   l   : lien externe, ex. les notes de mise à jour officielles       (facultatif)
 //   lt  : texte du bouton du lien (par défaut « En savoir plus »)      (facultatif)
 // L'ordre n'a pas d'importance : la page trie toute seule du plus récent au plus ancien.
