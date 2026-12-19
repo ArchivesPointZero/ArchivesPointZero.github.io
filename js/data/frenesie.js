@@ -17,6 +17,7 @@ const CH_FRENESIE =
         nom:"Mégapole 10",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/Skyline_10.png",
         carte:"",
         histoire:
         [
@@ -26,7 +27,7 @@ const CH_FRENESIE =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Ballistic/Skyline_10.webp"
           }
         ]
       },
@@ -36,6 +37,7 @@ const CH_FRENESIE =
         nom:"Hammer Fall",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/Hammer_Fall.jpg",
         carte:"",
         histoire:
         [
@@ -45,7 +47,7 @@ const CH_FRENESIE =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Ballistic/Hammer_Fall.webp"
           }
         ]
       },
@@ -55,6 +57,7 @@ const CH_FRENESIE =
         nom:"Storm Chaser Cove",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/Storm_Chaser_Cove.webp",
         carte:"",
         histoire:
         [
@@ -64,7 +67,7 @@ const CH_FRENESIE =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Ballistic/Storm_Chaser_Cove.webp"
           }
         ]
       },
@@ -74,6 +77,7 @@ const CH_FRENESIE =
         nom:"Cinderwatch",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/Cinderwatch.webp",
         carte:"",
         histoire:
         [
@@ -83,7 +87,7 @@ const CH_FRENESIE =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Ballistic/Cinderwatch.webp"
           }
         ]
       },
@@ -93,6 +97,7 @@ const CH_FRENESIE =
         nom:"K-Zone Commons",
         th:"À remplir",
         d:"À remplir",
+        cover:"Images/Map/CoverArt/K-Zone_Commons.webp",
         carte:"",
         histoire:
         [
@@ -102,7 +107,7 @@ const CH_FRENESIE =
         [
           {
             v:"Version 1",
-            img:""
+            img:"Images/Map/Ballistic/K-Zone_Commons.webp"
           }
         ]
       }
