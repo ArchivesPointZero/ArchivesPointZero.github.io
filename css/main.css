@@ -352,3 +352,12 @@ nav a[aria-current="page"],.btn.primary,.now .pill,.tag.gold,.seasons button[ari
 .gal-strip button[aria-selected="true"]{border-color:var(--accent);color:#fff}
 .gal-strip button:hover{background:rgba(255,255,255,.14)}
 @media(max-width:680px){.gal-full{display:none}.gal-nav{width:40px;height:40px}.gal-strip button img{width:72px;height:48px}}
+
+/* galerie d'images dans les fiches (vignettes cliquables) */
+.fiche-gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:8px}
+.fiche-gal button{display:grid;gap:6px;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface2);cursor:zoom-in;text-align:left;transition:border-color .18s,box-shadow .18s}
+.fiche-gal button img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .3s}
+.fiche-gal button span{padding:0 10px 9px;font-size:.78rem;color:var(--muted)}
+.fiche-gal button:hover,.fiche-gal button:focus-visible{border-color:var(--accent);box-shadow:0 0 22px var(--ring)}
+.fiche-gal button:hover img{transform:scale(1.05)}
+.profile-image img,.story-fig img{cursor:zoom-in}
