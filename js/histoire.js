@@ -11,7 +11,7 @@ const newTag=x=>isNew(x)?`<span class="new-tag">News</span>`:"";
 const seasonNew=s=>isNew(s)||mapsOf(s).some(isNew);
 let curM=0,lastKey="",mapOpen=false;
 /* Modes de la page Histoire, chacun avec son fichier de données dans js/data/ */
-const MODES={br:CH,og:CH_OG,reload:CH_RELOAD,blitz:CH_BLITZ,autres:CH_AUTRES,frenesie:CH_FRENESIE,sauvez:CH_SAUVEZ,lego:CH_LEGO,festival:CH_FESTIVAL};
+const MODES={br:CH,og:CH_OG,reload:CH_RELOAD,blitz:CH_BLITZ,autres:CH_AUTRES,frenesie:CH_FRENESIE,sauvez:CH_SAUVEZ,lego:CH_LEGO,festival:CH_FESTIVAL,rocket:CH_ROCKET};
 let LISTE=CH,mode="br";
 /* Lien saison → fiche événement : trouvé automatiquement par le nom de l'événement dans s.e.
    Pour forcer ou corriger, ajoutez ev:"Nom exact de l'événement" à la saison. */
@@ -21,7 +21,7 @@ const mapsOf=s=>s.maps||(s.img?[{v:s.imgCap||"Carte",img:s.img,alt:s.imgAlt}]:[]
 let brPage=false;
 /* Cover d'une saison : le champ cover s'il existe, sinon Images/Cover/<mode>/S1.webp, S2.webp…
    (avec un sous-dossier C1, C2… si le mode a plusieurs chapitres) */
-const COVER_DIRS={og:"OG",reload:"Reload",blitz:"Blitz",autres:"Autres",frenesie:"Frenesie",sauvez:"SauvezLeMonde",lego:"LegoOdyssee",festival:"Festival"};
+const COVER_DIRS={og:"OG",reload:"Reload",blitz:"Blitz",autres:"Autres",frenesie:"Frenesie",sauvez:"SauvezLeMonde",lego:"LegoOdyssee",festival:"Festival",rocket:"RocketRacing"};
 const coverOf=(s,ci,si)=>s.cover||(COVER_DIRS[mode]?`Images/Cover/${COVER_DIRS[mode]}/${LISTE.length>1?"C"+(ci+1)+"/":""}S${si+1}.webp`:"");
 $("#modeContent .story").insertAdjacentHTML("beforebegin",`<div id="brGallery" hidden></div><button type="button" class="btn br-back" id="brBack" hidden>← Retour aux saisons</button>`);
 function renderBR(){
@@ -142,6 +142,7 @@ const MODE_IMGS={
   sauvez:"Images/Modes/SauvezMonde.jpg",
   lego:"Images/Modes/LEGO_Odyssey.jpg",
   festival:"Images/Modes/Festival.jpg",
+  rocket:"Images/Modes/Rocket_Racing.jpg",
   autres:"Images/Modes/Autres.jpeg"
 };
 document.querySelectorAll(".mode-card").forEach(b=>{
