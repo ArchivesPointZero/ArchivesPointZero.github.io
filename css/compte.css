@@ -89,3 +89,11 @@ button.btn{cursor:pointer}
 .fav-chip:hover{border-color:#f5b942}
 #toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);max-width:min(440px,calc(100vw - 32px));padding:12px 18px;border-radius:12px;background:#0b1740;color:#fff;font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:10000}
 #toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* case à cocher des conditions (inscription) et liens légaux du pied de page */
+#authDialog .consent{display:flex;align-items:flex-start;gap:10px;margin:16px 0 0;font-size:.82rem;font-weight:400;line-height:1.45;cursor:pointer}
+#authDialog .consent input{width:auto;margin-top:3px;flex-shrink:0}
+#authDialog .consent a{text-decoration:underline}
+.legal-links{margin:10px 0 0;font-size:.85rem}
+.legal-links a{opacity:.85;text-underline-offset:3px}
+.legal-links a:hover{opacity:1}
