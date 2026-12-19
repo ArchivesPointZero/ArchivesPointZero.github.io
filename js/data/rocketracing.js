@@ -15,8 +15,66 @@ const CH_ROCKET =
     s:
     [
       {
-        btn:"Saison 1",
+        btn:"Saison Zéro",
         nom:"Saison 1",
+        th:"À remplir",
+        d:"À remplir",
+        cover:"Images/Map/CoverArt/RRS1.jpg",
+        t:"Non remplit",
+        racing:
+        {
+          maps:
+          [
+            {
+              v:"À remplir",
+              img:"" // ex. img:"Images/Map/RR/S1/Racing/RRS1V1.webp"
+            }
+          ]
+        },
+        speedrun:
+        {
+          maps:
+          [
+            {
+              v:"À remplir",
+              img:"" // ex. img:"Images/Map/RR/S1/SpeedRun/RRS1V1.webp"
+            }
+          ]
+        }
+      },
+
+      {
+        btn:"Néon Rush",
+        nom:"Saison 2",
+        th:"À remplir",
+        d:"À remplir",
+        cover:"Images/Map/CoverArt/RRS1.jpg",
+        t:"Non remplit",
+        racing:
+        {
+          maps:
+          [
+            {
+              v:"À remplir",
+              img:"" // ex. img:"Images/Map/RR/S1/Racing/RRS1V1.webp"
+            }
+          ]
+        },
+        speedrun:
+        {
+          maps:
+          [
+            {
+              v:"À remplir",
+              img:"" // ex. img:"Images/Map/RR/S1/SpeedRun/RRS1V1.webp"
+            }
+          ]
+        }
+      },
+
+      {
+        btn:"Inferno Island",
+        nom:"Saison 3",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Map/CoverArt/RRS1.jpg",
