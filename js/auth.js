@@ -78,6 +78,8 @@ function setMode(mode) {
   $("#authPass").autocomplete = login ? "current-password" : "new-password";
   $("#pseudoRow").hidden = login;
   $("#authPseudo").required = !login;
+  $("#consentRow").hidden = login;
+  $("#authConsent").required = !login;
   $("#authMsg").textContent = "";
 }
 function openAuth() { setMode("login"); $("#authDialog").showModal(); }
@@ -95,9 +97,10 @@ async function submitAuth(e) {
     res = await sb.auth.signInWithPassword({ email, password });
   } else {
     if (!PSEUDO_RE.test(pseudo)) return fail("Pseudo : 3 à 20 caractères (lettres, chiffres, _ - .), sans espace ni accent.");
+    if (!$("#authConsent").checked) return fail("Pour créer un compte, acceptez les conditions d'utilisation et la politique de confidentialité.");
     const { data: libre } = await sb.rpc("pseudo_disponible", { p: pseudo });
     if (libre === false) return fail("Ce pseudo est déjà pris, choisissez-en un autre.");
-    res = await sb.auth.signUp({ email, password, options: { data: { pseudo }, emailRedirectTo: location.origin + location.pathname } });
+    res = await sb.auth.signUp({ email, password, options: { data: { pseudo, consent_at: new Date().toISOString() }, emailRedirectTo: location.origin + location.pathname } });
   }
   btn.disabled = false;
   if (res.error) return fail(authError(res.error));
