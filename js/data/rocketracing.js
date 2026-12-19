@@ -19,7 +19,7 @@ const CH_ROCKET =
         nom:"Saison 1",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/CoverArt/RRS1.jpg",
+        cover:"Images/Map/Modes/RR_Saison_Zero.jpg",
         t:"Non remplit",
         racing:
         {
@@ -27,7 +27,7 @@ const CH_ROCKET =
           [
             {
               v:"À remplir",
-              img:"" // ex. img:"Images/Map/RR/S1/Racing/RRS1V1.webp"
+              img:""
             }
           ]
         },
@@ -37,7 +37,7 @@ const CH_ROCKET =
           [
             {
               v:"À remplir",
-              img:"" // ex. img:"Images/Map/RR/S1/SpeedRun/RRS1V1.webp"
+              img:""
             }
           ]
         }
@@ -48,7 +48,7 @@ const CH_ROCKET =
         nom:"Saison 2",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/CoverArt/RRS1.jpg",
+        cover:"Images/Map/Modes/RR_Neon_Rush.jpg",
         t:"Non remplit",
         racing:
         {
@@ -56,7 +56,7 @@ const CH_ROCKET =
           [
             {
               v:"À remplir",
-              img:"" // ex. img:"Images/Map/RR/S1/Racing/RRS1V1.webp"
+              img:""
             }
           ]
         },
@@ -66,7 +66,7 @@ const CH_ROCKET =
           [
             {
               v:"À remplir",
-              img:"" // ex. img:"Images/Map/RR/S1/SpeedRun/RRS1V1.webp"
+              img:""
             }
           ]
         }
@@ -77,7 +77,7 @@ const CH_ROCKET =
         nom:"Saison 3",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/CoverArt/RRS1.jpg",
+        cover:"Images/Map/Modes/RR_Inferno_Island.jpg",
         t:"Non remplit",
         racing:
         {
@@ -85,7 +85,7 @@ const CH_ROCKET =
           [
             {
               v:"À remplir",
-              img:"" // ex. img:"Images/Map/RR/S1/Racing/RRS1V1.webp"
+              img:""
             }
           ]
         },
@@ -95,7 +95,7 @@ const CH_ROCKET =
           [
             {
               v:"À remplir",
-              img:"" // ex. img:"Images/Map/RR/S1/SpeedRun/RRS1V1.webp"
+              img:""
             }
           ]
         }
