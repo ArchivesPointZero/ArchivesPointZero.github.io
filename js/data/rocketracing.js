@@ -26,7 +26,12 @@ const CH_ROCKET =
           maps:
           [
             {
-              v:"À remplir",
+              v:"À remplir 1",
+              img:""
+            },
+
+            {
+              v:"À remplir 2",
               img:""
             }
           ]
@@ -36,7 +41,7 @@ const CH_ROCKET =
           maps:
           [
             {
-              v:"À remplir",
+              v:"À remplir 3",
               img:""
             }
           ]
