@@ -258,17 +258,17 @@ const CH_ROCKET =
           [
             {
               v:"Jackrabbit",
-              img:"Images/Map/RocketRacing/Saison_Zero/Novice/Jackrabbit.jpg"
+              img:"Images/Map/RocketRacing/Neon_Rush/Novice/Jackrabbit.jpg"
             },
 
             {
               v:"Thrash Mountain",
-              img:"Images/Map/RocketRacing/Saison_Zero/Novice/Thrash_Mountain.jpg"
+              img:"Images/Map/RocketRacing/Neon_Rush/Novice/Thrash_Mountain.jpg"
             },
 
             {
               v:"Tri-City",
-              img:"Images/Map/RocketRacing/Saison_Zero/Novice/Tri-City.jpg"
+              img:"Images/Map/RocketRacing/Neon_Rush/Novice/Tri-City.jpg"
             }
           ]
         },
@@ -297,32 +297,32 @@ const CH_ROCKET =
           [
             {
               v:"Alpine",
-              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/Alpine.jpg"
+              img:"Images/Map/RocketRacing/Neon_Rush/Advanced/Alpine.jpg"
             },
 
             {
               v:"Borealis",
-              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/Borealis.jpg"
+              img:"Images/Map/RocketRacing/Neon_Rush/Advanced/Borealis.jpg"
             },
 
             {
               v:"Python",
-              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/Python.jpg"
+              img:"Images/Map/RocketRacing/Neon_Rush/Advanced/Python.jpg"
             },
 
             {
               v:"Seaside Farms",
-              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/Seaside_Farms.jpg"
+              img:"Images/Map/RocketRacing/Neon_Rush/Advanced/Seaside_Farms.jpg"
             },
 
             {
               v:"Shipwrecked",
-              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/Shipwrecked.jpg"
+              img:"Images/Map/RocketRacing/Neon_Rush/Advanced/Shipwrecked.jpg"
             },
 
             {
               v:"Slap Happy",
-              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/Slap_Happy.jpg"
+              img:"Images/Map/RocketRacing/Neon_Rush/Advanced/Slap_Happy.jpg"
             }
           ]
         },
@@ -351,22 +351,22 @@ const CH_ROCKET =
           [
             {
               v:"Buddy Beach",
-              img:"Images/Map/RocketRacing/Saison_Zero/Expert/Buddy_Beach.jpg"
+              img:"Images/Map/RocketRacing/Neon_Rush/Expert/Buddy_Beach.jpg"
             },
 
             {
               v:"Conduit",
-              img:"Images/Map/RocketRacing/Saison_Zero/Expert/Conduit.jpg"
+              img:"Images/Map/RocketRacing/Neon_Rush/Expert/Conduit.jpg"
             },
 
             {
               v:"Delirium",
-              img:"Images/Map/RocketRacing/Saison_Zero/Expert/Delirium.jpg"
+              img:"Images/Map/RocketRacing/Neon_Rush/Expert/Delirium.jpg"
             },
 
             {
               v:"Mine Mayhem",
-              img:"Images/Map/RocketRacing/Saison_Zero/Expert/Mine_Mayhem.jpg"
+              img:"Images/Map/RocketRacing/Neon_Rush/Expert/Mine_Mayhem.jpg"
             }
           ]
         },
@@ -404,22 +404,22 @@ const CH_ROCKET =
           [
             {
               v:"Lavish Lagoon",
-              img:"Images/Map/RocketRacing/Saison_Zero/Novice/Lavish_Lagoon.jpg"
+              img:"Images/Map/RocketRacing/Inferno_Island/Novice/Lavish_Lagoon.jpg"
             },
 
             {
               v:"Obsidian",
-              img:"Images/Map/RocketRacing/Saison_Zero/Novice/Obsidian.jpg"
+              img:"Images/Map/RocketRacing/Inferno_Island/Novice/Obsidian.jpg"
             },
 
             {
               v:"Seafoam Cove",
-              img:"Images/Map/RocketRacing/Saison_Zero/Novice/Seafoam_Cove.jpg"
+              img:"Images/Map/RocketRacing/Inferno_Island/Novice/Seafoam_Cove.jpg"
             },
 
             {
               v:"Skull Rock Isle",
-              img:"Images/Map/RocketRacing/Saison_Zero/Novice/Skull_Rock_Isle.jpg"
+              img:"Images/Map/RocketRacing/Inferno_Island/Novice/Skull_Rock_Isle.jpg"
             }
           ]
         },
@@ -448,12 +448,12 @@ const CH_ROCKET =
           [
             {
               v:"Azure Grotto",
-              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/Azure_Grotto.jpg"
+              img:"Images/Map/RocketRacing/Inferno_Island/Advanced/Azure_Grotto.jpg"
             },
 
             {
               v:"Twin Flame Island",
-              img:"Images/Map/RocketRacing/Saison_Zero/Novice/Twin_Flame_Island.jpg"
+              img:"Images/Map/RocketRacing/Inferno_Island/Novice/Twin_Flame_Island.jpg"
             }
           ]
         },
@@ -482,7 +482,7 @@ const CH_ROCKET =
           [
             {
               v:"Basalt Burrow",
-              img:"Images/Map/RocketRacing/Saison_Zero/Expert/Basalt_Burrow.jpg"
+              img:"Images/Map/RocketRacing/Inferno_Island/Expert/Basalt_Burrow.jpg"
             }
           ]
         },
