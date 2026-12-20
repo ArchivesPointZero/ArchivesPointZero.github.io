@@ -9,11 +9,45 @@ const CH_ROCKET =
 [
   {
     id:"rr1",
-    n:"Novice Tracks",
+    n:"Saison zéro",
     dates:"À remplir",
     res:"Non remplit",
     s:
     [
+      {
+        btn:"1",
+        nom:"Saison 1",
+        th:"À remplir",
+        d:"À remplir",
+        cover:"Images/Modes/RR_Saison_Zero.jpg",
+        t:"Non remplit",
+        racing:
+        {
+          maps:
+          [
+            {
+              v:"À remplir 1",
+              img:""
+            },
+
+            {
+              v:"À remplir 2",
+              img:""
+            }
+          ]
+        },
+        speedrun:
+        {
+          maps:
+          [
+            {
+              v:"À remplir 3",
+              img:""
+            }
+          ]
+        }
+      },
+
       {
         btn:"Saison Zéro",
         nom:"Saison 1",
@@ -52,7 +86,7 @@ const CH_ROCKET =
 
   {
     id:"rr2",
-    n:"Advanced Tracks",
+    n:"Néon Rush",
     dates:"À remplir",
     res:"Non remplit",
     s:
@@ -95,7 +129,7 @@ const CH_ROCKET =
 
   {
     id:"rr3",
-    n:"Expert Tracks",
+    n:"Inferno Island",
     dates:"À remplir",
     res:"Non remplit",
     s:
