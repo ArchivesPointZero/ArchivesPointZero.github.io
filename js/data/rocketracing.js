@@ -9,13 +9,13 @@ const CH_ROCKET =
 [
   {
     id:"rr1",
-    n:"Saison zéro",
+    n:"Rocket Racing",
     dates:"À remplir",
     res:"Non remplit",
     s:
     [
       {
-        btn:"1",
+        btn:"Saison Zéro",
         nom:"Saison 1",
         th:"À remplir",
         d:"À remplir",
@@ -49,11 +49,11 @@ const CH_ROCKET =
       },
 
       {
-        btn:"Saison Zéro",
+        btn:"Neon Rush",
         nom:"Saison 1",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Modes/RR_Saison_Zero.jpg",
+        cover:"Images/Modes/RR_Neon_Rush.jpg",
         t:"Non remplit",
         racing:
         {
@@ -80,23 +80,14 @@ const CH_ROCKET =
             }
           ]
         }
-      }
-    ]
-  },
+      },
 
-  {
-    id:"rr2",
-    n:"Néon Rush",
-    dates:"À remplir",
-    res:"Non remplit",
-    s:
-    [
       {
-        btn:"Saison Zéro",
+        btn:"Inferno Island",
         nom:"Saison 1",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Modes/RR_Saison_Zero.jpg",
+        cover:"Images/Modes/RR_Inferno_Island.jpg",
         t:"Non remplit",
         racing:
         {
@@ -123,50 +114,7 @@ const CH_ROCKET =
             }
           ]
         }
-      }
-    ]
-  },
-
-  {
-    id:"rr3",
-    n:"Inferno Island",
-    dates:"À remplir",
-    res:"Non remplit",
-    s:
-    [
-      {
-        btn:"Saison Zéro",
-        nom:"Saison 1",
-        th:"À remplir",
-        d:"À remplir",
-        cover:"Images/Modes/RR_Saison_Zero.jpg",
-        t:"Non remplit",
-        racing:
-        {
-          maps:
-          [
-            {
-              v:"À remplir 1",
-              img:""
-            },
-
-            {
-              v:"À remplir 2",
-              img:""
-            }
-          ]
-        },
-        speedrun:
-        {
-          maps:
-          [
-            {
-              v:"À remplir 3",
-              img:""
-            }
-          ]
-        }
-      }
+      },
     ]
   }
 ];
