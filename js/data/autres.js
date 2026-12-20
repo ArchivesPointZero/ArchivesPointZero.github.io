@@ -25,6 +25,22 @@ const CH_AUTRES =
             img:"Images/Map/Autres/Papaya.webp"
           }
         ]
+      },
+
+      {
+        btn:"Imposteur",
+        nom:"Imposteur",
+        th:"À remplir",
+        d:"À remplir",
+        cover:"Images/Map/CoverArt/Impostors.jpg",
+        t:"Non remplit",
+        maps:
+        [
+          {
+            v:"Version 1",
+            img:"Images/Map/Autres/Impostors.webp"
+          }
+        ]
       }
     ]
   }
