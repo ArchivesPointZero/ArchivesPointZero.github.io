@@ -16,7 +16,7 @@ const CH_ROCKET =
     [
       {
         btn:"Novice Tracks",
-        nom:"Novice Tracks",
+        nom:"Saison Zéro",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Modes/RR_Saison_Zero.jpg",
@@ -95,7 +95,7 @@ const CH_ROCKET =
 
       {
         btn:"Advanced Tracks",
-        nom:"Advanced Tracks",
+        nom:"Saison Zéro",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Modes/RR_Saison_Zero.jpg",
@@ -129,7 +129,7 @@ const CH_ROCKET =
 
       {
         btn:"Expert Tracks",
-        nom:"Expert Tracks",
+        nom:"Saison Zéro",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Modes/RR_Saison_Zero.jpg",
