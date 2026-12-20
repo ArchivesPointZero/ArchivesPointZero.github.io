@@ -199,13 +199,28 @@ const CH_ROCKET =
           maps:
           [
             {
-              v:"À remplir 1",
-              img:""
+              v:"Airborne 2",
+              img:"Images/Map/RocketRacing/Saison_Zero/Expert/Airborne_2.jpg"
             },
 
             {
-              v:"À remplir 2",
-              img:""
+              v:"Anarchy Arches 2",
+              img:"Images/Map/RocketRacing/Saison_Zero/Expert/Anarchy_Arches_2.jpg"
+            },
+
+            {
+              v:"Cliff Runner 2",
+              img:"Images/Map/RocketRacing/Saison_Zero/Expert/Cliff_Runner_2.jpg"
+            },
+
+            {
+              v:"Riviera",
+              img:"Images/Map/RocketRacing/Saison_Zero/Expert/Riviera.jpg"
+            },
+
+            {
+              v:"Sidewinder",
+              img:"Images/Map/RocketRacing/Saison_Zero/Expert/Sidewinder.jpg"
             }
           ]
         },
@@ -219,7 +234,7 @@ const CH_ROCKET =
             }
           ]
         }
-      },
+      }
     ]
   }
 ];
