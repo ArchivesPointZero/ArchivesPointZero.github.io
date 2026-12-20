@@ -121,7 +121,7 @@ const CH_ROCKET =
 
             {
               v:"Day Drifting 2",
-              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/Day_Drifting_2.jpg"
+              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/Day_Drifting_2.webp"
             },
 
             {
@@ -131,17 +131,17 @@ const CH_ROCKET =
 
             {
               v:"Festive Falls 2",
-              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/Festive_Falls_2.jpg"
+              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/Festive_Falls_2.webp"
             },
 
             {
               v:"K2 Raceway Deux",
-              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/K2_Raceway_Deux.jpg"
+              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/K2_Raceway_Deux.webp"
             },
 
             {
               v:"Lazy Lake 2",
-              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/Lazy_Lake_2.jpg"
+              img:"Images/Map/RocketRacing/Saison_Zero/Advanced/Lazy_Lake_2.webp"
             },
 
             {
