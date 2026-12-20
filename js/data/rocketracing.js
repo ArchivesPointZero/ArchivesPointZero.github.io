@@ -16,7 +16,7 @@ const CH_ROCKET =
     [
       {
         btn:"Saison Zéro",
-        nom:"Saison 1",
+        nom:"Novice Tracks",
         th:"À remplir",
         d:"À remplir",
         cover:"Images/Modes/RR_Saison_Zero.jpg",
