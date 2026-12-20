@@ -9,13 +9,13 @@ const CH_ROCKET =
 [
   {
     id:"rr1",
-    n:"Rocket Racing",
+    n:"Rocket Racing : Saison Zéro",
     dates:"À remplir",
     res:"Non remplit",
     s:
     [
       {
-        btn:"Saison Zéro",
+        btn:"Novice Tracks",
         nom:"Novice Tracks",
         th:"À remplir",
         d:"À remplir",
@@ -94,11 +94,11 @@ const CH_ROCKET =
       },
 
       {
-        btn:"Neon Rush",
-        nom:"Saison 1",
+        btn:"Advanced Tracks",
+        nom:"Advanced Tracks",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Modes/RR_Neon_Rush.jpg",
+        cover:"Images/Modes/RR_Saison_Zero.jpg",
         t:"Non remplit",
         racing:
         {
@@ -128,11 +128,11 @@ const CH_ROCKET =
       },
 
       {
-        btn:"Inferno Island",
-        nom:"Saison 1",
+        btn:"Expert Tracks",
+        nom:"Expert Tracks",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Modes/RR_Inferno_Island.jpg",
+        cover:"Images/Modes/RR_Saison_Zero.jpg",
         t:"Non remplit",
         racing:
         {
