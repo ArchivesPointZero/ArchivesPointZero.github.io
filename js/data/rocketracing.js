@@ -19,7 +19,7 @@ const CH_ROCKET =
         nom:"Saison 1",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Modes/RR_Saison_Zero.jpg",
+        cover:"Images/Modes/RR_Saison_Zero.jpg",
         t:"Non remplit",
         racing:
         {
@@ -48,7 +48,7 @@ const CH_ROCKET =
         nom:"Saison 2",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Modes/RR_Neon_Rush.jpg",
+        cover:"Images/Modes/RR_Neon_Rush.jpg",
         t:"Non remplit",
         racing:
         {
@@ -77,7 +77,7 @@ const CH_ROCKET =
         nom:"Saison 3",
         th:"À remplir",
         d:"À remplir",
-        cover:"Images/Map/Modes/RR_Inferno_Island.jpg",
+        cover:"Images/Modes/RR_Inferno_Island.jpg",
         t:"Non remplit",
         racing:
         {
