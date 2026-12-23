@@ -7,7 +7,7 @@ const VILLES=
 [
    {
       n:"Anarchy Acres",
-      img:"Images/Villes/CH1S1/AnarchyAcres.webp",
+      img:"Images/Villes/CH1/AnarchyAcres.webp",
       resume:"Non remplit",
       histoire:
       [
