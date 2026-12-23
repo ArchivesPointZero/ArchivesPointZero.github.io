@@ -1900,7 +1900,7 @@ const CH =
             v:"44.10",
             evenement:true
           }
-        ]
+        ],
         new:true,
         histoire:
         [
