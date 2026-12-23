@@ -3,14 +3,252 @@
    Champs :  n (nom, obligatoire), img (image), resume, histoire, creation (une date ou une liste de dates), fin (idem), imgs (galerie), new:true (badge « News »).
    Pour l'afficher dans une saison, ajoute dans la saison (js/data/chapitres.js, og.js…) :  villes:["Barrier Bay","Autre ville"]
    Le nom doit être le même que n:"…" ci-dessous (majuscules et accents sans importance). */
-const VILLES=[
-  {
-    n:"Barrier Bay",
-    img:"Images/Villes/BarrierBay.webp",
-    resume:"Non remplit",
-    histoire:["Non remplit"],
-    creation:["Chapitre 8 - Saison 1 - 5 déc. 2026"],   /* plusieurs dates : ["1re date","2e date",…] */
-    fin:["Non remplit"],
-    new:true
-  }
+const VILLES=
+[
+   {
+      n:"Anarchy Acres",
+      img:"Images/Villes/CH1S1/AnarchyAcres.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:true
+   },
+
+   {
+      n:"Dusty Depot",
+      img:"Images/Villes/CH1/DustyDepot.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:true
+   },
+
+   {
+      n:"Fatal Field",
+      img:"Images/Villes/CH1/FatalField.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:true
+   },
+
+   {
+      n:"Flush Factory",
+      img:"Images/Villes/CH1/FlushFactory.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:true
+   },
+
+   {
+      n:"Greasy Grove",
+      img:"Images/Villes/CH1/GreasyGrove.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:true
+   },
+
+   {
+      n:"Lonely Lodge",
+      img:"Images/Villes/CH1/LonelyLodge.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:true
+   },
+
+   {
+      n:"Loot Lake",
+      img:"Images/Villes/CH1/LootLake.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:true
+   },
+
+   {
+      n:"Moisty Mire",
+      img:"Images/Villes/CH1/MoistyMire.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:true
+   },
+
+   {
+      n:"Pleasant Park",
+      img:"Images/Villes/CH1/PleasantPark.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:true
+   },
+
+   {
+      n:"Retail Row",
+      img:"Images/Villes/CH1/RetailRow.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:true
+   },
+
+   {
+      n:"Salty Springs",
+      img:"Images/Villes/CH1/SaltySprings.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:true
+   },
+
+   {
+      n:"Tomato Town",
+      img:"Images/Villes/CH1/TomatoTown.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:true
+   },
+
+   {
+      n:"Wailing Woods",
+      img:"Images/Villes/CH1/WailingWoods.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:true
+   }
 ];
