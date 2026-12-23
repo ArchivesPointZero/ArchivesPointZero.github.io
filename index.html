@@ -263,13 +263,13 @@
         </section>
         <section class="view" id="v-personnages" hidden>
           <span class="mono kicker">
-            Archives · Personnages et équipes
+            Archives · Personnages, équipes et villes
           </span>
           <h2 class="title">
             Explorer les personnages et les équipes
           </h2>
           <p class="lead">
-            Sélectionnez un personnage pour consulter sa fiche, ou choisissez une équipe pour ouvrir sa page.
+            Sélectionnez un personnage, une équipe ou une ville pour consulter sa fiche, ou parcourez Tout pour voir l'ensemble mélangé.
           </p>
           <div class="selector-tabs" role="group" aria-label="Choisir une catégorie">
             <button id="showCharacters" aria-pressed="true">
@@ -277,6 +277,12 @@
             </button>
             <button id="showTeams" aria-pressed="false">
               Équipes
+            </button>
+            <button id="showCities" aria-pressed="false">
+              Villes
+            </button>
+            <button id="showAll" aria-pressed="false">
+              Tout
             </button>
           </div>
           <div id="characterCatalog">
@@ -291,7 +297,26 @@
             </div>
           </div>
           <div id="teamCatalog" hidden>
+            <div class="tools">
+              <input id="teamq" type="search" placeholder="Rechercher une équipe" aria-label="Rechercher une équipe">
+            </div>
             <div class="grid" id="teams">
+
+            </div>
+          </div>
+          <div id="cityCatalog" hidden>
+            <div class="tools">
+              <input id="cityq" type="search" placeholder="Rechercher une ville" aria-label="Rechercher une ville">
+            </div>
+            <div class="grid" id="cities">
+
+            </div>
+          </div>
+          <div id="allCatalog" hidden>
+            <div class="tools">
+              <input id="allq" type="search" placeholder="Rechercher un personnage, une équipe ou une ville" aria-label="Rechercher dans tout">
+            </div>
+            <div class="grid" id="allGrid">
 
             </div>
           </div>
@@ -462,6 +487,7 @@
     <script src="js/data/equipes.js">
 
     </script>
+    <script src="js/data/villes.js"></script>
     <script src="js/data/evenements.js">
 
     </script>
