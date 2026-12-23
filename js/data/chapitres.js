@@ -1892,6 +1892,7 @@ const CH =
         d:"5 déc. 2026 – 3 mars 2027",
         cover:"Images/Map/CoverArt/CH8S1.jpg",
         carte:"",
+        villes:["Barrier Bay"],
         new:true,
         histoire:
         [
