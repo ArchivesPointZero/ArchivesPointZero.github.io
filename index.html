@@ -272,7 +272,10 @@
             Sélectionnez un personnage, une équipe ou une ville pour consulter sa fiche, ou parcourez Tout pour voir l'ensemble mélangé.
           </p>
           <div class="selector-tabs" role="group" aria-label="Choisir une catégorie">
-            <button id="showCharacters" aria-pressed="true">
+            <button id="showAll" aria-pressed="true">
+              Tout
+            </button>
+            <button id="showCharacters" aria-pressed="false">
               Personnages
             </button>
             <button id="showTeams" aria-pressed="false">
@@ -281,11 +284,8 @@
             <button id="showCities" aria-pressed="false">
               Villes
             </button>
-            <button id="showAll" aria-pressed="false">
-              Tout
-            </button>
           </div>
-          <div id="characterCatalog">
+          <div id="characterCatalog" hidden>
             <div class="tools">
               <input id="charq" type="search" placeholder="Rechercher un personnage" aria-label="Rechercher un personnage">
               <div class="chips" id="charf" role="group" aria-label="Filtrer par camp">
@@ -312,7 +312,7 @@
 
             </div>
           </div>
-          <div id="allCatalog" hidden>
+          <div id="allCatalog">
             <div class="tools">
               <input id="allq" type="search" placeholder="Rechercher un personnage, une équipe ou une ville" aria-label="Rechercher dans tout">
             </div>
