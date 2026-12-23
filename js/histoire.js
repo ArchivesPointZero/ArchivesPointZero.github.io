@@ -36,16 +36,28 @@ const COVER_DIRS={og:"OG",reload:"Reload",blitz:"Blitz",autres:"Autres",frenesie
 const coverOf=(s,ci,si)=>s.cover||(COVER_DIRS[mode]?`Images/Cover/${COVER_DIRS[mode]}/${LISTE.length>1?"C"+(ci+1)+"/":""}S${si+1}.webp`:"");
 $("#modeContent .story").insertAdjacentHTML("beforebegin",`<div id="brGallery" hidden></div><div id="rrChoice" hidden></div><button type="button" class="btn br-back" id="brBack" hidden>← Retour aux saisons</button>`);
 /* Villes d'une saison : saison.villes:["Nom 1","Nom 2"] → images cliquables (comme les membres d'une équipe) qui ouvrent la fiche dans Personnages > Villes.
-   Une ville sans fiche dans VILLES s'affiche sans bouton. Pour forcer une image : villes:[{n:"Nom",img:"chemin.webp"}] */
+   Une ville sans fiche dans VILLES s'affiche sans bouton. Forme complète :
+     villes:[ "Nom simple", {n:"Nom", v:"44.10", evenement:true, img:"chemin.webp"} ]
+   - v : version de la carte (le même texte que v:"…" dans maps) à laquelle la ville a été ajoutée.
+         Elle n'apparaît que quand on regarde cette version de la carte ou une version plus récente, avec l'étiquette « Ajouté à la version … ».
+   - evenement:true : ajoute l'étiquette « Événementielle ».
+   - img : image à forcer (sinon celle de la fiche de la ville). */
 const vkey=n=>String(n).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/^(le |la |l'|les )/,"").trim();
-function villesHtml(s){
+function villesHtml(s,maps,cur){
   const l=s.villes;if(!Array.isArray(l)||!l.length)return"";
   const V=typeof VILLES!=="undefined"?VILLES:[];
-  return `<section class="br-villes"><h5 class="br-story-head">Villes</h5><div class="members city-members">${l.map(v=>{
-    v=typeof v==="string"?{n:v}:v;
+  const rows=l.map(v=>typeof v==="string"?{n:v}:v).filter(v=>{
+    if(!v.v)return true;
+    const at=maps.findIndex(m=>String(m.v).trim()===String(v.v).trim());
+    if(at<0){console.warn("Version introuvable pour la ville",v.n,":",v.v);return true}
+    return cur>=at;
+  });
+  if(!rows.length)return"";
+  return `<section class="br-villes"><h5 class="br-story-head">Villes</h5><div class="members city-members">${rows.map(v=>{
     const i=V.findIndex(x=>vkey(x.n)===vkey(v.n)),f=V[i],img=v.img||(f&&f.img);
     const pic=`<span class="member-letter" aria-hidden="true">${vkey(v.n).charAt(0).toUpperCase()}</span>${img?`<img src="${img}" alt="" loading="lazy">`:""}`;
-    return `<div class="member">${f?`<button type="button" class="member-img member-link" data-ville="${i}" aria-label="Voir la fiche de ${f.n}">${pic}<span class="member-cta" aria-hidden="true">Voir la fiche →</span></button>`:`<span class="member-img">${pic}</span>`}<b>${f?f.n:v.n}</b></div>`;
+    const tags=(v.evenement?`<span class="city-tag event">Événementielle</span>`:"")+(v.v?`<span class="city-tag">Ajouté à la version ${v.v}</span>`:"");
+    return `<div class="member">${f?`<button type="button" class="member-img member-link" data-ville="${i}" aria-label="Voir la fiche de ${f.n}">${pic}<span class="member-cta" aria-hidden="true">Voir la fiche →</span></button>`:`<span class="member-img">${pic}</span>`}<b>${f?f.n:v.n}</b>${tags?`<span class="city-tags">${tags}</span>`:""}</div>`;
   }).join("")}</div></section>`;
 }
 function renderBR(){
@@ -73,7 +85,7 @@ function renderBR(){
     ${m?`<div><dt>${mode==="rocket"?"Map":"Version"}</dt><dd>${m.v} ${newTag(m)}</dd></div>`:""}
     <div><dt>Dates</dt><dd>${s.d}</dd></div>
   </dl></div>
-  ${villesHtml(s)}
+  ${villesHtml(s,maps,curM)}
   <section class="br-story story-body"><h5 class="br-story-head">Histoire</h5>${story((mode==="rocket"&&m&&m.t)||s.histoire||s.t)}
   ${s.e?`<div class="evt"><b>Événement</b>${s.e}${evIdx(s)>=0?`<button type="button" class="evt-link" data-goto-event="${evIdx(s)}">Voir la fiche de l'événement →</button>`:""}</div>`:""}</section>
   <div class="pn"><button id="prev" ${curS===0&&curC===0?"disabled":""}>← Saison précédente</button><button id="next" ${curS===c.s.length-1&&curC===LISTE.length-1?"disabled":""}>Saison suivante →</button></div>`;
