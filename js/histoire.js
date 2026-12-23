@@ -35,6 +35,19 @@ let brPage=false;
 const COVER_DIRS={og:"OG",reload:"Reload",blitz:"Blitz",autres:"Autres",frenesie:"Frenesie",sauvez:"SauvezLeMonde",lego:"LegoOdyssee",festival:"Festival",rocket:"RocketRacing"};
 const coverOf=(s,ci,si)=>s.cover||(COVER_DIRS[mode]?`Images/Cover/${COVER_DIRS[mode]}/${LISTE.length>1?"C"+(ci+1)+"/":""}S${si+1}.webp`:"");
 $("#modeContent .story").insertAdjacentHTML("beforebegin",`<div id="brGallery" hidden></div><div id="rrChoice" hidden></div><button type="button" class="btn br-back" id="brBack" hidden>← Retour aux saisons</button>`);
+/* Villes d'une saison : saison.villes:["Nom 1","Nom 2"] → images cliquables (comme les membres d'une équipe) qui ouvrent la fiche dans Personnages > Villes.
+   Une ville sans fiche dans VILLES s'affiche sans bouton. Pour forcer une image : villes:[{n:"Nom",img:"chemin.webp"}] */
+const vkey=n=>String(n).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/^(le |la |l'|les )/,"").trim();
+function villesHtml(s){
+  const l=s.villes;if(!Array.isArray(l)||!l.length)return"";
+  const V=typeof VILLES!=="undefined"?VILLES:[];
+  return `<section class="br-villes"><h5 class="br-story-head">Villes</h5><div class="members city-members">${l.map(v=>{
+    v=typeof v==="string"?{n:v}:v;
+    const i=V.findIndex(x=>vkey(x.n)===vkey(v.n)),f=V[i],img=v.img||(f&&f.img);
+    const pic=`<span class="member-letter" aria-hidden="true">${vkey(v.n).charAt(0).toUpperCase()}</span>${img?`<img src="${img}" alt="" loading="lazy">`:""}`;
+    return `<div class="member">${f?`<button type="button" class="member-img member-link" data-ville="${i}" aria-label="Voir la fiche de ${f.n}">${pic}<span class="member-cta" aria-hidden="true">Voir la fiche →</span></button>`:`<span class="member-img">${pic}</span>`}<b>${f?f.n:v.n}</b></div>`;
+  }).join("")}</div></section>`;
+}
 function renderBR(){
   if(!brPage){
     $("#detail").innerHTML="";
@@ -60,6 +73,7 @@ function renderBR(){
     ${m?`<div><dt>${mode==="rocket"?"Map":"Version"}</dt><dd>${m.v} ${newTag(m)}</dd></div>`:""}
     <div><dt>Dates</dt><dd>${s.d}</dd></div>
   </dl></div>
+  ${villesHtml(s)}
   <section class="br-story story-body"><h5 class="br-story-head">Histoire</h5>${story((mode==="rocket"&&m&&m.t)||s.histoire||s.t)}
   ${s.e?`<div class="evt"><b>Événement</b>${s.e}${evIdx(s)>=0?`<button type="button" class="evt-link" data-goto-event="${evIdx(s)}">Voir la fiche de l'événement →</button>`:""}</div>`:""}</section>
   <div class="pn"><button id="prev" ${curS===0&&curC===0?"disabled":""}>← Saison précédente</button><button id="next" ${curS===c.s.length-1&&curC===LISTE.length-1?"disabled":""}>Saison suivante →</button></div>`;
@@ -128,11 +142,13 @@ $("#chaps").addEventListener("click",e=>{const b=e.target.closest("button");if(!
 $("#seasons").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;curS=+b.dataset.i;renderStory()});
 /* image introuvable : on affiche l'emplacement « à ajouter » */
 $("#detail").addEventListener("error",e=>{
-  const im=e.target;if(!(im instanceof HTMLImageElement)||!im.closest(".season-figure"))return;
+  const im=e.target;if(im instanceof HTMLImageElement&&im.closest(".member-img")){im.remove();return}   /* image de ville introuvable : la lettre reste */
+  if(!(im instanceof HTMLImageElement)||!im.closest(".season-figure"))return;
   const d=document.createElement("div");d.className="map-empty";d.innerHTML="<b>Image à ajouter</b><span></span>";
   d.querySelector("span").textContent=im.getAttribute("src");im.replaceWith(d);
 },true);
 $("#detail").addEventListener("click",e=>{
+  const vb=e.target.closest("[data-ville]");if(vb){openProfile("city",+vb.dataset.ville,{kind:"history"});location.hash="personnages";window.scrollTo(0,0);return}
   const go=e.target.closest("[data-goto-event]");if(go){openEventProfile(+go.dataset.gotoEvent);location.hash="evenements";return}
   const mb=e.target.closest("[data-map]");if(mb){curM=+mb.dataset.map;mapOpen=false;renderStory();$("#mapBtn")?.focus();return}
   if(e.target.closest("#mapBtn")){mapOpen=!mapOpen;renderStory();$("#mapBtn")?.focus();return}
