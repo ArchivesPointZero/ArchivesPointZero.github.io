@@ -45,24 +45,43 @@ function membersHtml(t,ti){
     return `<div class="member">${p?`<button type="button" class="member-img member-link" data-member="${i}" data-from="${ti}" aria-label="Voir la fiche de ${p.n}">${pic}<span class="member-cta" aria-hidden="true">Voir la fiche →</span></button>`:`<span class="member-img">${pic}</span>`}<b>${p?p.n:m.n}</b></div>`;
   }).join("")}</div>`;
 }
+/* Catalogues de la page Personnages : personnages, équipes, villes, tout */
+const CATS={characters:"#characterCatalog",teams:"#teamCatalog",cities:"#cityCatalog",all:"#allCatalog"};
+const TABS={characters:"#showCharacters",teams:"#showTeams",cities:"#showCities",all:"#showAll"};
 let activeCatalog="characters";
+const CITIES=()=>typeof VILLES!=="undefined"?VILLES:[];
+const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+function showCatalog(k){
+  activeCatalog=k;
+  for(const c in CATS){$(CATS[c]).hidden=c!==k;$(TABS[c]).setAttribute("aria-pressed",String(c===k))}
+  $("#profilePage").hidden=true;
+}
+/* Où apparaît une ville : on cherche son nom dans le champ villes:[…] des saisons de tous les modes */
+function cityPlaces(v){
+  const k=key(v.n),out=[];
+  Object.values(MODES).forEach(L=>L.forEach(c=>c.s.forEach(s=>{
+    if((s.villes||[]).some(x=>key(typeof x==="string"?x:x.n)===k))out.push(`${c.n} · ${s.btn||s.nom}${s.btn&&s.nom&&s.btn!==s.nom?" : "+s.nom:""}`);
+  })));
+  return out;
+}
 function openProfile(kind,index,from){
-  const character=kind==="character";
-  const item=character?PERSOS[index]:TEAMS[index];
+  const character=kind==="character",city=kind==="city";
+  const item=character?PERSOS[index]:city?CITIES()[index]:TEAMS[index];
   if(!item)return;
-  $("#characterCatalog").hidden=true;
-  $("#teamCatalog").hidden=true;
+  Object.values(CATS).forEach(sel=>$(sel).hidden=true);
   $("#profilePage").hidden=false;
+  const fromTeam=from&&from.kind==="team",fromHist=from&&from.kind==="history";
+  const places=city?cityPlaces(item):[];
   $("#profilePage").innerHTML=`
     <div class="profile-actions">
-      <button type="button" class="back-btn primary" id="backToCatalog">${from?"← Retour à "+TEAMS[from.index].n:"← Retour à la liste"}</button>
-      <span class="mono">${character?"Fiche personnage":"Fiche équipe"}</span>
-      ${favBtn(character?"personnage":"equipe",item.n)}
+      <button type="button" class="back-btn primary" id="backToCatalog">${fromTeam?"← Retour à "+TEAMS[from.index].n:fromHist?"← Retour à l'histoire":"← Retour à la liste"}</button>
+      <span class="mono">${character?"Fiche personnage":city?"Fiche ville":"Fiche équipe"}</span>
+      ${city?"":favBtn(character?"personnage":"equipe",item.n)}
     </div>
     <div class="profile-sheet">
       <div class="profile-head">
-        <div class="profile-image">${item.img?`<img src="${item.img}" alt="${item.n}">`:`EMPLACEMENT IMAGE<br>${character?"DU PERSONNAGE":"OU LOGO"}`}</div>
-        <div><span class="mono kicker">${character?"Personnage":"Équipe"}</span><h3>${item.n}</h3><p class="profile-placeholder">${item.resume||blank}</p></div>
+        <div class="profile-image">${item.img?`<img src="${item.img}" alt="${item.n}">`:`EMPLACEMENT IMAGE<br>${character?"DU PERSONNAGE":city?"DE LA VILLE":"OU LOGO"}`}</div>
+        <div><span class="mono kicker">${character?"Personnage":city?"Ville":"Équipe"}</span><h3>${item.n}</h3><p class="profile-placeholder">${item.resume||blank}</p></div>
       </div>
       <div class="profile-fields">
         ${character?`
@@ -72,6 +91,12 @@ function openProfile(kind,index,from){
           <section class="profile-field wide story-body"><h4>Histoire</h4>${story(item.histoire)}</section>
           <section class="profile-field"><h4>Date d'apparition</h4><p>${blank}</p></section>
           <section class="profile-field"><h4>Date de disparition / mort</h4><p>${blank}</p></section>
+        `:city?`
+          <section class="profile-field"><h4>Nom de la ville</h4><p>${item.n}</p></section>
+          <section class="profile-field"><h4>Présente dans</h4>${places.length?places.map(x=>`<p>${x}</p>`).join(""):`<p>${blank}</p>`}</section>
+          <section class="profile-field wide story-body"><h4>Histoire</h4>${story(item.histoire)}</section>
+          <section class="profile-field"><h4>Date de création / apparition</h4><p>${item.creation||blank}</p></section>
+          <section class="profile-field"><h4>Date de disparition</h4><p>${item.fin||blank}</p></section>
         `:`
           <section class="profile-field"><h4>Nom de l'équipe</h4><p>${item.n}</p></section>
           <section class="profile-field"><h4>Faction / organisation</h4><p>${item.faction||blank}</p></section>
@@ -85,10 +110,9 @@ function openProfile(kind,index,from){
       </div>
     </div>`;
   $("#backToCatalog").addEventListener("click",()=>{
-    if(from){openProfile(from.kind,from.index);return}
-    $("#profilePage").hidden=true;
-    if(activeCatalog==="characters")$("#characterCatalog").hidden=false;
-    else $("#teamCatalog").hidden=false;
+    if(fromTeam){openProfile(from.kind,from.index);return}
+    showCatalog(activeCatalog);
+    if(fromHist){location.hash="histoire";window.scrollTo(0,0)}
   });
 }
 $("#profilePage").addEventListener("click",e=>{
@@ -107,23 +131,45 @@ $("#chars").addEventListener("click",e=>{
   const b=e.target.closest("[data-person]");
   if(b)openProfile("character",Number(b.dataset.person));
 });
+
+/* cartes de la page Personnages */
+const cardTeam=(t,i,label)=>`<button type="button" class="char selectable" data-team="${i}">${badge(t)}<h3>${t.n}</h3><span class="mono">${label||"Équipe Fortnite"}</span><p>Ouvrir la fiche →</p>${favMark("equipe",t.n)}</button>`;
+const cardCity=(v,i,label)=>`<button type="button" class="char selectable" data-city="${i}">${badge(v)}<h3>${v.n}</h3><span class="mono">${label||"Ville Fortnite"}</span><p>Ouvrir la fiche →</p>${newTag(v)}</button>`;
+const cardPerson=(p,i,label)=>`<button type="button" class="char selectable ${p.c}" data-person="${i}">${badge(p)}<h3>${p.n}</h3><span class="mono">${label||p.r}</span><p>Ouvrir la fiche →</p>${newTag(p)}${favMark("personnage",p.n)}</button>`;
+const emptyMsg=t=>`<p class="empty">${t}</p>`;
+
 function renderTeams(){
-  $("#teams").innerHTML=TEAMS.map((t,i)=>`<button type="button" class="char selectable" data-team="${i}">${badge(t)}<h3>${t.n}</h3><span class="mono">Équipe Fortnite</span><p>Ouvrir la fiche →</p>${favMark("equipe",t.n)}</button>`).join("");
+  const q=norm($("#teamq").value.trim());
+  const l=TEAMS.map((t,i)=>[t,i]).filter(([t])=>norm(t.n).includes(q));
+  $("#teams").innerHTML=l.length?l.map(([t,i])=>cardTeam(t,i)).join(""):emptyMsg("Aucune équipe ne correspond.");
+  renderAll();   /* renderTeams est aussi appelée par favoris.js : on rafraîchit la zone « Tout » avec */
 }
-renderTeams();
-$("#teams").addEventListener("click",e=>{
-  const b=e.target.closest("[data-team]");
-  if(b)openProfile("team",Number(b.dataset.team));
-});
-$("#showCharacters").addEventListener("click",()=>{
-  activeCatalog="characters";
-  $("#showCharacters").setAttribute("aria-pressed","true");
-  $("#showTeams").setAttribute("aria-pressed","false");
-  $("#teamCatalog").hidden=true;$("#characterCatalog").hidden=false;$("#profilePage").hidden=true;
-});
-$("#showTeams").addEventListener("click",()=>{
-  activeCatalog="teams";
-  $("#showCharacters").setAttribute("aria-pressed","false");
-  $("#showTeams").setAttribute("aria-pressed","true");
-  $("#characterCatalog").hidden=true;$("#teamCatalog").hidden=false;$("#profilePage").hidden=true;
-});
+function renderCities(){
+  const q=norm($("#cityq").value.trim());
+  const l=CITIES().map((v,i)=>[v,i]).filter(([v])=>norm(v.n).includes(q));
+  $("#cities").innerHTML=l.length?l.map(([v,i])=>cardCity(v,i)).join(""):emptyMsg("Aucune ville ne correspond.");
+}
+/* Tout : personnages, équipes et villes mélangés, sans catégorie, en ordre alphabétique */
+function renderAll(){
+  const q=norm($("#allq").value.trim());
+  const items=[
+    ...PERSOS.map((p,i)=>({n:p.n,html:cardPerson(p,i,"Personnage")})),
+    ...TEAMS.map((t,i)=>({n:t.n,html:cardTeam(t,i,"Équipe")})),
+    ...CITIES().map((v,i)=>({n:v.n,html:cardCity(v,i,"Ville")}))
+  ].filter(x=>norm(x.n).includes(q)).sort((a,b)=>norm(a.n).localeCompare(norm(b.n),"fr"));
+  $("#allGrid").innerHTML=items.length?items.map(x=>x.html).join(""):emptyMsg("Aucun résultat.");
+}
+renderTeams();renderCities();
+$("#teamq").addEventListener("input",renderTeams);
+$("#cityq").addEventListener("input",renderCities);
+$("#allq").addEventListener("input",renderAll);
+const openFrom=e=>{
+  const t=e.target.closest("[data-team]"),c=e.target.closest("[data-city]"),p=e.target.closest("[data-person]");
+  if(t)openProfile("team",Number(t.dataset.team));
+  else if(c)openProfile("city",Number(c.dataset.city));
+  else if(p)openProfile("character",Number(p.dataset.person));
+};
+$("#teams").addEventListener("click",openFrom);
+$("#cities").addEventListener("click",openFrom);
+$("#allGrid").addEventListener("click",openFrom);
+Object.keys(TABS).forEach(k=>$(TABS[k]).addEventListener("click",()=>showCatalog(k)));
