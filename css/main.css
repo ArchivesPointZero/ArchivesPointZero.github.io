@@ -379,3 +379,6 @@ nav a[aria-current="page"],.btn.primary,.now .pill,.tag.gold,.seasons button[ari
 .city-members{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))}
 .city-members .member-img{aspect-ratio:16/10;position:relative}
 .city-members .member-img img{position:absolute;inset:0;object-position:center}
+.city-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
+.city-tag{padding:2px 8px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);color:var(--muted);font-family:var(--f-mono);font-size:.62rem;letter-spacing:.04em;line-height:1.5}
+.city-tag.event{background:var(--grad);border-color:transparent;color:var(--on-accent);font-weight:700}
