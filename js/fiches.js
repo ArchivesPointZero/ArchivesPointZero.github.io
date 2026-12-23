@@ -95,8 +95,8 @@ function openProfile(kind,index,from){
           <section class="profile-field"><h4>Nom de la ville</h4><p>${item.n}</p></section>
           <section class="profile-field"><h4>Présente dans</h4>${places.length?places.map(x=>`<p>${x}</p>`).join(""):`<p>${blank}</p>`}</section>
           <section class="profile-field wide story-body"><h4>Histoire</h4>${story(item.histoire)}</section>
-          <section class="profile-field"><h4>Date de création / apparition</h4><p>${item.creation||blank}</p></section>
-          <section class="profile-field"><h4>Date de disparition</h4><p>${item.fin||blank}</p></section>
+          <section class="profile-field"><h4>Date${[].concat(item.creation||[]).length>1?"s":""} d'apparition</h4>${paras(item.creation)}</section>
+          <section class="profile-field"><h4>Date${[].concat(item.fin||[]).length>1?"s":""} de disparition</h4>${paras(item.fin)}</section>
         `:`
           <section class="profile-field"><h4>Nom de l'équipe</h4><p>${item.n}</p></section>
           <section class="profile-field"><h4>Faction / organisation</h4><p>${item.faction||blank}</p></section>
@@ -173,3 +173,5 @@ $("#teams").addEventListener("click",openFrom);
 $("#cities").addEventListener("click",openFrom);
 $("#allGrid").addEventListener("click",openFrom);
 Object.keys(TABS).forEach(k=>$(TABS[k]).addEventListener("click",()=>showCatalog(k)));
+/* un clic sur « Personnages » dans le menu (ou sur un lien vers cette page) ramène toujours sur l'onglet Personnages */
+document.addEventListener("click",e=>{if(e.target.closest('a[href="#personnages"]'))showCatalog("characters")});
