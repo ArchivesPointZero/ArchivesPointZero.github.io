@@ -21,6 +21,35 @@ const CH =
         d:"25 oct. 2017 – 13 déc. 2017",
         cover:"Images/Map/CoverArt/CH1S1.webp",
         carte:"",
+        villes:
+        [
+          "Anarchy Acres",
+          {
+            n:"Dusty Depot",
+            v:"1.7",
+            evenement:false
+          },
+          "Fatal Field",
+          "Flush Factory",
+          "Greasy Grove",
+          "Lonely Lodge",
+          "Loot Lake",
+          "Moisty Mire",
+          "Pleasant Park",
+          "Retail Row",
+          {
+            n:"Salty Springs",
+            v:"1.7",
+            evenement:false
+          },
+          
+          {
+            n:"Tomato Town",
+            v:"1.7",
+            evenement:false
+          },
+          "Wailing Woods"
+        ],
         histoire:
         [
           "Non remplit"
