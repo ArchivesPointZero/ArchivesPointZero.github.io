@@ -48,7 +48,7 @@ function membersHtml(t,ti){
 /* Catalogues de la page Personnages : personnages, équipes, villes, tout */
 const CATS={characters:"#characterCatalog",teams:"#teamCatalog",cities:"#cityCatalog",all:"#allCatalog"};
 const TABS={characters:"#showCharacters",teams:"#showTeams",cities:"#showCities",all:"#showAll"};
-let activeCatalog="characters";
+let activeCatalog="all";   /* onglet affiché par défaut : Tout */
 const CITIES=()=>typeof VILLES!=="undefined"?VILLES:[];
 const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 function showCatalog(k){
@@ -173,5 +173,5 @@ $("#teams").addEventListener("click",openFrom);
 $("#cities").addEventListener("click",openFrom);
 $("#allGrid").addEventListener("click",openFrom);
 Object.keys(TABS).forEach(k=>$(TABS[k]).addEventListener("click",()=>showCatalog(k)));
-/* un clic sur « Personnages » dans le menu (ou sur un lien vers cette page) ramène toujours sur l'onglet Personnages */
-document.addEventListener("click",e=>{if(e.target.closest('a[href="#personnages"]'))showCatalog("characters")});
+/* un clic sur « Personnages » dans le menu (ou sur un lien vers cette page) ouvre toujours l'onglet par défaut (Tout) */
+document.addEventListener("click",e=>{if(e.target.closest('a[href="#personnages"]'))showCatalog("all")});
