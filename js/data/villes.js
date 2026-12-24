@@ -44,8 +44,8 @@ const VILLES=
    },
 
    {
-      n:"Fatal Field",
-      img:"Images/Villes/CH1/S1/FatalField.png",
+      n:"Fatal Fields",
+      img:"Images/Villes/CH1/S1/FatalFields.png",
       resume:"Non remplit",
       histoire:
       [
