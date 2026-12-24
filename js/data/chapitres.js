@@ -90,6 +90,50 @@ const CH =
         d:"14 déc. 2017 – 21 fév. 2018",
         cover:"Images/Map/CoverArt/CH1S2.webp",
         carte:"",
+        villes:
+        [
+          "Anarchy Acres",
+          "Dusty Depot",
+          "Fatal Fields",
+          "Flush Factory",
+          "Greasy Grove",
+          {
+            n:"Haunted Hills",
+            v:"2.2",
+            evenement:false
+          },
+
+          {
+            n:"Junk Junction",
+            v:"2.2",
+            evenement:false
+          },
+          "Lonely Lodge",
+          "Loot Lake",
+          "Moisty Mire",
+          "Pleasant Park",
+          "Retail Row",
+          "Salty Springs",
+          {
+            n:"Shifty Shafts",
+            v:"2.2",
+            evenement:false
+          },
+
+          {
+            n:"Snobby Shores",
+            v:"2.2",
+            evenement:false
+          },
+
+          {
+            n:"Tilted Towers",
+            v:"2.2",
+            evenement:false
+          },
+          "Tomato Town",
+          "Wailing Woods"
+        ],
         histoire:
         [
           "Non remplit"
