@@ -332,6 +332,37 @@ const CH =
         d:"12 juil. – 27 sept. 2018",
         cover:"Images/Map/CoverArt/CH1S5.jpg",
         carte:"",
+        villes:
+        [
+          "Dusty Divot",
+          "Fatal Fields",
+          "Flush Factory",
+          "Greasy Grove",
+          "Haunted Hills",
+          "Junk Junction",
+          "Lonely Lodge",
+          {
+            n:"Lazy Links",
+            v:"5.0",
+            evenement:false
+          },
+          "Loot Lake",
+          "Lucky Landing",
+          {
+            n:"Paradise Palms",
+            v:"5.0",
+            evenement:false
+          },
+          "Pleasant Park",
+          "Retail Row",
+          "Risky Reels",
+          "Salty Springs",
+          "Shifty Shafts",
+          "Snobby Shores",
+          "Tilted Towers",
+          "Tomato Town",
+          "Wailing Woods"
+        ],
         histoire:
         [
           "Non remplit"
