@@ -539,7 +539,10 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"5.3", 
+            disparue:true
+         }
       ],
       creation:
       [
