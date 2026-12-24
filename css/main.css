@@ -396,3 +396,4 @@ nav a{padding:7px 8px;font-size:.86rem}
 .evo figcaption{margin-top:6px;font-size:.78rem;color:var(--muted);text-align:center}
 .evo-gone{aspect-ratio:16/10;display:grid;place-items:center;border:1px dashed var(--line);border-radius:12px;background:var(--surface2);color:var(--muted);font-family:var(--f-mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase}
 .city-tag.change{border-color:var(--violet);color:var(--violet)}
+.city-tag.gone{border-color:#ff5c6c;color:#ff8a95}
