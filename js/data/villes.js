@@ -101,6 +101,44 @@ const VILLES=
    },
 
    {
+      n:"Haunted Hills",
+      img:"Images/Villes/CH1/S2/HauntedHills.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 2 - 14 déc. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
+      n:"Junk Junction",
+      img:"Images/Villes/CH1/S2/JunkJunction.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 2 - 14 déc. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
       n:"Lonely Lodge",
       img:"Images/Villes/CH1/S1/LonelyLodge.png",
       resume:"Non remplit",
@@ -206,6 +244,63 @@ const VILLES=
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
+      n:"Shifty Shafts",
+      img:"Images/Villes/CH1/S2/ShiftyShafts.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 2 - 14 déc. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
+      n:"Snobby Shores",
+      img:"Images/Villes/CH1/S2/SnobbyShores.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 2 - 14 déc. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
+      n:"Tilted Towers",
+      img:"Images/Villes/CH1/S2/TiltedTowers.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 2 - 14 déc. 2017"
       ],   /* plusieurs dates : ["1re date","2e date",…] */
       fin:
       [
