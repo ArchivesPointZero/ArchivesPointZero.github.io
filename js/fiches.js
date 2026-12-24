@@ -180,4 +180,8 @@ $("#cities").addEventListener("click",openFrom);
 $("#allGrid").addEventListener("click",openFrom);
 Object.keys(TABS).forEach(k=>$(TABS[k]).addEventListener("click",()=>showCatalog(k)));
 /* un clic sur « Personnages » dans le menu (ou sur un lien vers cette page) ouvre toujours l'onglet par défaut (Tout) */
-document.addEventListener("click",e=>{if(e.target.closest('a[href="#personnages"]'))showCatalog("all")});
+document.addEventListener("click",e=>{if(e.target.closest('a[href="#univers"],a[href="#personnages"]'))showCatalog("all")});
+/* L'adresse de la page est maintenant #univers. L'ancienne adresse #personnages (anciens liens, favoris.js…) reste acceptée et renvoie vers #univers. */
+if(typeof VIEWS!=="undefined"){const i=VIEWS.indexOf("personnages");if(i>=0)VIEWS[i]="univers"}
+const oldHash=e=>{if(location.hash==="#personnages"){if(e)e.stopImmediatePropagation();location.replace(location.pathname+location.search+"#univers")}};
+oldHash();window.addEventListener("hashchange",oldHash,true);
