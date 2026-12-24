@@ -41,20 +41,36 @@ $("#modeContent .story").insertAdjacentHTML("beforebegin",`<div id="brGallery" h
    - v : version de la carte (le même texte que v:"…" dans maps) à laquelle la ville a été ajoutée.
          Elle n'apparaît que quand on regarde cette version de la carte ou une version plus récente, avec l'étiquette « Ajouté à la version … ».
    - evenement:true : ajoute l'étiquette « Événementielle ».
-   - img : image à forcer (sinon celle de la fiche de la ville). */
+   - img : image à forcer (sinon on prend celle de la fiche de la ville, voir ci-dessous).
+   Image qui évolue : dans la fiche de la ville (js/data/villes.js), evolution:[{v:"44.00",img:"…"},{v:"44.20",img:"…"},{v:"44.40",disparue:true}].
+   La saison affiche l'image de la dernière entrée dont la version est atteinte par la version de carte regardée (toutes saisons confondues).
+   Une entrée disparue:true fait disparaître la ville à partir de cette version ; une entrée suivante avec une image la fait revenir. */
 const vkey=n=>String(n).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/^(le |la |l'|les )/,"").trim();
+/* toutes les versions de carte du mode, dans l'ordre : sert à savoir si une version est avant ou après une autre */
+const versionList=()=>LISTE.flatMap(c=>c.s.flatMap(s=>mapsOf(s).map(m=>String(m.v).trim())));
+function cityLook(f,vs,g){   /* image et présence d'une ville à la position g de la liste des versions */
+  let img=f.img,gone=false;
+  (f.evolution||[]).map(e=>({e,p:vs.indexOf(String(e.v).trim())})).filter(x=>{if(x.p<0)console.warn("Version introuvable dans l'évolution de",f.n,":",x.e.v);return x.p>=0}).sort((a,b)=>a.p-b.p).forEach(({e,p})=>{
+    if(p>g)return;
+    gone=!!e.disparue;if(!gone&&e.img)img=e.img;
+  });
+  return {img,gone};
+}
 function villesHtml(s,maps,cur){
   const l=s.villes;if(!Array.isArray(l)||!l.length)return"";
   const V=typeof VILLES!=="undefined"?VILLES:[];
+  const vs=versionList(),g=vs.indexOf(String(maps[cur]&&maps[cur].v).trim());
   const rows=l.map(v=>typeof v==="string"?{n:v}:v).filter(v=>{
     if(!v.v)return true;
     const at=maps.findIndex(m=>String(m.v).trim()===String(v.v).trim());
     if(at<0){console.warn("Version introuvable pour la ville",v.n,":",v.v);return true}
     return cur>=at;
-  });
+  }).map(v=>{
+    const i=V.findIndex(x=>vkey(x.n)===vkey(v.n)),f=V[i],look=f&&g>=0?cityLook(f,vs,g):{img:f&&f.img,gone:false};
+    return {v,i,f,img:v.img||look.img,gone:look.gone};
+  }).filter(r=>!r.gone);
   if(!rows.length)return"";
-  return `<section class="br-villes"><h5 class="br-story-head">Villes</h5><div class="members city-members">${rows.map(v=>{
-    const i=V.findIndex(x=>vkey(x.n)===vkey(v.n)),f=V[i],img=v.img||(f&&f.img);
+  return `<section class="br-villes"><h5 class="br-story-head">Villes</h5><div class="members city-members">${rows.map(({v,i,f,img})=>{
     const pic=`<span class="member-letter" aria-hidden="true">${vkey(v.n).charAt(0).toUpperCase()}</span>${img?`<img src="${img}" alt="" loading="lazy">`:""}`;
     const tags=(v.evenement?`<span class="city-tag event">Événementielle</span>`:"")+(v.v?`<span class="city-tag">Ajouté à la version ${v.v}</span>`:"");
     return `<div class="member">${f?`<button type="button" class="member-img member-link" data-ville="${i}" aria-label="Voir la fiche de ${f.n}">${pic}<span class="member-cta" aria-hidden="true">Voir la fiche →</span></button>`:`<span class="member-img">${pic}</span>`}<b>${f?f.n:v.n}</b>${tags?`<span class="city-tags">${tags}</span>`:""}</div>`;
