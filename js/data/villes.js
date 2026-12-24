@@ -30,7 +30,11 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"5.0", 
+            disparue:true,
+            img:"Images/Villes/CH1/S1/AnarchyAcres.png"
+         }
       ],
       creation:
       [
@@ -541,7 +545,8 @@ const VILLES=
       [
          {
             v:"5.30", 
-            disparue:true
+            disparue:true,
+            img:"Images/Villes/CH1/S1/TomatoTown.png"
          }
       ],
       creation:
