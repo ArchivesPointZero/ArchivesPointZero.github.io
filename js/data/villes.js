@@ -1,7 +1,22 @@
 // Données : villes (VILLES)
 /* Une ville = une fiche dans Personnages > Villes, et une image cliquable dans la page d'une saison.
-   Champs :  n (nom, obligatoire), img (image), resume, histoire, creation (une date ou une liste de dates), fin (idem), imgs (galerie), new:true (badge « News »).
-   Pour l'afficher dans une saison, ajoute dans la saison (js/data/chapitres.js, og.js…) :  villes:["Barrier Bay","Autre ville"]
+   Champs :  n (nom, obligatoire), img (image), resume, histoire, creation (une date ou une liste de dates), fin (idem), evolution, imgs (galerie), new:true (badge « News »).
+
+   histoire : comme pour une équipe, on peut mêler texte, titres et images :
+        histoire:["Un paragraphe.", {titre:"Un titre"}, {img:"Images/Villes/X.webp", legende:"Légende facultative"}, "Un autre paragraphe."]
+
+   evolution : une entrée par changement de la ville. Elle sert à la fiche de la ville (section « Évolution de la ville »)
+   ET aux saisons Battle Royale (l'image de la ville change selon la version de la carte regardée) :
+        evolution:[ {v:"44.00", img:"Images/Villes/X_44.00.webp"}, {v:"44.20", img:"Images/Villes/X_44.20.webp", legende:"Détruite en partie"}, {v:"44.40", disparue:true} ]
+        - v : version de la carte, écrite comme le v:"…" des maps d'une saison.
+        - Dans une saison, la ville prend l'image de la dernière entrée atteinte par la version de carte regardée, toutes saisons confondues.
+        - disparue:true : la ville n'apparaît plus à partir de cette version ; une entrée suivante avec une image la fait revenir.
+        - img (en haut de la fiche) sert avant la première entrée. Laisse evolution:[] si la ville ne change pas.
+
+   Pour l'afficher dans une saison, ajoute dans la saison (js/data/chapitres.js, og.js…) :
+        villes:["Anarchy Acres", {n:"Tilted Towers", v:"2.1", evenement:true}]
+        - v : version à laquelle la ville a été ajoutée (étiquette « Ajouté à la version … », visible à partir de cette version).
+        - evenement:true : étiquette « Événementielle ».
    Le nom doit être le même que n:"…" ci-dessous (majuscules et accents sans importance). */
 const VILLES=
 [
@@ -13,6 +28,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -32,6 +48,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -51,6 +68,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 4 - 1er mai 2018"
@@ -70,6 +88,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -89,6 +108,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -108,6 +128,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -127,6 +148,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 2 - 14 déc. 2017"
@@ -146,6 +168,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 2 - 14 déc. 2017"
@@ -165,6 +188,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -184,6 +208,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -203,6 +228,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 3 - 22 fév. 2018"
@@ -222,6 +248,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -241,6 +268,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -260,6 +288,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -279,6 +308,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 4 - 1er mai 2018"
@@ -298,6 +328,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -317,6 +348,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 2 - 14 déc. 2017"
@@ -336,6 +368,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 2 - 14 déc. 2017"
@@ -355,6 +388,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 2 - 14 déc. 2017"
@@ -374,6 +408,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -393,6 +428,7 @@ const VILLES=
       [
          "Non remplit"
       ],
+      evolution:[],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
