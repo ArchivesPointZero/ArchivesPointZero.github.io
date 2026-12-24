@@ -28,7 +28,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -48,7 +51,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -68,7 +74,23 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         {
+            v:"4.1",
+            img:"Images/Villes/CH1/S4/DustyDivotV4.0.webp"
+         },
+         
+         {
+            v:"4.4",
+            img:"Images/Villes/CH1/S4/DustyDivotV4.4.png"
+         },
+
+         {
+            v:"4.5",
+            img:"Images/Villes/CH1/S4/DustyDivotV4.5.png"
+         },
+      ],
       creation:
       [
          "Chapitre 1 - Saison 4 - 1er mai 2018"
@@ -88,7 +110,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -108,7 +133,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -128,7 +156,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -148,7 +179,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 2 - 14 déc. 2017"
@@ -168,7 +202,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 2 - 14 déc. 2017"
@@ -188,7 +225,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -208,7 +248,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -228,7 +271,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 3 - 22 fév. 2018"
@@ -248,7 +294,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -268,7 +317,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -288,7 +340,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -308,7 +363,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 4 - 1er mai 2018"
@@ -328,7 +386,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -348,7 +409,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 2 - 14 déc. 2017"
@@ -368,7 +432,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 2 - 14 déc. 2017"
@@ -388,7 +455,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 2 - 14 déc. 2017"
@@ -408,7 +478,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
@@ -428,7 +501,10 @@ const VILLES=
       [
          "Non remplit"
       ],
-      evolution:[],
+      evolution:
+      [
+         
+      ],
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
