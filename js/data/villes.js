@@ -78,7 +78,7 @@ const VILLES=
       [
          {
             v:"4.1",
-            img:"Images/Villes/CH1/S4/DustyDivotV4.0.webp"
+            img:"Images/Villes/CH1/S4/DustyDivotV4.1.webp"
          },
          
          {
