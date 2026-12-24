@@ -21,7 +21,7 @@ const VILLES=
       [
          "Non remplit"
       ],
-      new:true
+      new:false
    },
 
    {
@@ -40,7 +40,7 @@ const VILLES=
       [
          "Non remplit"
       ],
-      new:true
+      new:false
    },
 
    {
@@ -59,7 +59,7 @@ const VILLES=
       [
          "Non remplit"
       ],
-      new:true
+      new:false
    },
 
    {
@@ -78,7 +78,7 @@ const VILLES=
       [
          "Non remplit"
       ],
-      new:true
+      new:false
    },
 
    {
@@ -97,7 +97,7 @@ const VILLES=
       [
          "Non remplit"
       ],
-      new:true
+      new:false
    },
 
    {
@@ -116,7 +116,7 @@ const VILLES=
       [
          "Non remplit"
       ],
-      new:true
+      new:false
    },
 
    {
@@ -135,7 +135,7 @@ const VILLES=
       [
          "Non remplit"
       ],
-      new:true
+      new:false
    },
 
    {
@@ -154,7 +154,7 @@ const VILLES=
       [
          "Non remplit"
       ],
-      new:true
+      new:false
    },
 
    {
@@ -173,7 +173,7 @@ const VILLES=
       [
          "Non remplit"
       ],
-      new:true
+      new:false
    },
 
    {
@@ -192,7 +192,7 @@ const VILLES=
       [
          "Non remplit"
       ],
-      new:true
+      new:false
    },
 
    {
@@ -211,7 +211,7 @@ const VILLES=
       [
          "Non remplit"
       ],
-      new:true
+      new:false
    },
 
    {
@@ -230,7 +230,7 @@ const VILLES=
       [
          "Non remplit"
       ],
-      new:true
+      new:false
    },
 
    {
@@ -249,6 +249,6 @@ const VILLES=
       [
          "Non remplit"
       ],
-      new:true
+      new:false
    }
 ];
