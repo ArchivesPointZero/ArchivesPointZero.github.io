@@ -64,6 +64,11 @@ function cityPlaces(v){
   })));
   return out;
 }
+/* Évolution d'une ville : une image par version (champ evolution de la ville, voir villes.js) */
+function evolutionHtml(v){
+  const l=v.evolution;if(!Array.isArray(l)||!l.length)return"";
+  return `<section class="profile-field wide"><h4>Évolution de la ville</h4><div class="evo-grid">${l.map(e=>`<figure class="evo">${e.img?`<button type="button" class="story-zoom" aria-label="Agrandir l'image : version ${e.v}"><img src="${e.img}" alt="${v.n}, version ${e.v}" loading="lazy"></button>`:`<div class="evo-gone">Disparue</div>`}<figcaption>Version ${e.v}${e.disparue?" · disparue":""}${e.legende?" · "+e.legende:""}</figcaption></figure>`).join("")}</div></section>`;
+}
 function openProfile(kind,index,from){
   const character=kind==="character",city=kind==="city";
   const item=character?PERSOS[index]:city?CITIES()[index]:TEAMS[index];
@@ -95,6 +100,7 @@ function openProfile(kind,index,from){
           <section class="profile-field"><h4>Nom de la ville</h4><p>${item.n}</p></section>
           <section class="profile-field"><h4>Présente dans</h4>${places.length?places.map(x=>`<p>${x}</p>`).join(""):`<p>${blank}</p>`}</section>
           <section class="profile-field wide story-body"><h4>Histoire</h4>${story(item.histoire)}</section>
+          ${evolutionHtml(item)}
           <section class="profile-field"><h4>Date${[].concat(item.creation||[]).length>1?"s":""} d'apparition</h4>${paras(item.creation)}</section>
           <section class="profile-field"><h4>Date${[].concat(item.fin||[]).length>1?"s":""} de disparition</h4>${paras(item.fin)}</section>
         `:`
