@@ -7,7 +7,7 @@ const VILLES=
 [
    {
       n:"Anarchy Acres",
-      img:"Images/Villes/CH1/AnarchyAcres.png",
+      img:"Images/Villes/CH1/S1/AnarchyAcres.png",
       resume:"Non remplit",
       histoire:
       [
@@ -26,7 +26,7 @@ const VILLES=
 
    {
       n:"Dusty Depot",
-      img:"Images/Villes/CH1/DustyDepot.png",
+      img:"Images/Villes/CH1/S1/DustyDepot.png",
       resume:"Non remplit",
       histoire:
       [
@@ -45,7 +45,7 @@ const VILLES=
 
    {
       n:"Fatal Field",
-      img:"Images/Villes/CH1/FatalField.png",
+      img:"Images/Villes/CH1/S1/FatalField.png",
       resume:"Non remplit",
       histoire:
       [
@@ -64,7 +64,7 @@ const VILLES=
 
    {
       n:"Flush Factory",
-      img:"Images/Villes/CH1/FlushFactory.webp",
+      img:"Images/Villes/CH1/S1/FlushFactory.webp",
       resume:"Non remplit",
       histoire:
       [
@@ -83,7 +83,7 @@ const VILLES=
 
    {
       n:"Greasy Grove",
-      img:"Images/Villes/CH1/GreasyGrove.png",
+      img:"Images/Villes/CH1/S1/GreasyGrove.png",
       resume:"Non remplit",
       histoire:
       [
@@ -102,7 +102,7 @@ const VILLES=
 
    {
       n:"Lonely Lodge",
-      img:"Images/Villes/CH1/LonelyLodge.png",
+      img:"Images/Villes/CH1/S1/LonelyLodge.png",
       resume:"Non remplit",
       histoire:
       [
@@ -121,7 +121,7 @@ const VILLES=
 
    {
       n:"Loot Lake",
-      img:"Images/Villes/CH1/LootLake.png",
+      img:"Images/Villes/CH1/S1/LootLake.png",
       resume:"Non remplit",
       histoire:
       [
@@ -140,7 +140,7 @@ const VILLES=
 
    {
       n:"Moisty Mire",
-      img:"Images/Villes/CH1/MoistyMire.png",
+      img:"Images/Villes/CH1/S1/MoistyMire.png",
       resume:"Non remplit",
       histoire:
       [
@@ -159,7 +159,7 @@ const VILLES=
 
    {
       n:"Pleasant Park",
-      img:"Images/Villes/CH1/PleasantPark.webp",
+      img:"Images/Villes/CH1/S1/PleasantPark.webp",
       resume:"Non remplit",
       histoire:
       [
@@ -178,7 +178,7 @@ const VILLES=
 
    {
       n:"Retail Row",
-      img:"Images/Villes/CH1/RetailRow.png",
+      img:"Images/Villes/CH1/S1/RetailRow.png",
       resume:"Non remplit",
       histoire:
       [
@@ -197,7 +197,7 @@ const VILLES=
 
    {
       n:"Salty Springs",
-      img:"Images/Villes/CH1/SaltySprings.webp",
+      img:"Images/Villes/CH1/S1/SaltySprings.webp",
       resume:"Non remplit",
       histoire:
       [
@@ -216,7 +216,7 @@ const VILLES=
 
    {
       n:"Tomato Town",
-      img:"Images/Villes/CH1/TomatoTown.png",
+      img:"Images/Villes/CH1/S1/TomatoTown.png",
       resume:"Non remplit",
       histoire:
       [
@@ -235,7 +235,7 @@ const VILLES=
 
    {
       n:"Wailing Woods",
-      img:"Images/Villes/CH1/WailingWoods.webp",
+      img:"Images/Villes/CH1/S1/WailingWoods.webp",
       resume:"Non remplit",
       histoire:
       [
