@@ -90,6 +90,11 @@ const VILLES=
             v:"4.5",
             img:"Images/Villes/CH1/S4/DustyDivotV4.5.png"
          },
+
+         {
+            v:"5.0",
+            img:"Images/Villes/CH1/S5/DustyDivotV5.0.webp"
+         },
       ],
       creation:
       [
@@ -218,6 +223,29 @@ const VILLES=
    },
 
    {
+      n:"Lazy Links",
+      img:"Images/Villes/CH1/S5/LazyLinks.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 5 - 12 juil. 2018"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
       n:"Lonely Lodge",
       img:"Images/Villes/CH1/S1/LonelyLodge.png",
       resume:"Non remplit",
@@ -301,6 +329,29 @@ const VILLES=
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
+      n:"Paradise Palms",
+      img:"Images/Villes/CH1/S5/ParadisePalms.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 5 - 12 juil. 2018"
       ],   /* plusieurs dates : ["1re date","2e date",…] */
       fin:
       [
