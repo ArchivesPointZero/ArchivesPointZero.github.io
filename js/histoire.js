@@ -177,7 +177,7 @@ $("#detail").addEventListener("error",e=>{
   d.querySelector("span").textContent=im.getAttribute("src");im.replaceWith(d);
 },true);
 $("#detail").addEventListener("click",e=>{
-  const vb=e.target.closest("[data-ville]");if(vb){openProfile("city",+vb.dataset.ville,{kind:"history"});location.hash="personnages";window.scrollTo(0,0);return}
+  const vb=e.target.closest("[data-ville]");if(vb){openProfile("city",+vb.dataset.ville,{kind:"history"});location.hash="univers";window.scrollTo(0,0);return}
   const go=e.target.closest("[data-goto-event]");if(go){openEventProfile(+go.dataset.gotoEvent);location.hash="evenements";return}
   const mb=e.target.closest("[data-map]");if(mb){curM=+mb.dataset.map;mapOpen=false;renderStory();$("#mapBtn")?.focus();return}
   if(e.target.closest("#mapBtn")){mapOpen=!mapOpen;renderStory();$("#mapBtn")?.focus();return}
