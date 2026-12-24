@@ -177,6 +177,25 @@ const VILLES=
    },
 
    {
+      n:"Lucky Landing",
+      img:"Images/Villes/CH1/S3/LuckyLanding.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 3 - 22 fév. 2018"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
       n:"Moisty Mire",
       img:"Images/Villes/CH1/S1/MoistyMire.png",
       resume:"Non remplit",
