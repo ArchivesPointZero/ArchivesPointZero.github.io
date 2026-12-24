@@ -179,6 +179,32 @@ const CH =
         d:"22 fév. – 30 avr. 2018",
         cover:"Images/Map/CoverArt/CH1S3.webp",
         carte:"",
+        villes:
+        [
+          "Anarchy Acres",
+          "Dusty Depot",
+          "Fatal Fields",
+          "Flush Factory",
+          "Greasy Grove",
+          "Haunted Hills",
+          "Junk Junction",
+          "Lonely Lodge",
+          "Loot Lake",
+          {
+            n:"Lucky Landing",
+            v:"3.0",
+            evenement:false
+          },
+          "Moisty Mire",
+          "Pleasant Park",
+          "Retail Row",
+          "Salty Springs",
+          "Shifty Shafts",
+          "Snobby Shores",
+          "Tilted Towers",
+          "Tomato Town",
+          "Wailing Woods"
+        ],
         histoire:
         [
           "Non remplit"
