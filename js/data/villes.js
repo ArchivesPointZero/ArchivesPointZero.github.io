@@ -44,6 +44,25 @@ const VILLES=
    },
 
    {
+      n:"Dusty Divot",
+      img:"Images/Villes/CH1/S4/DustyDivot.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 4 - 1er mai 2018"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
       n:"Fatal Fields",
       img:"Images/Villes/CH1/S1/FatalFields.png",
       resume:"Non remplit",
@@ -244,6 +263,25 @@ const VILLES=
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
+      n:"Risky Reels",
+      img:"Images/Villes/CH1/S1/RiskyReels.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 4 - 1er mai 2018"
       ],   /* plusieurs dates : ["1re date","2e date",…] */
       fin:
       [
