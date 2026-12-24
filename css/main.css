@@ -382,3 +382,10 @@ nav a[aria-current="page"],.btn.primary,.now .pill,.tag.gold,.seasons button[ari
 .city-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:4px}
 .city-tag{padding:2px 8px;border-radius:999px;background:var(--surface2);border:1px solid var(--line);color:var(--muted);font-family:var(--f-mono);font-size:.62rem;letter-spacing:.04em;line-height:1.5}
 .city-tag.event{background:var(--grad);border-color:transparent;color:var(--on-accent);font-weight:700}
+
+/* menu du haut : liens un peu plus serrés ; si le compte ne tient pas à côté, il passe à la ligne au lieu de couper « Quiz » */
+nav{gap:2px;flex:1 1 auto}
+nav a{padding:7px 8px;font-size:.86rem}
+.brand{font-size:.8rem;gap:8px}
+.bar{max-width:1200px}
+@media(min-width:781px){.bar{flex-wrap:wrap;row-gap:6px}}
