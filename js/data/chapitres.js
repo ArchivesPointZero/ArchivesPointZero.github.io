@@ -360,6 +360,11 @@ const CH =
           "Shifty Shafts",
           "Snobby Shores",
           "Tilted Towers",
+          {
+            n:"Tomato Temple",
+            v:"5.3",
+            evenement:false
+          },
           "Tomato Town",
           "Wailing Woods"
         ],
