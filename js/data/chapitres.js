@@ -334,7 +334,11 @@ const CH =
         carte:"",
         villes:
         [
-          "Dusty Divot",
+          {
+            n:"Dusty Divot",
+            v:"5.40",
+            evenement:false
+          },
           "Fatal Fields",
           "Flush Factory",
           "Greasy Grove",
@@ -362,7 +366,7 @@ const CH =
           "Tilted Towers",
           {
             n:"Tomato Temple",
-            v:"5.3",
+            v:"5.30",
             evenement:false
           },
           "Tomato Town",
