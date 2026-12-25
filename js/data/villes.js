@@ -323,7 +323,7 @@ const VILLES=
          {
             v:"6.21",
             img:"Images/Villes/CH1/S6/LootLakeV6.21.webp"
-         }
+         },
 
          {
             v:"6.22", 
