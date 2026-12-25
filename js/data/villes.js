@@ -321,8 +321,14 @@ const VILLES=
          },
 
          {
-            v:"6.20",
-            img:"Images/Villes/CH1/S6/LootLakeV6.20.webp"
+            v:"6.21",
+            img:"Images/Villes/CH1/S6/LootLakeV6.21.webp"
+         }
+
+         {
+            v:"6.22", 
+            disparue:true,
+            img:"Images/Villes/CH1/S6/LootLakeV6.21.webp"
          }
       ],
       creation:
