@@ -359,7 +359,7 @@ const CH =
           "Lazy Links",
           {
             n:"Leaky Lake",
-            v:"6.20",
+            v:"6.22",
             evenement:false
           },
           "Lonely Lodge",
