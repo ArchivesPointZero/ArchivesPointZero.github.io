@@ -287,7 +287,15 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"5.40",
+            img:"Images/Villes/CH1/S5/LootLakeV5.40.webp"
+         },
+
+         {
+            v:"6.0",
+            img:"Images/Villes/CH1/S6/LootLakeV6.0.webp"
+         },
       ],
       creation:
       [
