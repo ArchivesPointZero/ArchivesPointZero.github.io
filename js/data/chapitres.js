@@ -334,11 +334,7 @@ const CH =
         carte:"",
         villes:
         [
-          {
-            n:"Dusty Divot",
-            v:"5.40",
-            evenement:false
-          },
+          "Dusty Divot",
           "Fatal Fields",
           "Flush Factory",
           "Greasy Grove",
