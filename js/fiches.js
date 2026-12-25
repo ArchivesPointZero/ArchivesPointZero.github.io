@@ -69,6 +69,21 @@ function evolutionHtml(v){
   const l=v.evolution;if(!Array.isArray(l)||!l.length)return"";
   return `<section class="profile-field wide"><h4>Évolution de la ville</h4><div class="evo-grid">${l.map(e=>`<figure class="evo">${e.img?`<button type="button" class="story-zoom" aria-label="Agrandir l'image : version ${e.v}"><img src="${e.img}" alt="${v.n}, version ${e.v}" loading="lazy"></button>`:`<div class="evo-gone">Disparue</div>`}<figcaption>Version ${e.v}${e.disparue?" · disparue":""}${e.legende?" · "+e.legende:""}</figcaption></figure>`).join("")}</div></section>`;
 }
+/* Toutes les images d'une fiche, regroupées dans la galerie : image principale, histoire, origines, évolution (villes) et imgs.
+   Une image utilisée deux fois n'apparaît qu'une fois. Rien à ajouter dans les données. */
+function ficheImgs(item){
+  const out=[],add=(img,legende)=>{
+    if(!img)return;
+    const x=out.find(o=>o.img===img);
+    if(x){if(!x.legende&&legende)x.legende=legende;return}
+    out.push({img,legende:legende||"",alt:legende||item.n});
+  };
+  add(item.img);
+  [item.histoire,item.origines].forEach(l=>{if(Array.isArray(l))l.forEach(b=>{if(b&&typeof b==="object")add(b.img,b.legende)})});
+  (Array.isArray(item.evolution)?item.evolution:[]).forEach(e=>add(e.img,"Version "+e.v+(e.disparue?" · disparue":"")+(e.legende?" · "+e.legende:"")));
+  (item.imgs||[]).forEach(x=>typeof x==="string"?add(x):x&&add(x.img,x.legende));
+  return out;
+}
 function openProfile(kind,index,from){
   const character=kind==="character",city=kind==="city";
   const item=character?PERSOS[index]:city?CITIES()[index]:TEAMS[index];
@@ -112,7 +127,7 @@ function openProfile(kind,index,from){
           <section class="profile-field"><h4>Date de création / apparition</h4><p>${item.creation||blank}</p></section>
           <section class="profile-field"><h4>Date de disparition</h4><p>${item.fin||blank}</p></section>
         `}
-        ${galSection(item.imgs,"profile-field wide")}
+        ${galSection(ficheImgs(item),"profile-field wide")}
       </div>
     </div>`;
   $("#backToCatalog").addEventListener("click",()=>{
