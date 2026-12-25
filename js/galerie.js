@@ -5,7 +5,7 @@
 (() => {
   let items = [], cur = 0, gal = null, lastFocus = null;
   /* images cliquables d'une fiche : carte d'histoire, image de personnage/équipe, images de l'histoire, galerie, image d'activité */
-  const IMG_SEL = ".season-figure img, .act-img, .profile-image img, .story-fig img, .fiche-gal img";
+  const IMG_SEL = ".season-figure img, .act-img, .profile-image img, .story-fig img, .evo img, .fiche-gal img";
   const FICHE_SEL = "#profilePage, #eventProfile, #glossaryProfile, #actProfile, .detail, article";
 
   /* ---- 1. quelles images pour la fiche ouverte ? ---- */
@@ -29,7 +29,9 @@
     const box = img.closest(FICHE_SEL) || img.parentElement;
     const title = (box.querySelector("h3, h4") || {}).textContent || "";
     const seen = new Set(), imgs = [];
-    box.querySelectorAll(IMG_SEL).forEach(i => {
+    /* fiche personnage / équipe / ville : la section « Galerie » contient déjà toutes les images, avec leurs légendes */
+    const all = box.id === "profilePage" && box.querySelector(".fiche-gal");
+    (all ? all.querySelectorAll("img") : box.querySelectorAll(IMG_SEL)).forEach(i => {
       const s = i.getAttribute("src");
       if (s && !seen.has(s)) { seen.add(s); imgs.push(i); }
     });
@@ -37,7 +39,7 @@
       const cap = (i.closest("figure, button") || {}).querySelector ? ((i.closest("figure, button").querySelector("figcaption, span") || {}).textContent || "") : "";
       return { src: i.getAttribute("src"), alt: i.alt || "", label: title.trim() || "Image", sub: (cap || i.alt || "").trim() };
     });
-    return { list, start: Math.max(0, imgs.indexOf(img)) };
+    return { list, start: Math.max(0, imgs.findIndex(i => i.getAttribute("src") === src)) };
   }
 
   /* ---- 2. fenêtre ---- */
