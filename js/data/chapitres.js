@@ -132,7 +132,7 @@ const CH =
           
           {
             v:"2.4.2",
-            img:"Images/Map/CH1/S2/CH1S2V2.4.2.webp"
+            img:"Images/Map/CH1/S2/CH1S2V2.4.2.png"
           }
         ]
       },
@@ -184,16 +184,6 @@ const CH =
           {
             v:"3.1.0",
             img:"Images/Map/CH1/S3/CH1S3V3.1.0.webp"
-          },
-          
-          {
-            v:"3.2",
-            img:"Images/Map/CH1/S3/CH1S3V3.2.webp"
-          },
-          
-          {
-            v:"3.3",
-            img:"Images/Map/CH1/S3/CH1S3V3.3.webp"
           }
         ]
       },
@@ -250,27 +240,27 @@ const CH =
           
           {
             v:"4.1",
-            img:"Images/Map/CH1/S4/CH1S4V4.1.webp"
+            img:"Images/Map/CH1/S4/CH1S4V4.1.png"
           },
           
           {
             v:"4.2",
-            img:"Images/Map/CH1/S4/CH1S4V4.2.webp"
+            img:"Images/Map/CH1/S4/CH1S4V4.2.png"
           },
           
           {
             v:"4.3",
-            img:"Images/Map/CH1/S4/CH1S4V4.3.webp"
+            img:"Images/Map/CH1/S4/CH1S4V4.3.png"
           },
           
           {
             v:"4.4",
-            img:"Images/Map/CH1/S4/CH1S4V4.4.webp"
+            img:"Images/Map/CH1/S4/CH1S4V4.4.png"
           },
           
           {
             v:"4.5",
-            img:"Images/Map/CH1/S4/CH1S4V4.5.webp"
+            img:"Images/Map/CH1/S4/CH1S4V4.5.png"
           }
         ]
       },
@@ -331,12 +321,12 @@ const CH =
           
           {
             v:"5.20",
-            img:"Images/Map/CH1/S5/CH1S5V5.20.webp"
+            img:"Images/Map/CH1/S5/CH1S5V5.20.png"
           },
           
           {
             v:"5.30",
-            img:"Images/Map/CH1/S5/CH1S5V5.30.webp"
+            img:"Images/Map/CH1/S5/CH1S5V5.30.png"
           },
           
           {
@@ -400,22 +390,22 @@ const CH =
           
           {
             v:"6.10",
-            img:"Images/Map/CH1/S6/CH1S6V6.10.webp"
+            img:"Images/Map/CH1/S6/CH1S6V6.10.png"
           },
           
           {
             v:"6.20",
-            img:"Images/Map/CH1/S6/CH1S6V6.20.webp"
+            img:"Images/Map/CH1/S6/CH1S6V6.20.png"
           },
           
           {
             v:"6.21",
-            img:"Images/Map/CH1/S6/CH1S6V6.21.webp"
+            img:"Images/Map/CH1/S6/CH1S6V6.21.png"
           },
           
           {
             v:"6.22",
-            img:"Images/Map/CH1/S6/CH1S6V6.22.webp"
+            img:"Images/Map/CH1/S6/CH1S6V6.22.png"
           },
           
           {
@@ -445,32 +435,67 @@ const CH =
           
           {
             v:"7.01",
-            img:"Images/Map/CH1/S7/CH1S7V7.01.webp"
+            img:"Images/Map/CH1/S7/CH1S7V7.01.png"
           },
           
           {
             v:"7.10",
-            img:"Images/Map/CH1/S7/CH1S7V7.10.webp"
+            img:"Images/Map/CH1/S7/CH1S7V7.10.png"
           },
           
           {
             v:"7.10 snow",
             img:"Images/Map/CH1/S7/CH1S7V7.10_snow.webp"
           },
-          
+
           {
-            v:"7.20",
-            img:"Images/Map/CH1/S7/CH1S7V7.20.webp"
+            v:"7.11",
+            img:"Images/Map/CH1/S7/CH1S7V7.11.png"
           },
           
           {
-            v:"7.30",
-            img:"Images/Map/CH1/S7/CH1S7V7.30.webp"
+            v:"7.20",
+            img:"Images/Map/CH1/S7/CH1S7V7.20.png"
+          },
+
+          {
+            v:"7.20 snow Level 5",
+            img:"Images/Map/CH1/S7/CH1S7V7.20_snow5.webp"
+          },
+
+          {
+            v:"7.20 snow Level 4",
+            img:"Images/Map/CH1/S7/CH1S7V7.20_snow4.png"
+          },
+
+          {
+            v:"7.20 snow Level 3",
+            img:"Images/Map/CH1/S7/CH1S7V7.20_snow3.png"
+          },
+
+          {
+            v:"7.20 snow Level 2",
+            img:"Images/Map/CH1/S7/CH1S7V7.20_snow2.png"
+          },
+
+          {
+            v:"7.20 snow Level 1",
+            img:"Images/Map/CH1/S7/CH1S7V7.20_snow1.png"
+          },
+
+          {
+            v:"7.20 snow Level 0",
+            img:"Images/Map/CH1/S7/CH1S7V7.20_snow0.png"
           },
           
           {
             v:"7.40",
-            img:"Images/Map/CH1/S7/CH1S7V7.40.webp"
+            img:"Images/Map/CH1/S7/CH1S7V7.40.png"
+          },
+          
+          {
+            v:"7.41",
+            img:"Images/Map/CH1/S7/CH1S7V7.41.png"
           }
         ]
       },
@@ -495,27 +520,32 @@ const CH =
           
           {
             v:"8.10",
-            img:"Images/Map/CH1/S8/CH1S8V8.10.webp"
+            img:"Images/Map/CH1/S8/CH1S8V8.10.png"
           },
           
           {
             v:"8.20",
-            img:"Images/Map/CH1/S8/CH1S8V8.20.webp"
+            img:"Images/Map/CH1/S8/CH1S8V8.20.png"
           },
           
           {
             v:"8.30",
-            img:"Images/Map/CH1/S8/CH1S8V8.30.webp"
+            img:"Images/Map/CH1/S8/CH1S8V8.30.png"
           },
           
           {
             v:"8.40",
-            img:"Images/Map/CH1/S8/CH1S8V8.40.webp"
+            img:"Images/Map/CH1/S8/CH1S8V8.40.png"
           },
           
           {
             v:"8.50",
-            img:"Images/Map/CH1/S8/CH1S8V8.50.webp"
+            img:"Images/Map/CH1/S8/CH1S8V8.50.png"
+          },
+
+          {
+            v:"8.51",
+            img:"Images/Map/CH1/S8/CH1S8V8.51.png"
           }
         ]
       },
@@ -545,7 +575,7 @@ const CH =
           
           {
             v:"9.20",
-            img:"Images/Map/CH1/S9/CH1S9V9.20.webp"
+            img:"Images/Map/CH1/S9/CH1S9V9.20.png"
           },
           
           {
@@ -555,12 +585,7 @@ const CH =
           
           {
             v:"9.40",
-            img:"Images/Map/CH1/S9/CH1S9V9.40.webp"
-          },
-          
-          {
-            v:"9.41",
-            img:"Images/Map/CH1/S9/CH1S9V9.41.webp"
+            img:"Images/Map/CH1/S9/CH1S9V9.40.png"
           }
         ]
       },
@@ -586,22 +611,27 @@ const CH =
           
           {
             v:"10.10",
-            img:"Images/Map/CH1/SX/CH1SXV10.10.webp"
+            img:"Images/Map/CH1/SX/CH1SXV10.10.png"
           },
           
           {
             v:"10.20",
-            img:"Images/Map/CH1/SX/CH1SXV10.20.webp"
+            img:"Images/Map/CH1/SX/CH1SXV10.20.png"
           },
           
           {
             v:"10.30",
-            img:"Images/Map/CH1/SX/CH1SXV10.30.webp"
+            img:"Images/Map/CH1/SX/CH1SXV10.30.png"
           },
           
           {
             v:"10.40",
-            img:"Images/Map/CH1/SX/CH1SXV10.40.webp"
+            img:"Images/Map/CH1/SX/CH1SXV10.40.png"
+          },
+
+          {
+            v:"10.41",
+            img:"Images/Map/CH1/SX/CH1SXV10.41.jpg"
           }
         ]
       }
@@ -630,32 +660,32 @@ const CH =
         [
           {
             v:"11.00",
-            img:"Images/Map/CH2/S1/CH2S1V11.00.webp"
+            img:"Images/Map/CH2/S1/CH2S1V11.00.png"
           },
           
           {
             v:"11.10",
-            img:"Images/Map/CH2/S1/CH2S1V11.10.webp"
+            img:"Images/Map/CH2/S1/CH2S1V11.10.png"
           },
           
           {
-            v:"11.11",
-            img:"Images/Map/CH2/S1/CH2S1V11.11.webp"
+            v:"11.20",
+            img:"Images/Map/CH2/S1/CH2S1V11.20.png"
           },
           
           {
             v:"11.30",
-            img:"Images/Map/CH2/S1/CH2S1V11.30.webp"
+            img:"Images/Map/CH2/S1/CH2S1V11.30.png"
           },
           
           {
             v:"11.31",
-            img:"Images/Map/CH2/S1/CH2S1V11.31.webp"
+            img:"Images/Map/CH2/S1/CH2S1V11.31.png"
           },
 
           {
             v:"11.40",
-            img:"Images/Map/CH2/S1/CH2S1V11.40.webp"
+            img:"Images/Map/CH2/S1/CH2S1V11.40.png"
           }
         ]
       },
@@ -675,17 +705,17 @@ const CH =
         [
           {
             v:"12.00",
-            img:"Images/Map/CH2/S2/CH2S2V12.00.webp"
+            img:"Images/Map/CH2/S2/CH2S2V12.00.png"
           },
           
           {
             v:"12.20",
-            img:"Images/Map/CH2/S2/CH2S2V12.20.webp"
+            img:"Images/Map/CH2/S2/CH2S2V12.20.png"
           },
           
           {
             v:"12.60",
-            img:"Images/Map/CH2/S2/CH2S2V12.60.webp"
+            img:"Images/Map/CH2/S2/CH2S2V12.60.png"
           }
         ]
       },
@@ -705,42 +735,47 @@ const CH =
         [
           {
             v:"13.00",
-            img:"Images/Map/CH2/S3/CH2S3V13.00.webp"
+            img:"Images/Map/CH2/S3/CH2S3V13.00.png"
+          },
+
+          {
+            v:"13.20 Level 7",
+            img:"Images/Map/CH2/S3/CH2S3V13.20_Level7.png"
           },
           
           {
             v:"13.20 Level 6",
-            img:"Images/Map/CH2/S3/CH2S3V13.20_Level6.webp"
+            img:"Images/Map/CH2/S3/CH2S3V13.20_Level6.png"
           },
           
           {
             v:"13.20 Level 5",
-            img:"Images/Map/CH2/S3/CH2S3V13.20_Level5.webp"
+            img:"Images/Map/CH2/S3/CH2S3V13.20_Level5.png"
           },
           
           {
             v:"13.20 Level 4",
-            img:"Images/Map/CH2/S3/CH2S3V13.20_Level4.webp"
+            img:"Images/Map/CH2/S3/CH2S3V13.20_Level4.png"
           },
           
           {
             v:"13.30 Level 3",
-            img:"Images/Map/CH2/S3/CH2S3V13.30_Level3.webp"
+            img:"Images/Map/CH2/S3/CH2S3V13.30_Level3.png"
           },
           
           {
             v:"13.30 Level 2",
-            img:"Images/Map/CH2/S3/CH2S3V13.30_Level2.webp"
+            img:"Images/Map/CH2/S3/CH2S3V13.30_Level2.png"
           },
           
           {
             v:"13.30 Level 1",
-            img:"Images/Map/CH2/S3/CH2S3V13.30_Level1.webp"
+            img:"Images/Map/CH2/S3/CH2S3V13.30_Level1.png"
           },
           
           {
             v:"13.30 Level 0",
-            img:"Images/Map/CH2/S3/CH2S3V13.30_Level0.webp"
+            img:"Images/Map/CH2/S3/CH2S3V13.30_Level0.png"
           }
         ]
       },
@@ -761,22 +796,22 @@ const CH =
         [
           {
             v:"14.00",
-            img:"Images/Map/CH2/S4/CH2S4V14.00.webp"
+            img:"Images/Map/CH2/S4/CH2S4V14.00.png"
           },
           
           {
             v:"14.10",
-            img:"Images/Map/CH2/S4/CH2S4V14.10.webp"
+            img:"Images/Map/CH2/S4/CH2S4V14.10.png"
           },
           
           {
             v:"14.20",
-            img:"Images/Map/CH2/S4/CH2S4V14.20.webp"
+            img:"Images/Map/CH2/S4/CH2S4V14.20.png"
           },
           
           {
             v:"14.40",
-            img:"Images/Map/CH2/S4/CH2S4V14.40.webp"
+            img:"Images/Map/CH2/S4/CH2S4V14.40.png"
           }
         ]
       },
@@ -801,27 +836,27 @@ const CH =
            
           {
             v:"15.10 snow 1",
-            img:"Images/Map/CH2/S5/CH2S5V15.10_snow1.webp"
+            img:"Images/Map/CH2/S5/CH2S5V15.10_snow1.png"
           },
           
           {
             v:"15.10 snow 2",
-            img:"Images/Map/CH2/S5/CH2S5V15.10_snow2.webp"
+            img:"Images/Map/CH2/S5/CH2S5V15.10_snow2.png"
           },
           
           {
-            v:"15.10",
-            img:"Images/Map/CH2/S5/CH2S5V15.10.webp"
+            v:"15.11",
+            img:"Images/Map/CH2/S5/CH2S5V15.11.png"
           },
           
           {
             v:"15.20",
-            img:"Images/Map/CH2/S5/CH2S5V15.20.webp"
+            img:"Images/Map/CH2/S5/CH2S5V15.20.png"
           },
           
           {
             v:"15.30",
-            img:"Images/Map/CH2/S5/CH2S5V15.30.webp"
+            img:"Images/Map/CH2/S5/CH2S5V15.30.png"
           }
         ]
       },
@@ -846,27 +881,27 @@ const CH =
           
           {
             v:"16.10",
-            img:"Images/Map/CH2/S6/CH2S6V16.10.webp"
+            img:"Images/Map/CH2/S6/CH2S6V16.10.png"
           },
           
           {
             v:"16.20",
-            img:"Images/Map/CH2/S6/CH2S6V16.20.webp"
+            img:"Images/Map/CH2/S6/CH2S6V16.20.png"
           },
           
           {
             v:"16.30",
-            img:"Images/Map/CH2/S6/CH2S6V16.30.webp"
+            img:"Images/Map/CH2/S6/CH2S6V16.30.png"
           },
           
           {
             v:"16.40",
-            img:"Images/Map/CH2/S6/CH2S6V16.40.webp"
+            img:"Images/Map/CH2/S6/CH2S6V16.40.png"
           },
           
           {
             v:"16.50",
-            img:"Images/Map/CH2/S6/CH2S6V16.50.webp"
+            img:"Images/Map/CH2/S6/CH2S6V16.50.png"
           }
         ]
       },
@@ -891,22 +926,22 @@ const CH =
           
           {
             v:"17.10",
-            img:"Images/Map/CH2/S7/CH2S7V17.10.webp"
+            img:"Images/Map/CH2/S7/CH2S7V17.10.png"
           },
 
           {
             v:"17.30",
-            img:"Images/Map/CH2/S7/CH2S7V17.30.webp"
+            img:"Images/Map/CH2/S7/CH2S7V17.30.png"
           },
           
           {
             v:"17.40",
-            img:"Images/Map/CH2/S7/CH2S7V17.40.webp"
+            img:"Images/Map/CH2/S7/CH2S7V17.40.png"
           },
           
           {
             v:"17.50",
-            img:"Images/Map/CH2/S7/CH2S7V17.50.webp"
+            img:"Images/Map/CH2/S7/CH2S7V17.50.png"
           }
         ]
       },
@@ -927,22 +962,32 @@ const CH =
         [
           {
             v:"18.00",
-            img:"Images/Map/CH2/S8/CH2S8V18.00.webp"
+            img:"Images/Map/CH2/S8/CH2S8V18.00.png"
           },
           
           {
             v:"18.10",
-            img:"Images/Map/CH2/S8/CH2S8V18.10.webp"
+            img:"Images/Map/CH2/S8/CH2S8V18.10.png"
           },
           
           {
+            v:"18.11",
+            img:"Images/Map/CH2/S8/CH2S8V18.11.png"
+          },
+
+          {
             v:"18.21",
-            img:"Images/Map/CH2/S8/CH2S8V18.21.webp"
+            img:"Images/Map/CH2/S8/CH2S8V18.21.png"
           },
           
           {
             v:"18.40",
-            img:"Images/Map/CH2/S8/CH2S8V18.40.webp"
+            img:"Images/Map/CH2/S8/CH2S8V18.40.png"
+          },
+
+          {
+            v:"18.41",
+            img:"Images/Map/CH2/S8/CH2S8V18.41.webp"
           }
         ]
       }
@@ -971,32 +1016,32 @@ const CH =
         [
           {
             v:"19.00",
-            img:"Images/Map/CH3/S1/CH3S1V19.00.webp"
+            img:"Images/Map/CH3/S1/CH3S1V19.00.png"
           },
           
           {
             v:"19.01",
-            img:"Images/Map/CH3/S1/CH3S1V19.01.webp"
+            img:"Images/Map/CH3/S1/CH3S1V19.01.png"
           },
           
           {
             v:"19.10",
-            img:"Images/Map/CH3/S1/CH3S1V19.10.webp"
+            img:"Images/Map/CH3/S1/CH3S1V19.10.png"
           },
           
           {
             v:"19.20",
-            img:"Images/Map/CH3/S1/CH3S1V19.20.webp"
+            img:"Images/Map/CH3/S1/CH3S1V19.20.png"
           },
           
           {
             v:"19.30",
-            img:"Images/Map/CH3/S1/CH3S1V19.30.webp"
+            img:"Images/Map/CH3/S1/CH3S1V19.30.png"
           },
           
           {
             v:"19.40",
-            img:"Images/Map/CH3/S1/CH3S1V19.40.webp"
+            img:"Images/Map/CH3/S1/CH3S1V19.40.png"
           }
         ]
       },
@@ -1016,27 +1061,27 @@ const CH =
         [
           {
             v:"20.00",
-            img:"Images/Map/CH3/S2/CH3S2V20.00.webp"
+            img:"Images/Map/CH3/S2/CH3S2V20.00.png"
           },
           
           {
             v:"20.10",
-            img:"Images/Map/CH3/S2/CH3S2V20.10.webp"
+            img:"Images/Map/CH3/S2/CH3S2V20.10.png"
           },
           
           {
             v:"20.20",
-            img:"Images/Map/CH3/S2/CH3S2V20.20.webp"
+            img:"Images/Map/CH3/S2/CH3S2V20.20.png"
           },
           
           {
             v:"20.30",
-            img:"Images/Map/CH3/S2/CH3S2V20.30.webp"
+            img:"Images/Map/CH3/S2/CH3S2V20.30.png"
           },
           
           {
             v:"20.40",
-            img:"Images/Map/CH3/S2/CH3S2V20.40.webp"
+            img:"Images/Map/CH3/S2/CH3S2V20.40.png"
           }
         ]
       },
@@ -1056,37 +1101,37 @@ const CH =
         [
           {
             v:"21.00",
-            img:"Images/Map/CH3/S3/CH3S3V21.00.webp"
+            img:"Images/Map/CH3/S3/CH3S3V21.00.png"
           },
           
           {
             v:"21.10",
-            img:"Images/Map/CH3/S3/CH3S3V21.10.webp"
+            img:"Images/Map/CH3/S3/CH3S3V21.10.png"
           },
           
           {
             v:"21.20",
-            img:"Images/Map/CH3/S3/CH3S3V21.20.webp"
+            img:"Images/Map/CH3/S3/CH3S3V21.20.png"
           },
           
           {
             v:"21.30",
-            img:"Images/Map/CH3/S3/CH3S3V21.30.webp"
+            img:"Images/Map/CH3/S3/CH3S3V21.30.png"
           },
           
           {
             v:"21.40",
-            img:"Images/Map/CH3/S3/CH3S3V21.40.webp"
+            img:"Images/Map/CH3/S3/CH3S3V21.40.png"
           },
           
           {
             v:"21.50",
-            img:"Images/Map/CH3/S3/CH3S3V21.50.webp"
+            img:"Images/Map/CH3/S3/CH3S3V21.50.png"
           },
           
           {
             v:"21.51",
-            img:"Images/Map/CH3/S3/CH3S3V21.51.webp"
+            img:"Images/Map/CH3/S3/CH3S3V21.51.png"
           }
         ]
       },
@@ -1107,27 +1152,27 @@ const CH =
         [
           {
             v:"22.00",
-            img:"Images/Map/CH3/S4/CH3S4V22.00.webp"
+            img:"Images/Map/CH3/S4/CH3S4V22.00.png"
           },
           
           {
             v:"22.10",
-            img:"Images/Map/CH3/S4/CH3S4V22.10.webp"
+            img:"Images/Map/CH3/S4/CH3S4V22.10.png"
           },
           
           {
             v:"22.20",
-            img:"Images/Map/CH3/S4/CH3S4V22.20.webp"
+            img:"Images/Map/CH3/S4/CH3S4V22.20.png"
           },
           
           {
             v:"22.30",
-            img:"Images/Map/CH3/S4/CH3S4V22.30.webp"
+            img:"Images/Map/CH3/S4/CH3S4V22.30.png"
           },
           
           {
             v:"22.40",
-            img:"Images/Map/CH3/S4/CH3S4V22.40.webp"
+            img:"Images/Map/CH3/S4/CH3S4V22.40.png"
           }
         ]
       }
@@ -1157,27 +1202,12 @@ const CH =
         [
           {
             v:"23.00",
-            img:"Images/Map/CH4/S1/CH4S1V23.00.webp"
+            img:"Images/Map/CH4/S1/CH4S1V23.00.png"
           },
           
           {
             v:"23.10",
-            img:"Images/Map/CH4/S1/CH4S1V23.10.webp"
-          },
-          
-          {
-            v:"23.20",
-            img:"Images/Map/CH4/S1/CH4S1V23.20.webp"
-          },
-          
-          {
-            v:"23.30",
-            img:"Images/Map/CH4/S1/CH4S1V23.30.webp"
-          },
-
-          {
-            v:"23.50",
-            img:"Images/Map/CH4/S1/CH4S1V23.50.webp"
+            img:"Images/Map/CH4/S1/CH4S1V23.10.png"
           }
         ]
       },
@@ -1197,27 +1227,22 @@ const CH =
         [
           {
             v:"24.00",
-            img:"Images/Map/CH4/S2/CH4S2V24.00.webp"
-          },
-          
-          {
-            v:"24.10",
-            img:"Images/Map/CH4/S2/CH4S2V24.10.webp"
+            img:"Images/Map/CH4/S2/CH4S2V24.00.png"
           },
           
           {
             v:"24.20",
-            img:"Images/Map/CH4/S2/CH4S2V24.20.webp"
+            img:"Images/Map/CH4/S2/CH4S2V24.20.png"
           },
           
           {
             v:"24.30",
-            img:"Images/Map/CH4/S2/CH4S2V24.30.webp"
+            img:"Images/Map/CH4/S2/CH4S2V24.30.png"
           },
           
           {
             v:"24.40",
-            img:"Images/Map/CH4/S2/CH4S2V24.40.webp"
+            img:"Images/Map/CH4/S2/CH4S2V24.40.png"
           }
         ]
       },
@@ -1237,27 +1262,22 @@ const CH =
         [
           {
             v:"25.00",
-            img:"Images/Map/CH4/S3/CH4S3V25.00.webp"
+            img:"Images/Map/CH4/S3/CH4S3V25.00.png"
           },
           
           {
             v:"25.10",
-            img:"Images/Map/CH4/S3/CH4S3V25.10.webp"
-          },
-          
-          {
-            v:"25.11",
-            img:"Images/Map/CH4/S3/CH4S3V25.11.webp"
+            img:"Images/Map/CH4/S3/CH4S3V25.10.png"
           },
           
           {
             v:"25.20",
-            img:"Images/Map/CH4/S3/CH4S3V25.20.webp"
+            img:"Images/Map/CH4/S3/CH4S3V25.20.png"
           },
           
           {
             v:"25.30",
-            img:"Images/Map/CH4/S3/CH4S3V25.30.webp"
+            img:"Images/Map/CH4/S3/CH4S3V25.30.png"
           }
         ]
       },
@@ -1277,22 +1297,7 @@ const CH =
         [
           {
             v:"26.00",
-            img:"Images/Map/CH4/S4/CH4S4V26.00.webp"
-          },
-          
-          {
-            v:"26.10",
-            img:"Images/Map/CH4/S4/CH4S4V26.10.webp"
-          },
-          
-          {
-            v:"26.20",
-            img:"Images/Map/CH4/S4/CH4S4V26.20.webp"
-          },
-          
-          {
-            v:"26.30",
-            img:"Images/Map/CH4/S4/CH4S4V26.30.webp"
+            img:"Images/Map/CH4/S4/CH4S4V26.00.png"
           }
         ]
       },
@@ -1313,22 +1318,17 @@ const CH =
         [
           {
             v:"27.00",
-            img:"Images/Map/CH4/SOG/CH4SOGV27.00.webp"
+            img:"Images/Map/CH4/SOG/CH4SOGV27.00.png"
           },
 
           {
-            v:"27.00 stage 2",
-            img:"Images/Map/CH4/SOG/CH4SOGV27.00_stage2.webp"
+            v:"27.00 Semaine 2",
+            img:"Images/Map/CH4/SOG/CH4SOGV27.00_week2.jpg"
           },
           
           {
             v:"27.10",
-            img:"Images/Map/CH4/SOG/CH4SOGV27.10.webp"
-          },
-          
-          {
-            v:"27.11",
-            img:"Images/Map/CH4/SOG/CH4SOGV27.11.webp"
+            img:"Images/Map/CH4/SOG/CH4SOGV27.10.jpg"
           }
         ]
       }
@@ -1361,23 +1361,18 @@ const CH =
           },
           
           {
-            v:"28.01",
-            img:"Images/Map/CH5/S1/CH5S1V28.01.webp"
-          },
-          
-          {
             v:"28.10",
             img:"Images/Map/CH5/S1/CH5S1V28.10.webp"
           },
           
           {
             v:"28.20",
-            img:"Images/Map/CH5/S1/CH5S1V28.20.webp"
+            img:"Images/Map/CH5/S1/CH5S1V28.20.png"
           },
           
           {
             v:"28.30",
-            img:"Images/Map/CH5/S1/CH5S1V28.30.webp"
+            img:"Images/Map/CH5/S1/CH5S1V28.30.png"
           }
         ]
       },
@@ -1402,12 +1397,7 @@ const CH =
 
           {
             v:"29.20",
-            img:"Images/Map/CH5/S2/CH5S2V29.20.webp"
-          },
-          
-          {
-            v:"29.40",
-            img:"Images/Map/CH5/S2/CH5S2V29.40.webp"
+            img:"Images/Map/CH5/S2/CH5S2V29.20.png"
           }
         ]
       },
@@ -1432,22 +1422,12 @@ const CH =
           
           {
             v:"30.10",
-            img:"Images/Map/CH5/S3/CH5S3V30.10.webp"
+            img:"Images/Map/CH5/S3/CH5S3V30.10.png"
           },
           
           {
             v:"30.20",
-            img:"Images/Map/CH5/S3/CH5S3V30.20.webp"
-          },
-          
-          {
-            v:"30.30",
-            img:"Images/Map/CH5/S3/CH5S3V30.30.webp"
-          },
-          
-          {
-            v:"30.40",
-            img:"Images/Map/CH5/S3/CH5S3V30.40.webp"
+            img:"Images/Map/CH5/S3/CH5S3V30.20.png"
           }
         ]
       },
@@ -1472,7 +1452,7 @@ const CH =
 
           {
             v:"31.30",
-            img:"Images/Map/CH5/S4/CH5S4V31.30.webp"
+            img:"Images/Map/CH5/S4/CH5S4V31.30.png"
           },
           
           {
@@ -1498,22 +1478,22 @@ const CH =
         [
           {
             v:"32.00",
-            img:"Images/Map/CH5/SR/CH5SRV32.00.webp"
+            img:"Images/Map/CH5/SR/CH5SRV32.00.png"
           },
           
           {
             v:"32.00 Semaine 2",
-            img:"Images/Map/CH5/SR/CH5SRV32.00_week2.webp"
+            img:"Images/Map/CH5/SR/CH5SRV32.00_week2.png"
           },
           
           {
             v:"32.10",
-            img:"Images/Map/CH5/SR/CH5SRV32.10.webp"
+            img:"Images/Map/CH5/SR/CH5SRV32.10.png"
           },
           
           {
             v:"32.11",
-            img:"Images/Map/CH5/SR/CH5SRV32.11.webp"
+            img:"Images/Map/CH5/SR/CH5SRV32.11.jpg"
           }
         ]
       }
@@ -1542,17 +1522,27 @@ const CH =
         [
           {
             v:"33.00",
-            img:"Images/Map/CH6/S1/CH6S1V33.00.webp"
+            img:"Images/Map/CH6/S1/CH6S1V33.00.png"
+          },
+
+          {
+            v:"33.10",
+            img:"Images/Map/CH6/S1/CH6S1V33.10.png"
           },
 
           {
             v:"33.11",
-            img:"Images/Map/CH6/S1/CH6S1V33.11.webp"
+            img:"Images/Map/CH6/S1/CH6S1V33.11.png"
           },
           
           {
             v:"33.20",
-            img:"Images/Map/CH6/S1/CH6S1V33.20.webp"
+            img:"Images/Map/CH6/S1/CH6S1V33.20.png"
+          },
+
+          {
+            v:"33.30",
+            img:"Images/Map/CH6/S1/CH6S1V33.30.png"
           }
         ]
       },
@@ -1572,27 +1562,27 @@ const CH =
         [
           {
             v:"34.00",
-            img:"Images/Map/CH6/S2/CH6S2V34.00.webp"
+            img:"Images/Map/CH6/S2/CH6S2V34.00.png"
           },
           
           {
             v:"34.10",
-            img:"Images/Map/CH6/S2/CH6S2V34.10.webp"
+            img:"Images/Map/CH6/S2/CH6S2V34.10.png"
           },
           
           {
             v:"34.20",
-            img:"Images/Map/CH6/S2/CH6S2V34.20.webp"
+            img:"Images/Map/CH6/S2/CH6S2V34.20.png"
           },
           
           {
             v:"34.21",
-            img:"Images/Map/CH6/S2/CH6S2V34.21.webp"
+            img:"Images/Map/CH6/S2/CH6S2V34.21.png"
           },
           
           {
             v:"34.30",
-            img:"Images/Map/CH6/S2/CH6S2V34.30.webp"
+            img:"Images/Map/CH6/S2/CH6S2V34.30.png"
           }
         ]
       },
@@ -1612,7 +1602,7 @@ const CH =
         [
           {
             v:"35.00",
-            img:"Images/Map/CH6/SMS1/CH6SMS1V35.00.webp"
+            img:"Images/Map/CH6/SMS1/CH6SMS1V35.00.png"
           }
         ]
       },
@@ -1632,12 +1622,12 @@ const CH =
         [
           {
             v:"36.00",
-            img:"Images/Map/CH6/S3/CH6S3V36.00.webp"
+            img:"Images/Map/CH6/S3/CH6S3V36.00.png"
           },
           
           {
             v:"36.10",
-            img:"Images/Map/CH6/S3/CH6S3V36.10.webp"
+            img:"Images/Map/CH6/S3/CH6S3V36.10.png"
           },
           
           {
@@ -1647,7 +1637,7 @@ const CH =
           
           {
             v:"36.30",
-            img:"Images/Map/CH6/S3/CH6S3V36.30.webp"
+            img:"Images/Map/CH6/S3/CH6S3V36.30.png"
           }
         ]
       },
@@ -1667,27 +1657,27 @@ const CH =
         [
           {
             v:"37.00",
-            img:"Images/Map/CH6/S4/CH6S4V37.00.webp"
+            img:"Images/Map/CH6/S4/CH6S4V37.00.png"
           },
           
           {
             v:"37.10",
-            img:"Images/Map/CH6/S4/CH6S4V37.10.webp"
+            img:"Images/Map/CH6/S4/CH6S4V37.10.png"
           },
           
           {
             v:"37.20",
-            img:"Images/Map/CH6/S4/CH6S4V37.20.webp"
+            img:"Images/Map/CH6/S4/CH6S4V37.20.png"
           },
           
           {
             v:"37.40",
-            img:"Images/Map/CH6/S4/CH6S4V37.40.webp"
+            img:"Images/Map/CH6/S4/CH6S4V37.40.png"
           },
           
           {
             v:"37.50",
-            img:"Images/Map/CH6/S4/CH6S4V37.50.webp"
+            img:"Images/Map/CH6/S4/CH6S4V37.50.png"
           }
         ]
       },
@@ -1708,17 +1698,17 @@ const CH =
         [
           {
             v:"38.00",
-            img:"Images/Map/CH6/SMS2/CH6SMS2V38.00.webp"
+            img:"Images/Map/CH6/SMS2/CH6SMS2V38.00.png"
           },
           
           {
             v:"38.10",
-            img:"Images/Map/CH6/SMS2/CH6SMS2V38.10.webp"
+            img:"Images/Map/CH6/SMS2/CH6SMS2V38.10.png"
           },
           
           {
             v:"38.11",
-            img:"Images/Map/CH6/SMS2/CH6SMS2V38.11.webp"
+            img:"Images/Map/CH6/SMS2/CH6SMS2V38.11.png"
           }
         ]
       }
@@ -1748,22 +1738,32 @@ const CH =
         [
           {
             v:"39.00",
-            img:"Images/Map/CH7/S1/CH7S1V39.00.webp"
+            img:"Images/Map/CH7/S1/CH7S1V39.00.png"
           },
           
           {
             v:"39.11",
-            img:"Images/Map/CH7/S1/CH7S1V39.11.webp"
+            img:"Images/Map/CH7/S1/CH7S1V39.11.png"
           },
           
           {
             v:"39.20",
-            img:"Images/Map/CH7/S1/CH7S1V39.20.webp"
+            img:"Images/Map/CH7/S1/CH7S1V39.20.png"
           },
 
           {
             v:"39.40",
-            img:"Images/Map/CH7/S1/CH7S1V39.40.webp"
+            img:"Images/Map/CH7/S1/CH7S1V39.40.png"
+          },
+
+          {
+            v:"39.50",
+            img:"Images/Map/CH7/S1/CH7S1V39.50.png"
+          },
+
+          {
+            v:"39.51",
+            img:"Images/Map/CH7/S1/CH7S1V39.51.png"
           }
         ]
       },
@@ -1784,22 +1784,22 @@ const CH =
         [
           {
             v:"40.00",
-            img:"Images/Map/CH7/S2/CH7S2V40.00.webp"
+            img:"Images/Map/CH7/S2/CH7S2V40.00.png"
           },
           
           {
             v:"40.20",
-            img:"Images/Map/CH7/S2/CH7S2V40.20.webp"
+            img:"Images/Map/CH7/S2/CH7S2V40.20.png"
           },
           
           {
             v:"40.30",
-            img:"Images/Map/CH7/S2/CH7S2V40.30.webp"
+            img:"Images/Map/CH7/S2/CH7S2V40.30.png"
           },
           
           {
             v:"40.40",
-            img:"Images/Map/CH7/S2/CH7S2V40.40.webp"
+            img:"Images/Map/CH7/S2/CH7S2V40.40.png"
           }
         ]
       },
@@ -1860,7 +1860,7 @@ const CH =
 
           {
             v:"42.20",
-            img:"Images/Map/CH7/S4/CH7S4V42.20.webp"
+            img:"Images/Map/CH7/S4/CH7S4V42.20.png"
           },
           
           {
@@ -1889,25 +1889,10 @@ const CH =
             v:"43.00",
             img:"Images/Map/CH7/SOP/CH7SOPV43.00.webp"
           },
-
-          {
-            v:"43.00 Semaine 2",
-            img:"Images/Map/CH7/SOP/CH7SOPV43.00_week2.webp"
-          },
           
           {
             v:"43.10",
             img:"Images/Map/CH7/SOP/CH7SOPV43.10.webp"
-          },
-
-          {
-            v:"43.10 Semaine 3",
-            img:"Images/Map/CH7/SOP/CH7SOPV43.10_week3.webp"
-          },
-
-          {
-            v:"43.10 Semaine 4",
-            img:"Images/Map/CH7/SOP/CH7SOPV43.10_week4.webp"
           }
         ]
       }
