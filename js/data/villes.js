@@ -99,6 +99,11 @@ const VILLES=
             v:"5.0",
             img:"Images/Villes/CH1/S5/DustyDivotV5.0.webp"
          },
+
+         {
+            v:"5.40",
+            img:"Images/Villes/CH1/S5/DustyDivotV5.40.webp"
+         }
       ],
       creation:
       [
