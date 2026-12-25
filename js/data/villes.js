@@ -534,6 +534,29 @@ const VILLES=
    },
 
    {
+      n:"Tomato Temple",
+      img:"Images/Villes/CH1/S5/TomatoTemple.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
       n:"Tomato Town",
       img:"Images/Villes/CH1/S1/TomatoTown.png",
       resume:"Non remplit",
