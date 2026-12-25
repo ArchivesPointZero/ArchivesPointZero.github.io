@@ -255,6 +255,29 @@ const VILLES=
    },
 
    {
+      n:"Leaky Lake",
+      img:"Images/Villes/CH1/S6/LeakyLake.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 6 - 27 sept. 2018"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
       n:"Lonely Lodge",
       img:"Images/Villes/CH1/S1/LonelyLodge.png",
       resume:"Non remplit",
@@ -296,6 +319,11 @@ const VILLES=
             v:"6.0",
             img:"Images/Villes/CH1/S6/LootLakeV6.0.webp"
          },
+
+         {
+            v:"6.20",
+            img:"Images/Villes/CH1/S6/LootLakeV6.20.webp"
+         }
       ],
       creation:
       [
