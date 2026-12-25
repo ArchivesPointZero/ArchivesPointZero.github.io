@@ -340,12 +340,12 @@ const CH =
           "Greasy Grove",
           "Haunted Hills",
           "Junk Junction",
-          "Lonely Lodge",
           {
             n:"Lazy Links",
             v:"5.0",
             evenement:false
           },
+          "Lonely Lodge",
           "Loot Lake",
           "Lucky Landing",
           {
@@ -408,6 +408,34 @@ const CH =
         d:"27 sept. – 6 déc. 2018",
         cover:"Images/Map/CoverArt/CH1S6.jpg",
         carte:"",
+        villes:
+        [
+          "Dusty Divot",
+          "Fatal Fields",
+          "Flush Factory",
+          "Greasy Grove",
+          "Haunted Hills",
+          "Junk Junction",
+          "Lazy Links",
+          {
+            n:"Leaky Lake",
+            v:"6.20",
+            evenement:false
+          },
+          "Lonely Lodge",
+          "Loot Lake",
+          "Lucky Landing",
+          "Paradise Palms",
+          "Pleasant Park",
+          "Retail Row",
+          "Risky Reels",
+          "Salty Springs",
+          "Shifty Shafts",
+          "Snobby Shores",
+          "Tilted Towers",
+          "Tomato Temple",
+          "Wailing Woods"
+        ],
         histoire:
         [
           "Non remplit"
