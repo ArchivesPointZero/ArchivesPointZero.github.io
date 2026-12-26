@@ -647,7 +647,7 @@ const CH =
           "Loot Lake",
           "Lucky Landing",
           {
-            n:"Mega City",
+            n:"Mega Mall",
             v:"9.00",
             evenement:false
           },
