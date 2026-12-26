@@ -65,12 +65,12 @@ const VILLES=
 
          {
             v:"10.00",
-            img:"Images/Villes/CH1/SX/DustyDivotV10.00.webp"
+            img:"Images/Villes/CH1/SX/DustyDepotV10.00.webp"
          },
 
          {
             v:"10.30",
-            img:"Images/Villes/CH1/SX/DustyDivotV10.30.png"
+            img:"Images/Villes/CH1/SX/DustyDepotV10.30.png"
          }
       ],
       creation:
@@ -709,7 +709,11 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"10.10", 
+            disparue:true,
+            img:"Images/Villes/CH1/S9/MegaMall.png"
+         }
       ],
       creation:
       [
@@ -782,7 +786,11 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"10.10", 
+            disparue:true,
+            img:"Images/Villes/CH1/S9/NeoTilted.jpg"
+         }
       ],
       creation:
       [
@@ -823,6 +831,12 @@ const VILLES=
 
          {
             v:"7.20 snow Level 2",
+            img:"Images/Villes/CH1/S7/ParadisePalmsV7.20_snow2.webp"
+         },
+
+         {
+            v:"10.30", 
+            disparue:true,
             img:"Images/Villes/CH1/S7/ParadisePalmsV7.20_snow2.webp"
          }
       ],
