@@ -711,6 +711,65 @@ const CH =
         d:"1er août – 13 oct. 2019",
         cover:"Images/Map/CoverArt/CH1SX.webp",
         carte:"",
+        villes:
+        [
+          {
+            n:"Dusty Depot",
+            v:"10.00",
+            evenement:false
+          },
+          "Fatal Fields",
+          "Frosty Flights",
+          {
+            n:"Gotham City",
+            v:"10.40",
+            evenement:false
+          },
+
+          {
+            n:"Greasy Grove",
+            v:"10.30",
+            evenement:false
+          },
+          "Happy Hamlet",
+          "Haunted Hills",
+          "Junk Junction",
+          "Lazy Lagoon",
+          "Lonely Lodge",
+          "Loot Lake",
+          "Lucky Landing",
+          "Mega Mall",
+          {
+            n:"Moisty Palms",
+            v:"10.30",
+            evenement:false
+          },
+          "Neo Tilted",
+          "Paradise Palms",
+          "Pleasant Park",
+          "Polar Peak",
+          "Pressure Plant",
+          {
+            n:"Retail Row",
+            v:"10.10",
+            evenement:false
+          },
+          "Salty Springs",
+          "Shifty Shafts",
+          "Snobby Shores",
+          {
+            n:"Starry Suburbs",
+            v:"10.40",
+            evenement:false
+          },
+          "Sunny Steps",
+          "The Block",
+          {
+            n:"Tilted Town",
+            v:"10.10",
+            evenement:false
+          }
+        ],
         histoire:
         [
           "Non remplit"
