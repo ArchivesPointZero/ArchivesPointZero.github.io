@@ -103,6 +103,16 @@ const VILLES=
          {
             v:"5.40",
             img:"Images/Villes/CH1/S5/DustyDivotV5.40.webp"
+         },
+
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/DustyDivotV7.20_snow.png"
+         },
+
+         {
+            v:"7.20 snow Level 1",
+            img:"Images/Villes/CH1/S7/DustyDivotV7.20_snow1.webp"
          }
       ],
       creation:
@@ -126,7 +136,15 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/FatalFieldsV7.20_snow.png"
+         },
+
+         {
+            v:"7.20 snow Level 0",
+            img:"Images/Villes/CH1/S7/FatalFieldsV7.20_snow0.png"
+         }
       ],
       creation:
       [
@@ -163,6 +181,29 @@ const VILLES=
    },
 
    {
+      n:"Frosty Flights",
+      img:"Images/Villes/CH1/S7/FrostyFlights.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 7 - 6 déc. 2018"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
       n:"Greasy Grove",
       img:"Images/Villes/CH1/S1/GreasyGrove.png",
       resume:"Non remplit",
@@ -186,6 +227,29 @@ const VILLES=
    },
 
    {
+      n:"Happy Hamlet",
+      img:"Images/Villes/CH1/S7/HappyHamlet.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 7 - 6 déc. 2018"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
       n:"Haunted Hills",
       img:"Images/Villes/CH1/S2/HauntedHills.png",
       resume:"Non remplit",
@@ -198,6 +262,16 @@ const VILLES=
          {
             v:"6.00",
             img:"Images/Villes/CH1/S6/HauntedHillsV6.00.webp"
+         },
+
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/HauntedHillsV7.20_snow.webp"
+         },
+
+         {
+            v:"7.20 snow Level 1",
+            img:"Images/Villes/CH1/S7/HauntedHillsV7.20_snow1.png"
          }
       ],
       creation:
@@ -221,7 +295,10 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/JunkJonctionV7.20_snow.png"
+         }
       ],
       creation:
       [
