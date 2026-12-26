@@ -298,6 +298,11 @@ const VILLES=
          {
             v:"7.20 snow Level 5",
             img:"Images/Villes/CH1/S7/JunkJonctionV7.20_snow.png"
+         },
+
+         {
+            v:"7.20 snow Level 2",
+            img:"Images/Villes/CH1/S7/JunkJonctionV7.20_snow2.webp"
          }
       ],
       creation:
@@ -321,7 +326,15 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/LazyLinksV7.20_snow.png"
+         },
+
+         {
+            v:"7.20 snow Level 2",
+            img:"Images/Villes/CH1/S7/LazyLinksV7.20_snow2.webp"
+         }
       ],
       creation:
       [
@@ -367,7 +380,15 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/LonelyLodgeV7.20_snow.png"
+         },
+
+         {
+            v:"7.20 snow Level 3",
+            img:"Images/Villes/CH1/S7/LonelyLodgeV7.20_snow3.webp"
+         }
       ],
       creation:
       [
@@ -409,6 +430,16 @@ const VILLES=
             v:"6.22", 
             disparue:true,
             img:"Images/Villes/CH1/S6/LootLakeV6.21.webp"
+         },
+
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/LookLakeV7.20_snow.webp"
+         },
+
+         {
+            v:"7.20 snow Level 1",
+            img:"Images/Villes/CH1/S7/LookLakeV7.20_snow1.png"
          }
       ],
       creation:
@@ -432,7 +463,25 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"7.00",
+            img:"Images/Villes/CH1/S7/LuckyLandingV7.00.png"
+         },
+
+         {
+            v:"7.10",
+            img:"Images/Villes/CH1/S7/LuckyLandingV7.10.png"
+         },
+
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/LuckyLandingV7.20_snow.png"
+         },
+
+         {
+            v:"7.40",
+            img:"Images/Villes/CH1/S7/LuckyLandingV7.40.png"
+         },
       ],
       creation:
       [
@@ -482,7 +531,15 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/ParadisePalmsV7.20_snow.png"
+         },
+
+         {
+            v:"7.20 snow Level 2",
+            img:"Images/Villes/CH1/S7/ParadisePalmsV7.20_snow2.webp"
+         }
       ],
       creation:
       [
@@ -505,7 +562,56 @@ const VILLES=
       ],
       evolution:
       [
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/PleasantParkV7.20_snow.webp"
+         },
+
+         {
+            v:"7.20 snow Level 1",
+            img:"Images/Villes/CH1/S7/PleasantParkV7.20_snow1.webp"
+         }
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
+      n:"Polar Peak",
+      img:"Images/Villes/CH1/S7/PolarPeak.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         {
+            v:"7.10",
+            img:"Images/Villes/CH1/S7/PolarPeakV7.10.webp"
+         },
+
+         {
+            v:"7.20",
+            img:"Images/Villes/CH1/S7/PolarPeakV7.20.webp"
+         },
          
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/PolarPeakV7.20_snow.webp"
+         },
+
+         {
+            v:"7.40",
+            img:"Images/Villes/CH1/S7/PolarPeakV7.40.webp"
+         }
       ],
       creation:
       [
@@ -528,7 +634,25 @@ const VILLES=
       ],
       evolution:
       [
+         {
+            v:"7.00",
+            img:"Images/Villes/CH1/S7/RetailRowV7.00.png"
+         },
+
+         {
+            v:"7.10",
+            img:"Images/Villes/CH1/S7/RetailRowV7.10.png"
+         },
          
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/RetailRowV7.20_snow.png"
+         },
+
+         {
+            v:"7.40",
+            img:"Images/Villes/CH1/S7/RetailRowV7.40.webp"
+         }
       ],
       creation:
       [
@@ -582,7 +706,15 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/SaltySpringsV7.20_snow.png"
+         },
+
+         {
+            v:"7.20 snow Level 1",
+            img:"Images/Villes/CH1/S7/SaltySpringsV7.20_snow1.webp"
+         }
       ],
       creation:
       [
@@ -605,7 +737,20 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"7.00",
+            img:"Images/Villes/CH1/S7/ShiftyShaftsV7.00.webp"
+         },
+
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/ShiftyShaftsV7.20_snow.png"
+         },
+
+         {
+            v:"7.40",
+            img:"Images/Villes/CH1/S7/ShiftyShaftsV7.40.webp"
+         }
       ],
       creation:
       [
@@ -621,6 +766,37 @@ const VILLES=
    {
       n:"Snobby Shores",
       img:"Images/Villes/CH1/S2/SnobbyShores.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/SnobbyShoresV7.20_snow.png"
+         },
+
+         {
+            v:"7.40",
+            img:"Images/Villes/CH1/S7/SnobbyShoresV7.40.webp"
+         }
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 2 - 14 déc. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
+      n:"The Block",
+      img:"Images/Villes/CH1/S7/TheBlock.webp",
       resume:"Non remplit",
       histoire:
       [
@@ -651,7 +827,15 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"7.00",
+            img:"Images/Villes/CH1/S7/TiltedTowersV7.00.png"
+         },
+
+         {
+            v:"7.40",
+            img:"Images/Villes/CH1/S7/TiltedTowersV7.40.webp"
+         }
       ],
       creation:
       [
@@ -674,7 +858,20 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/TomatoTempleV7.20_snow.png"
+         },
+
+         {
+            v:"7.20 snow Level 2",
+            img:"Images/Villes/CH1/S7/TomatoTempleV7.20_snow2.webp"
+         },
+
+         {
+            v:"7.41",
+            img:"Images/Villes/CH1/S7/TomatoTempleV7.41.png"
+         }
       ],
       creation:
       [
@@ -724,7 +921,25 @@ const VILLES=
       ],
       evolution:
       [
+         {
+            v:"7.00",
+            img:"Images/Villes/CH1/S7/WailingWoodsV7.00.png"
+         },
          
+         {
+            v:"7.20 snow Level 5",
+            img:"Images/Villes/CH1/S7/WailingWoodsV7.20_snow.png"
+         },
+
+         {
+            v:"7.20 snow Level 3",
+            img:"Images/Villes/CH1/S7/WailingWoodsV7.20_snow3.png"
+         },
+
+         {
+            v:"7.41",
+            img:"Images/Villes/CH1/S7/WailingWoodsV7.41.webp"
+         }
       ],
       creation:
       [
