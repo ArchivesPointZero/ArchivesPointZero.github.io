@@ -459,6 +459,11 @@ const CH =
           "Salty Springs",
           "Shifty Shafts",
           "Snobby Shores",
+          {
+            n:"The Block",
+            v:"7.01",
+            evenement:false
+          },
           "Tilted Towers",
           "Tomato Temple",
           "Wailing Woods"
