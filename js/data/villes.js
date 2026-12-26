@@ -57,7 +57,11 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"4.0", 
+            disparue:true,
+            img:"Images/Villes/CH1/S1/DustyDepot.png"
+         }
       ],
       creation:
       [
@@ -137,6 +141,16 @@ const VILLES=
       evolution:
       [
          {
+            v:"6.20",
+            img:"Images/Villes/CH1/S6/FatalFieldsV6.20.png"
+         },
+
+         {
+            v:"6.22",
+            img:"Images/Villes/CH1/S6/FatalFieldsV6.22.png"
+         },
+         
+         {
             v:"7.20 snow Level 5",
             img:"Images/Villes/CH1/S7/FatalFieldsV7.20_snow.png"
          },
@@ -167,7 +181,11 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"7.0", 
+            disparue:true,
+            img:"Images/Villes/CH1/S1/FlushFactory.webp"
+         }
       ],
       creation:
       [
@@ -213,7 +231,11 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"7.0", 
+            disparue:true,
+            img:"Images/Villes/CH1/S1/GreasyGrove.png"
+         }
       ],
       creation:
       [
@@ -261,7 +283,7 @@ const VILLES=
       [
          {
             v:"6.00",
-            img:"Images/Villes/CH1/S6/HauntedHillsV6.00.webp"
+            img:"Images/Villes/CH1/S6/HauntedHillsV6.00.png"
          },
 
          {
