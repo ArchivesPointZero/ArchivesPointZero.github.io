@@ -61,6 +61,16 @@ const VILLES=
             v:"4.0", 
             disparue:true,
             img:"Images/Villes/CH1/S1/DustyDepot.png"
+         },
+
+         {
+            v:"10.00",
+            img:"Images/Villes/CH1/SX/DustyDivotV10.00.webp"
+         },
+
+         {
+            v:"10.30",
+            img:"Images/Villes/CH1/SX/DustyDivotV10.30.png"
          }
       ],
       creation:
@@ -178,6 +188,11 @@ const VILLES=
          {
             v:"7.20 snow Level 0",
             img:"Images/Villes/CH1/S7/FatalFieldsV7.20_snow0.png"
+         },
+
+         {
+            v:"10.00",
+            img:"Images/Villes/CH1/SX/FatalFieldsV10.00.png"
          }
       ],
       creation:
@@ -242,6 +257,29 @@ const VILLES=
    },
 
    {
+      n:"Gotham City",
+      img:"Images/Villes/CH1/SX/GothamCity.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison X - 1er août 2019"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
       n:"Greasy Grove",
       img:"Images/Villes/CH1/S1/GreasyGrove.png",
       resume:"Non remplit",
@@ -255,6 +293,11 @@ const VILLES=
             v:"7.00", 
             disparue:true,
             img:"Images/Villes/CH1/S1/GreasyGrove.png"
+         },
+
+         {
+            v:"10.30",
+            img:"Images/Villes/CH1/SX/GreasyGroveV10.30.png"
          }
       ],
       creation:
@@ -586,6 +629,11 @@ const VILLES=
          {
             v:"9.30",
             img:"Images/Villes/CH1/S9/LootLakeV9.30.webp"
+         },
+
+         {
+            v:"10.00",
+            img:"Images/Villes/CH1/SX/LootLakeV10.00.webp"
          }
       ],
       creation:
@@ -693,6 +741,29 @@ const VILLES=
       creation:
       [
          "Chapitre 1 - Saison 1 - 25 oct. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
+      n:"Moisty Palms",
+      img:"Images/Villes/CH1/SX/MoistyPalms.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison X - 1er août 2019"
       ],   /* plusieurs dates : ["1re date","2e date",…] */
       fin:
       [
@@ -974,6 +1045,11 @@ const VILLES=
             v:"9.00", 
             disparue:true,
             img:"Images/Villes/CH1/S8/RetailRowV8.51.webp"
+         },
+
+         {
+            v:"10.10",
+            img:"Images/Villes/CH1/SX/RetailRowV10.10.png"
          }
       ],
       creation:
@@ -1178,6 +1254,29 @@ const VILLES=
    },
 
    {
+      n:"Starry Suburbs",
+      img:"Images/Villes/CH1/SX/StarrySuburbs.webp",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison X - 1er août 2019"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
       n:"Sunny Steps",
       img:"Images/Villes/CH1/S8/SunnySteps.webp",
       resume:"Non remplit",
@@ -1267,7 +1366,7 @@ const VILLES=
 
    {
       n:"Tilted Town",
-      img:"Images/Villes/CH1/SX/TiltedTown.png",
+      img:"Images/Villes/CH1/SX/TiltedTown.webp",
       resume:"Non remplit",
       histoire:
       [
@@ -1279,7 +1378,7 @@ const VILLES=
       ],
       creation:
       [
-         "Chapitre 1 - Saison X - 14 déc. 2017"
+         "Chapitre 1 - Saison X - 1er août 2019"
       ],   /* plusieurs dates : ["1re date","2e date",…] */
       fin:
       [
