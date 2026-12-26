@@ -705,13 +705,13 @@ const VILLES=
          {
             v:"5.0",
             img:"Images/Villes/CH1/S5/RiskyReelsV5.0.png"
-         }
+         },
 
          {
             v:"7.01", 
             disparue:true,
             img:"Images/Villes/CH1/S5/RiskyReelsV5.0.png"
-         },
+         }
       ],
       creation:
       [
