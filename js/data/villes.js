@@ -393,10 +393,7 @@ const VILLES=
       ],
       evolution:
       [
-         {
-            v:"8.00",
-            img:"Images/Villes/CH1/S8/LazyLagoonV8.00.png"
-         }
+         
       ],
       creation:
       [
