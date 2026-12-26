@@ -575,6 +575,16 @@ const VILLES=
             v:"8.40",
             img:"Images/Villes/CH1/S8/LootLakeV8.40.webp"
          },
+
+         {
+            v:"9.00",
+            img:"Images/Villes/CH1/S9/LootLakeV9.00.webp"
+         },
+
+         {
+            v:"9.30",
+            img:"Images/Villes/CH1/S9/LootLakeV9.30.webp"
+         }
       ],
       creation:
       [
@@ -640,6 +650,29 @@ const VILLES=
    },
 
    {
+      n:"Mega Mall",
+      img:"Images/Villes/CH1/S9/MegaMall.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 9 - 9 mai 2019"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
       n:"Moisty Mire",
       img:"Images/Villes/CH1/S1/MoistyMire.png",
       resume:"Non remplit",
@@ -665,6 +698,30 @@ const VILLES=
       ],
       new:false
    },
+
+   {
+      n:"Neo Tilted",
+      img:"Images/Villes/CH1/S9/NeoTilted.jpg",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 9 - 9 mai 2019"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
 
    {
       n:"Paradise Palms",
@@ -735,6 +792,11 @@ const VILLES=
          {
             v:"7.20 snow Level 1",
             img:"Images/Villes/CH1/S7/PleasantParkV7.20_snow1.webp"
+         },
+
+         {
+            v:"9.30",
+            img:"Images/Villes/CH1/S9/PleasantParkV9.30.webp"
          }
       ],
       creation:
@@ -791,6 +853,43 @@ const VILLES=
          {
             v:"8.51",
             img:"Images/Villes/CH1/S8/PolarPeakV8.51.webp"
+         },
+
+         {
+            v:"9.10",
+            img:"Images/Villes/CH1/S9/PolarPeakV9.10.png"
+         },
+
+         {
+            v:"9.30", 
+            disparue:true,
+            img:"Images/Villes/CH1/S9/PolarPeakV9.30.png"
+         }
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 7 - 6 déc. 2018"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
+      n:"Pressure Plant",
+      img:"Images/Villes/CH1/S9/PressurePlant.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         {
+            v:"9.40",
+            img:"Images/Villes/CH1/S9/PressurePlantV9.40.png"
          }
       ],
       creation:
@@ -1058,6 +1157,11 @@ const VILLES=
          {
             v:"8.40",
             img:"Images/Villes/CH1/S8/SnobbyShoresV8.40.webp"
+         },
+
+         {
+            v:"9.30",
+            img:"Images/Villes/CH1/S9/SnobbyShoresV9.30.png"
          }
       ],
       creation:
