@@ -44,7 +44,9 @@ $("#modeContent .story").insertAdjacentHTML("beforebegin",`<div id="brGallery" h
    - img : image à forcer (sinon on prend celle de la fiche de la ville, voir ci-dessous).
    Image qui évolue : dans la fiche de la ville (js/data/villes.js), evolution:[{v:"44.00",img:"…"},{v:"44.20",img:"…"},{v:"44.40",disparue:true}].
    La saison affiche l'image de la dernière entrée dont la version est atteinte par la version de carte regardée (toutes saisons confondues).
-   L'étiquette « Changement à la version … » indique la version de cette dernière entrée.
+   L'étiquette « Changement à la version … » indique la version de cette dernière entrée,
+   seulement dans la saison qui contient cette version. Les saisons suivantes gardent l'image, sans l'étiquette,
+   sauf si l'entrée porte garder:true.
    Une entrée disparue:true fait disparaître la ville à partir de cette version ; une entrée suivante avec une image la fait revenir.
    Sur la version juste avant la disparition, l'étiquette « Disparaît à la version … » s'affiche automatiquement.
    Dans la saison, fin:"5.30" fait la même chose, pour cette saison seulement. */
@@ -52,12 +54,12 @@ const vkey=n=>String(n).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/
 /* toutes les versions de carte du mode, dans l'ordre : sert à savoir si une version est avant ou après une autre */
 const versionList=()=>[...new Set(LISTE.flatMap(c=>c.s.flatMap(s=>mapsOf(s).map(m=>String(m.v).trim()))))];
 function cityLook(f,vs,g){   /* image et présence d'une ville à la position g de la liste des versions */
-  let img=f.img,gone=false,ch="",bye="";
+  let img=f.img,gone=false,ch="",bye="",keep=false;
   (f.evolution||[]).map(e=>({e,p:vs.indexOf(String(e.v).trim())})).filter(x=>{if(x.p<0)console.warn("Version introuvable dans l'évolution de",f.n,":",x.e.v);return x.p>=0}).sort((a,b)=>a.p-b.p).forEach(({e,p})=>{
     if(p>g){if(p===g+1&&e.disparue&&!gone)bye=String(e.v).trim();return}   /* disparaît à la version suivante */
-    gone=!!e.disparue;if(!gone&&e.img){img=e.img;ch=String(e.v).trim()}
+    gone=!!e.disparue;if(!gone&&e.img){img=e.img;ch=String(e.v).trim();keep=!!e.garder}
   });
-  return {img,gone,ch,bye};
+  return {img,gone,ch,bye,keep};
 }
 function villesHtml(s,maps,cur){
   const l=s.villes;if(!Array.isArray(l)||!l.length)return"";
@@ -73,7 +75,8 @@ function villesHtml(s,maps,cur){
     const end=v.fin?vs.indexOf(String(v.fin).trim()):-1;
     if(v.fin&&end<0)console.warn("Version introuvable pour la ville",v.n,":",v.fin);
     const gone=look.gone||(end>=0&&g>=end),bye=look.bye||(end>=0&&end===g+1?String(v.fin).trim():"");
-    return {v,i,f,img:v.img||look.img,gone,ch:look.ch,bye};
+    const ch=look.keep||maps.some(m=>String(m.v).trim()===look.ch)?look.ch:"";   /* changement d'une saison passée : image gardée, étiquette retirée */
+    return {v,i,f,img:v.img||look.img,gone,ch,bye};
   }).filter(r=>!r.gone);
   if(!rows.length)return"";
   return `<section class="br-villes"><h5 class="br-story-head">Villes</h5><div class="members city-members">${rows.map(({v,i,f,img,ch,bye})=>{
