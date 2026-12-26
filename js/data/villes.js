@@ -785,7 +785,7 @@ const VILLES=
 
          {
             v:"8.51",
-            img:"Images/Villes/CH1/S7/PolarPeakV8.51.webp"
+            img:"Images/Villes/CH1/S8/PolarPeakV8.51.webp"
          }
       ],
       creation:
