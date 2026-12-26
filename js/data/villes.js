@@ -349,22 +349,22 @@ const VILLES=
       [
          {
             v:"7.10 snow",
-            img:"Images/Villes/CH1/S7/JunkJonctionV7.10_snow.png"
+            img:"Images/Villes/CH1/S7/JunkJunctionV7.10_snow.png"
          },
 
          {
             v:"7.11",
-            img:"Images/Villes/CH1/S7/JunkJonctionV7.11.webp"
+            img:"Images/Villes/CH1/S7/JunkJunctionV7.11.webp"
          },
          
          {
             v:"7.20 snow Level 5",
-            img:"Images/Villes/CH1/S7/JunkJonctionV7.20_snow.png"
+            img:"Images/Villes/CH1/S7/JunkJunctionV7.20_snow.png"
          },
 
          {
             v:"7.20 snow Level 2",
-            img:"Images/Villes/CH1/S7/JunkJonctionV7.20_snow2.webp"
+            img:"Images/Villes/CH1/S7/JunkJunctionV7.20_snow2.webp"
          }
       ],
       creation:
