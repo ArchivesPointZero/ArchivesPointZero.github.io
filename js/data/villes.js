@@ -862,6 +862,12 @@ const VILLES=
          {
             v:"8.51",
             img:"Images/Villes/CH1/S8/RetailRowV8.51.webp"
+         },
+
+         {
+            v:"9.00", 
+            disparue:true,
+            img:"Images/Villes/CH1/S8/RetailRowV8.51.webp"
          }
       ],
       creation:
@@ -1128,6 +1134,12 @@ const VILLES=
 
          {
             v:"8.51",
+            img:"Images/Villes/CH1/S8/TiltedTowersV8.51.webp"
+         },
+
+         {
+            v:"9.00", 
+            disparue:true,
             img:"Images/Villes/CH1/S8/TiltedTowersV8.51.webp"
          }
       ],
