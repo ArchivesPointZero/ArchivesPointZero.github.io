@@ -552,6 +552,11 @@ const VILLES=
          },
 
          {
+            v:"7.00",
+            img:"Images/Villes/CH1/S7/LootLakeV7.00.png"
+         },
+
+         {
             v:"7.10 snow",
             img:"Images/Villes/CH1/S7/LootLakeV7.10_snow.webp"
          },
