@@ -1388,7 +1388,11 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"10.40", 
+            disparue:true,
+            img:"Images/Villes/CH1/SX/TiltedTown.webp"
+         }
       ],
       creation:
       [
