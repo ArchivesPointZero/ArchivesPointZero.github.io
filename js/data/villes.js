@@ -393,7 +393,10 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"8.00",
+            img:"Images/Villes/CH1/S8/LazyLagoonV8.00.png"
+         }
       ],
       creation:
       [
@@ -778,11 +781,16 @@ const VILLES=
          {
             v:"7.40",
             img:"Images/Villes/CH1/S7/PolarPeakV7.40.webp"
+         },
+
+         {
+            v:"8.51",
+            img:"Images/Villes/CH1/S7/PolarPeakV8.51.webp"
          }
       ],
       creation:
       [
-         "Chapitre 1 - Saison 1 - 25 oct. 2017"
+         "Chapitre 1 - Saison 7 - 6 déc. 2018"
       ],   /* plusieurs dates : ["1re date","2e date",…] */
       fin:
       [
@@ -829,6 +837,31 @@ const VILLES=
          {
             v:"7.40",
             img:"Images/Villes/CH1/S7/RetailRowV7.40.webp"
+         },
+
+         {
+            v:"8.00",
+            img:"Images/Villes/CH1/S8/RetailRowV8.00.webp"
+         },
+
+         {
+            v:"8.20",
+            img:"Images/Villes/CH1/S8/RetailRowV8.20.png"
+         },
+
+         {
+            v:"8.30",
+            img:"Images/Villes/CH1/S8/RetailRowV8.30.png"
+         },
+
+         {
+            v:"8.50",
+            img:"Images/Villes/CH1/S8/RetailRowV8.50.png"
+         },
+
+         {
+            v:"8.51",
+            img:"Images/Villes/CH1/S8/RetailRowV8.51.webp"
          }
       ],
       creation:
@@ -994,6 +1027,26 @@ const VILLES=
          {
             v:"7.40",
             img:"Images/Villes/CH1/S7/SnobbyShoresV7.40.webp"
+         },
+
+         {
+            v:"8.10",
+            img:"Images/Villes/CH1/S8/SnobbyShoresV8.10.png"
+         },
+
+         {
+            v:"8.20",
+            img:"Images/Villes/CH1/S8/SnobbyShoresV8.20.png"
+         },
+
+         {
+            v:"8.30",
+            img:"Images/Villes/CH1/S8/SnobbyShoresV8.30.webp"
+         },
+
+         {
+            v:"8.40",
+            img:"Images/Villes/CH1/S8/SnobbyShoresV8.40.webp"
          }
       ],
       creation:
@@ -1071,6 +1124,11 @@ const VILLES=
          {
             v:"7.40",
             img:"Images/Villes/CH1/S7/TiltedTowersV7.40.webp"
+         },
+
+         {
+            v:"8.51",
+            img:"Images/Villes/CH1/S8/TiltedTowersV8.51.webp"
          }
       ],
       creation:
