@@ -195,7 +195,10 @@ const VILLES=
       ],
       evolution:
       [
-         
+         {
+            v:"6.00",
+            img:"Images/Villes/CH1/S6/HauntedHillsV6.00.webp"
+         }
       ],
       creation:
       [
