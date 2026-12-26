@@ -426,17 +426,34 @@ const CH =
         [
           "Dusty Divot",
           "Fatal Fields",
-          "Frosty Flights",
-          "Happy Hamlet",
+          {
+            n:"Frosty Flights",
+            v:"7.00",
+            evenement:false
+          },
+          
+          {
+            n:"Happy Hamlet",
+            v:"7.00",
+            evenement:false
+          },
           "Haunted Hills",
           "Junk Junction",
           "Lazy Links",
           "Lonely Lodge",
-          "Loot Lake",
+          {
+            n:"Loot Lake",
+            v:"7.00",
+            evenement:false
+          },
           "Lucky Landing",
           "Paradise Palms",
           "Pleasant Park",
-          "Polar Peak",
+          {
+            n:"Polar Peak",
+            v:"7.00",
+            evenement:false
+          },
           "Retail Row",
           "Risky Reels",
           "Salty Springs",
