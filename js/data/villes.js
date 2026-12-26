@@ -202,7 +202,7 @@ const VILLES=
       evolution:
       [
          {
-            v:"7.0", 
+            v:"7.00", 
             disparue:true,
             img:"Images/Villes/CH1/S1/FlushFactory.webp"
          }
@@ -252,7 +252,7 @@ const VILLES=
       evolution:
       [
          {
-            v:"7.0", 
+            v:"7.00", 
             disparue:true,
             img:"Images/Villes/CH1/S1/GreasyGrove.png"
          }
