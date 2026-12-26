@@ -422,6 +422,30 @@ const CH =
         d:"6 déc. 2018 – 28 fév. 2019",
         cover:"Images/Map/CoverArt/CH1S7.webp",
         carte:"",
+        villes:
+        [
+          "Dusty Divot",
+          "Fatal Fields",
+          "Frosty Flights",
+          "Happy Hamlet",
+          "Haunted Hills",
+          "Junk Junction",
+          "Lazy Links",
+          "Lonely Lodge",
+          "Loot Lake",
+          "Lucky Landing",
+          "Paradise Palms",
+          "Pleasant Park",
+          "Polar Peak",
+          "Retail Row",
+          "Risky Reels",
+          "Salty Springs",
+          "Shifty Shafts",
+          "Snobby Shores",
+          "Tilted Towers",
+          "Tomato Temple",
+          "Wailing Woods"
+        ],
         histoire:
         [
           "Non remplit"
