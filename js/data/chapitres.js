@@ -583,7 +583,6 @@ const CH =
           },
           "The Block",
           "Tilted Towers",
-          "Tomato Temple",
         ],
         histoire:
         [
@@ -635,6 +634,43 @@ const CH =
         d:"9 mai – 1er août 2019",
         cover:"Images/Map/CoverArt/CH1S9.jpg",
         carte:"",
+        villes:
+        [
+          "Dusty Divot",
+          "Fatal Fields",
+          "Frosty Flights",
+          "Happy Hamlet",
+          "Haunted Hills",
+          "Junk Junction",
+          "Lazy Lagoon",
+          "Lonely Lodge",
+          "Loot Lake",
+          "Lucky Landing",
+          {
+            n:"Mega City",
+            v:"9.00",
+            evenement:false
+          },
+
+          {
+            n:"Neo Tilted",
+            v:"9.00",
+            evenement:false
+          },
+          "Paradise Palms",
+          "Pleasant Park",
+          "Polar Peak",
+          {
+            n:"Pressure Plant",
+            v:"9.00",
+            evenement:false
+          },
+          "Salty Springs",
+          "Shifty Shafts",
+          "Snobby Shores",
+          "Sunny Steps",
+          "The Block",
+        ],
         histoire:
         [
           "Non remplit"
