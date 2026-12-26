@@ -569,7 +569,12 @@ const VILLES=
          {
             v:"7.20 snow Level 1",
             img:"Images/Villes/CH1/S7/LootLakeV7.20_snow1.png"
-         }
+         },
+
+         {
+            v:"8.40",
+            img:"Images/Villes/CH1/S8/LootLakeV8.40.webp"
+         },
       ],
       creation:
       [
@@ -1068,7 +1073,7 @@ const VILLES=
 
    {
       n:"Sunny Steps",
-      img:"Images/Villes/CH1/S8/SunnySteps.png",
+      img:"Images/Villes/CH1/S8/SunnySteps.webp",
       resume:"Non remplit",
       histoire:
       [
