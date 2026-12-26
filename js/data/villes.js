@@ -1266,6 +1266,29 @@ const VILLES=
    },
 
    {
+      n:"Tilted Town",
+      img:"Images/Villes/CH1/SX/TiltedTown.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison X - 14 déc. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
       n:"Tomato Temple",
       img:"Images/Villes/CH1/S5/TomatoTemple.png",
       resume:"Non remplit",
