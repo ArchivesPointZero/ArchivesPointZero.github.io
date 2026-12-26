@@ -384,6 +384,29 @@ const VILLES=
    },
 
    {
+      n:"Lazy Lagoon",
+      img:"Images/Villes/CH1/S8/LazyLagoon.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 8 - 28 fév. 2019"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
       n:"Lazy Links",
       img:"Images/Villes/CH1/S5/LazyLinks.png",
       resume:"Non remplit",
@@ -976,6 +999,29 @@ const VILLES=
       creation:
       [
          "Chapitre 1 - Saison 2 - 14 déc. 2017"
+      ],   /* plusieurs dates : ["1re date","2e date",…] */
+      fin:
+      [
+         "Non remplit"
+      ],
+      new:false
+   },
+
+   {
+      n:"Sunny Steps",
+      img:"Images/Villes/CH1/S8/SunnySteps.png",
+      resume:"Non remplit",
+      histoire:
+      [
+         "Non remplit"
+      ],
+      evolution:
+      [
+         
+      ],
+      creation:
+      [
+         "Chapitre 1 - Saison 8 - 28 fév. 2019"
       ],   /* plusieurs dates : ["1re date","2e date",…] */
       fin:
       [
