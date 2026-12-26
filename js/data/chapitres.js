@@ -553,6 +553,38 @@ const CH =
         d:"28 fév. – 9 mai 2019",
         cover:"Images/Map/CoverArt/CH1S8.jpg",
         carte:"",
+        villes:
+        [
+          "Dusty Divot",
+          "Fatal Fields",
+          "Frosty Flights",
+          "Happy Hamlet",
+          "Haunted Hills",
+          "Junk Junction",
+          {
+            n:"Lazy Lagoon",
+            v:"8.00",
+            evenement:false
+          },
+          "Lonely Lodge",
+          "Loot Lake",
+          "Lucky Landing",
+          "Paradise Palms",
+          "Pleasant Park",
+          "Polar Peak",
+          "Retail Row",
+          "Salty Springs",
+          "Shifty Shafts",
+          "Snobby Shores",
+          {
+            n:"Sunny Steps",
+            v:"8.00",
+            evenement:false
+          },
+          "The Block",
+          "Tilted Towers",
+          "Tomato Temple",
+        ],
         histoire:
         [
           "Non remplit"
