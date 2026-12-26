@@ -411,6 +411,12 @@ const VILLES=
          {
             v:"7.20 snow Level 2",
             img:"Images/Villes/CH1/S7/LazyLinksV7.20_snow2.webp"
+         },
+
+         {
+            v:"8.00", 
+            disparue:true,
+            img:"Images/Villes/CH1/S7/LazyLinksV7.20_snow2.webp"
          }
       ],
       creation:
@@ -1065,6 +1071,12 @@ const VILLES=
          {
             v:"7.41",
             img:"Images/Villes/CH1/S7/TomatoTempleV7.41.png"
+         },
+
+         {
+            v:"8.00", 
+            disparue:true,
+            img:"Images/Villes/CH1/S7/TomatoTempleV7.41.png"
          }
       ],
       creation:
@@ -1142,6 +1154,12 @@ const VILLES=
 
          {
             v:"7.41",
+            img:"Images/Villes/CH1/S7/WailingWoodsV7.41.webp"
+         },
+
+         {
+            v:"8.00", 
+            disparue:true,
             img:"Images/Villes/CH1/S7/WailingWoodsV7.41.webp"
          }
       ],
